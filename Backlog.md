@@ -19,11 +19,7 @@
   * Zeitlimit zum Antworten
 
 ## Godot Version
-* Separate Ordner für Konsolen und Godot Version erstellen
 * Erstelle Tileset für Minecraft
-* Erstelle Mini-Prototyp
-  * kleiner Gang, Movement, Collision, Anzeige der Frage, Beantwortung der Frage
-* Steuerung mit Tastatur!
 * Isometrische Ansicht
 
 ## Gegenstände
