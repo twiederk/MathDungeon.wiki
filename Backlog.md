@@ -22,6 +22,25 @@
 * Erstelle Tileset für Minecraft
 * Isometrische Ansicht
 
+Quiz-Dialog
+* Text größer
+* Felder breiter
+
+* Hintergrund mit TileMapLayer stellen
+* Weitere Monster unterstützen
+* Grafiken der Monster auf 32x32 konvertieren
+* Titelscreen hinzufügen
+* You Won hinzufügen
+* Dungeon aus Textdatei erstellen
+* Dungeons von Tobias nachbauen
+
+Wiki
+* Definition of Ready erstellen
+* Definition of Done erstellen
+* Kotlin verwenden
+* IntelliJ mit GitHub Copilot verwenden
+
+
 ## Gegenstände
 * Schwert =>  Schaden: 2
 * Lederrüstung => Rüstung: 1
