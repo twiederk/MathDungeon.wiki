@@ -23,3 +23,4 @@
 
 
 # Ideas
+* Display hit.png when player or enemie gets damage
