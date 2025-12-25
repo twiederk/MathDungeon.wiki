@@ -9,6 +9,8 @@
 
 ## Technical
 * Grafiken der Monster auf 32x32 konvertieren
+* Project settings
+  * Window size
 * IntelliJ mit GitHub Copilot verwenden
 
 ### Wiki
