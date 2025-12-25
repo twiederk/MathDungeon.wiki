@@ -1,6 +1,4 @@
 # Ideen
-* Spieler bewegt sich über die Karte
-* Monster können an Orten bekämpft werden
 * Monster stellt Matheaufgabe
   * bei falscher Antwort verliert der Spieler Lebenspunkte
   * bei richtiger Antwort verliert das Monster Lebenspunkte
