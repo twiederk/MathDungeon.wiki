@@ -6,6 +6,7 @@
 * Add SubstractionExerciseGenerator
 * Add MultiplicationExerciseGenerator
 * Fix debugger warnings
+* Create release in GitHub
 
 
 ### Wiki
