@@ -25,3 +25,4 @@
 * Display hit.png when player or enemie gets damage
 * Add DivisionExerciseGenerator
 * Add hit points
+* Fix offset of creatures.png
