@@ -1,11 +1,10 @@
 # Requirements
 ## Business
-### Quiz-Dialog
-* Weitere Monster unterstützen
 
 
 ## Technical
 * ExerciseGenerators
+
 
 ### Wiki
 * Definition of Ready erstellen
