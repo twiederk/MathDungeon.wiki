@@ -3,7 +3,9 @@
 
 
 ## Technical
-* ExerciseGenerators
+* Add SubstractionExerciseGenerator
+* Add MultiplicationExerciseGenerator
+* Fix debugger warnings
 
 
 ### Wiki
@@ -21,3 +23,5 @@
 
 # Ideas
 * Display hit.png when player or enemie gets damage
+* Add DivisionExerciseGenerator
+* Add hit points
