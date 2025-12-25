@@ -1,14 +1,22 @@
 # Requirements
 ## Business
-
+### Quiz-Dialog
+* Text größer
+* Felder breiter
+* Hintergrund mit TileMapLayer stellen
+* Weitere Monster unterstützen
 
 
 ## Technical
+* Grafiken der Monster auf 32x32 konvertieren
+* IntelliJ mit GitHub Copilot verwenden
 
+### Wiki
+* Definition of Ready erstellen
+* Definition of Done erstellen
 
 
 # To-Dos
-
 
 
 
