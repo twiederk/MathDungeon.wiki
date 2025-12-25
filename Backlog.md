@@ -6,6 +6,8 @@
   * bei richtiger Antwort verliert das Monster Lebenspunkte
 * Das Monster und der Spieler könnten sich gegenüberstehen und derjenige der Lebenspunkte verliert wird vom anderen gegen die Wand gedrängt
 * Dungeon aus Textdatei erstellen
+* Isometrische Ansicht
+
 
 ## Konsolenversion
 * Bug: Kollision mit Goblin funktioniert nicht
@@ -17,28 +19,6 @@
   * unterstützte Operatoren (+, -, *, /)
   * Zahlenbereich (1-10, 1-100, 1-1000)
   * Zeitlimit zum Antworten
-
-## Godot Version
-* Erstelle Tileset für Minecraft
-* Isometrische Ansicht
-
-Quiz-Dialog
-* Text größer
-* Felder breiter
-
-* Hintergrund mit TileMapLayer stellen
-* Weitere Monster unterstützen
-* Grafiken der Monster auf 32x32 konvertieren
-* Titelscreen hinzufügen
-* You Won hinzufügen
-* Dungeon aus Textdatei erstellen
-* Dungeons von Tobias nachbauen
-
-Wiki
-* Definition of Ready erstellen
-* Definition of Done erstellen
-* Kotlin verwenden
-* IntelliJ mit GitHub Copilot verwenden
 
 
 ## Gegenstände
