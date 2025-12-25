@@ -7,6 +7,21 @@
 * Das Monster und der Spieler könnten sich gegenüberstehen und derjenige der Lebenspunkte verliert wird vom anderen gegen die Wand gedrängt
 * Dungeon aus Textdatei erstellen
 * Isometrische Ansicht
+* Titelscreen hinzufügen
+* You Won hinzufügen
+* Dungeon aus Textdatei erstellen
+* Dungeons von Tobias nachbauen
+  * Die verlorene Burg
+  * Das Tierlabyrinth
+  * Das Dragon-Dungeon
+
+
+## Gegenstände
+* Schwert =>  Schaden: 2
+* Lederrüstung => Rüstung: 1
+* Heiltrank => Heilt alle Lebenspunkte
+* Schild => Abwehren einer Aufgabe
+* Bogen => kein Schaden bei falscher Antwort
 
 
 ## Konsolenversion
@@ -19,16 +34,3 @@
   * unterstützte Operatoren (+, -, *, /)
   * Zahlenbereich (1-10, 1-100, 1-1000)
   * Zeitlimit zum Antworten
-
-
-## Gegenstände
-* Schwert =>  Schaden: 2
-* Lederrüstung => Rüstung: 1
-* Heiltrank => Heilt alle Lebenspunkte
-* Schild => Abwehren einer Aufgabe
-* Bogen => kein Schaden bei falscher Antwort
-
-## Dungeons
-* Die verlorene Burg
-* Das Tierlabyrinth
-* Das Dragon-Dungeon
