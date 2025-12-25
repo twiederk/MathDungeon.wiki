@@ -1,7 +1,6 @@
 # Requirements
 ## Business
 ### Quiz-Dialog
-* Hintergrund mit TileMapLayer stellen
 * Weitere Monster unterstützen
 
 
