@@ -7,6 +7,7 @@
 * Add MultiplicationExerciseGenerator
 * Fix debugger warnings
 * Create release in GitHub
+* Fix focus handling in quiz dialog
 
 
 ### Wiki
