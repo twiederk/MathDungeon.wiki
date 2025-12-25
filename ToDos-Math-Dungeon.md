@@ -4,6 +4,7 @@
 * Text größer
 * Felder breiter
 * Hintergrund mit TileMapLayer stellen
+* Kamera an Spieler heften
 * Weitere Monster unterstützen
 
 
