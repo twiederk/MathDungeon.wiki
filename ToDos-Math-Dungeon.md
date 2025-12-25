@@ -12,6 +12,7 @@
 * Project settings
   * Window size
 * IntelliJ mit GitHub Copilot verwenden
+* ExerciseGenerators
 
 ### Wiki
 * Definition of Ready erstellen
