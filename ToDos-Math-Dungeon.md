@@ -6,7 +6,6 @@
 
 
 ## Technical
-* Grafiken der Monster auf 32x32 konvertieren
 * ExerciseGenerators
 
 ### Wiki
