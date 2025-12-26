@@ -5,6 +5,7 @@
 * pull main branch
 * deleted feature branch
 * exported project to create release artifact
+* smoke test created artifact
 * create new [release in GitHub](https://github.com/twiederk/MathDungeon/releases)
   * create tag
   * add description to release
