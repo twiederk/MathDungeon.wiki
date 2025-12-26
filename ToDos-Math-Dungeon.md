@@ -3,8 +3,6 @@
 
 
 ## Technical
-* Add SubstractionExerciseGenerator
-* Add MultiplicationExerciseGenerator
 * Create release in GitHub
 
 
@@ -21,9 +19,9 @@
 
 
 # Ideas
+* Add better weapon
 * Fix focus handling in quiz dialog
   * It has problems with the arrow keys. Compare it with WASD control.
 * Display hit.png when player or enemie gets damage
 * Add DivisionExerciseGenerator
-* Add hit points
 * Fix offset of creatures.png
