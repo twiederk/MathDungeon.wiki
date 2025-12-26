@@ -1,15 +1,5 @@
 # Ideen
-* Ertrunkener stellt keine Aufgaben
-* Durchgänge sind zu eng
-* Ich brauche ein Schwert
-* Zeitlimit fehlt
-* Fullscreen
 * Piglin sagt Reihen auf
-* Zugang zu "Gefängnis" fehlt
-* Gitterstangen blockieren den Weg
-* Definition of Ready erstellen
-* Definition of Done erstellen
-* Spieler verliert bei falscher Antwort verliert der Spieler Lebenspunkte
 * Das Monster und der Spieler könnten sich gegenüberstehen und derjenige der Lebenspunkte verliert wird vom anderen gegen die Wand gedrängt
 * Dungeon aus Textdatei erstellen
 * Isometrische Ansicht
@@ -21,7 +11,6 @@
   * Das Tierlabyrinth
   * Das Dragon-Dungeon
 * Hauptmenu zum Auswählen verschiedener Dungeons
-* Add better weapon
 * Fix focus handling in quiz dialog
   * It has problems with the arrow keys. Compare it with WASD control.
 * Display hit.png when player or enemie gets damage
@@ -34,8 +23,6 @@
 * Treppen hinzufügen
 * Truhen hinzufügen
 * Gegenstände (Schwert, Helm, Heiltrank) hinzufügen
-* Hitpoints für Spieler hinzufügen
-* Zeitlimit unterstützten
 
 
 
