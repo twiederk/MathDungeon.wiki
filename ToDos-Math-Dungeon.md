@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Rename open_for() to show()
 
 
 # Know-How
