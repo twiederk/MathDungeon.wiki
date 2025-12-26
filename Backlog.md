@@ -23,6 +23,7 @@
 * Treppen hinzufügen
 * Truhen hinzufügen
 * Gegenstände (Schwert, Helm, Heiltrank) hinzufügen
+* Add unit tests (GUT)
 
 
 
