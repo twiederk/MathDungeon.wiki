@@ -1,0 +1,13 @@
+* all code committed to VCS
+* Tests: 0
+* create [pull request](https://github.com/twiederk/MathDungeon/pulls)
+* squash and merge pull request
+* pull main branch
+* deleted feature branch
+* exported project to create release artifact
+* create new [release in GitHub](https://github.com/twiederk/MathDungeon/releases)
+  * create tag
+  * add description to release
+  * upload artifact
+* move ideas to [Backlog](https://github.com/twiederk/MathDungeon/wiki/backlog)
+* send Know-How links to OnlineKnowHowList project
