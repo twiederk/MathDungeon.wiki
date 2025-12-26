@@ -15,9 +15,9 @@
 
 
 # To-Dos
-* Create folder enemies
-* Remove button from quiz dialog
-
+* Fix focus handling in quiz dialog
+  * Remove button from quiz dialog
+* Rename open_for() to show()
 
 
 # Know-How
