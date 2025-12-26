@@ -21,6 +21,11 @@
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Alle Monster vom Monster-Handbuch hinzufügen
 * Alle Monster von creatures.png hinzufügen
+* Türen hinzufügen
+* Treppen hinzufügen
+* Truhen hinzufügen
+* Gegenstände (Schwert, Helm, Heiltrank) hinzufügen
+
 
 
 ## Gegenstände
