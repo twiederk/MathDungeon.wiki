@@ -16,6 +16,9 @@
 
 
 # To-Dos
+* Rename MonsterStats to EnemyStats
+* Create folder enemies
+* Remove button from quiz dialog
 
 
 
