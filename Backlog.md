@@ -1,12 +1,12 @@
 # Ideen
-* Monster stellt Matheaufgabe
-  * bei falscher Antwort verliert der Spieler Lebenspunkte
+* Definition of Ready erstellen
+* Definition of Done erstellen
+* Spieler verliert bei falscher Antwort verliert der Spieler Lebenspunkte
 * Das Monster und der Spieler könnten sich gegenüberstehen und derjenige der Lebenspunkte verliert wird vom anderen gegen die Wand gedrängt
 * Dungeon aus Textdatei erstellen
 * Isometrische Ansicht
 * Titelscreen hinzufügen
 * You Won hinzufügen
-* Dungeon aus Textdatei erstellen
 * Dungeons von Tobias nachbauen
   * Die verlorene Burg
   * Das Tierlabyrinth
