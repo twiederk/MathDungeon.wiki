@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* Fix focus handling in quiz dialog
-  * Remove button from quiz dialog
 * Rename open_for() to show()
 
 
@@ -25,6 +23,8 @@
 
 
 # Ideas
+* Fix focus handling in quiz dialog
+  * It has problems with the arrow keys. Compare it with WASD control.
 * Display hit.png when player or enemie gets damage
 * Add DivisionExerciseGenerator
 * Add hit points
