@@ -1,9 +1,9 @@
 # Requirements
 ## Business
-* ✅ Ich brauche ein Schwert
 * Zeitlimit unterstützten
-* Spieler verliert bei falscher Antwort verliert der Spieler Lebenspunkte
-  * Hitpoints für Spieler hinzufügen
+* ✅ Ich brauche ein Schwert
+* ✅ Spieler verliert bei falscher Antwort Lebenspunkte
+  * ✅ Hitpoints für Spieler hinzufügen
 * ✅ Bug: Ertrunkener stellt keine Aufgaben
 * ✅ Durchgänge sind zu eng
 * ✅ Zugang zu "Gefängnis" fehlt
