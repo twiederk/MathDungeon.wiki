@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Zeitlimit unterstützten
+* ✅ Zeitlimit unterstützten
 * ✅ Ich brauche ein Schwert
 * ✅ Spieler verliert bei falscher Antwort Lebenspunkte
   * ✅ Hitpoints für Spieler hinzufügen
