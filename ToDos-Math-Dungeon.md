@@ -2,8 +2,8 @@
 ## Business
 * ✅ Bug: Ertrunkener stellt keine Aufgaben
 * ✅ Durchgänge sind zu eng
-* Zugang zu "Gefängnis" fehlt
-* Gitterstangen blockieren den Weg
+* ✅ Zugang zu "Gefängnis" fehlt
+* ✅ Gitterstangen blockieren den Weg
 * Fullscreen
 * Ich brauche ein Schwert
 * Zeitlimit unterstützten
