@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * ✅ Bug: Ertrunkener stellt keine Aufgaben
-* Durchgänge sind zu eng
+* ✅ Durchgänge sind zu eng
 * Zugang zu "Gefängnis" fehlt
 * Gitterstangen blockieren den Weg
 * Fullscreen
