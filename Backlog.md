@@ -25,6 +25,7 @@
 * Treppen hinzufügen
 * Truhen hinzufügen
 * Gegenstände (Schwert, Helm, Heiltrank) hinzufügen
+* Hitpoints für Spieler hinzufügen
 
 
 
