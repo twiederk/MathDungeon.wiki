@@ -6,7 +6,6 @@
 * Add SubstractionExerciseGenerator
 * Add MultiplicationExerciseGenerator
 * Create release in GitHub
-* Fix focus handling in quiz dialog
 
 
 ### Wiki
