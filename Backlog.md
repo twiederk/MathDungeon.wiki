@@ -1,7 +1,6 @@
 # Ideen
 * Monster stellt Matheaufgabe
   * bei falscher Antwort verliert der Spieler Lebenspunkte
-  * bei richtiger Antwort verliert das Monster Lebenspunkte
 * Das Monster und der Spieler könnten sich gegenüberstehen und derjenige der Lebenspunkte verliert wird vom anderen gegen die Wand gedrängt
 * Dungeon aus Textdatei erstellen
 * Isometrische Ansicht
@@ -12,6 +11,7 @@
   * Die verlorene Burg
   * Das Tierlabyrinth
   * Das Dragon-Dungeon
+* Hauptmenu zum Auswählen verschiedener Dungeons
 
 
 ## Gegenstände
