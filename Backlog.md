@@ -19,6 +19,8 @@
 * Add DivisionExerciseGenerator
 * Fix offset of creatures.png
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
+* Alle Monster vom Monster-Handbuch hinzufügen
+* Alle Monster von creatures.png hinzufügen
 
 
 ## Gegenstände
