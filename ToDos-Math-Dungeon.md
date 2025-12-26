@@ -5,7 +5,6 @@
 ## Technical
 * Add SubstractionExerciseGenerator
 * Add MultiplicationExerciseGenerator
-* Fix debugger warnings
 * Create release in GitHub
 * Fix focus handling in quiz dialog
 
@@ -16,7 +15,6 @@
 
 
 # To-Dos
-* Rename MonsterStats to EnemyStats
 * Create folder enemies
 * Remove button from quiz dialog
 
