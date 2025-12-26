@@ -1,4 +1,12 @@
 # Ideen
+* Ertrunkener stellt keine Aufgaben
+* Durchgänge sind zu eng
+* Ich brauche ein Schwert
+* Zeitlimit fehlt
+* Fullscreen
+* Piglin sagt Reihen auf
+* Zugang zu "Gefängnis" fehlt
+* Gitterstangen blockieren den Weg
 * Definition of Ready erstellen
 * Definition of Done erstellen
 * Spieler verliert bei falscher Antwort verliert der Spieler Lebenspunkte
@@ -6,6 +14,7 @@
 * Dungeon aus Textdatei erstellen
 * Isometrische Ansicht
 * Titelscreen hinzufügen
+  * Version anzeigen
 * You Won hinzufügen
 * Dungeons von Tobias nachbauen
   * Die verlorene Burg
