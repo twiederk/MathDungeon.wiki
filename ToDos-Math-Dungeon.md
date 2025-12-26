@@ -13,8 +13,9 @@
 
 
 ## Technical
-* Definition of Ready erstellen
-* Definition of Done erstellen
+* ✅ Definition of Ready erstellen
+* ✅ Definition of Done erstellen
+
 
 
 # To-Dos
