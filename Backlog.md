@@ -5,9 +5,10 @@
 * Titelscreen hinzufügen
   * Version anzeigen
 * You Won hinzufügen
+* Game Over hinzufügen
 * Fix focus handling in quiz dialog
   * It has problems with the arrow keys. Compare it with WASD 
-* Display hit.png when player or enemie gets damage
+* Display hit animation when player or enemie gets damage
 * Display hit points of player
 * Display hit points of enemy
 * Gegenstände (Schwert, Helm, Heiltrank) hinzufügen
