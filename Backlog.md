@@ -6,8 +6,6 @@
   * Version anzeigen
 * You Won hinzufügen
 * Game Over hinzufügen
-* Fix focus handling in quiz dialog
-  * It has problems with the arrow keys. Compare it with WASD 
 * Display hit animation when player or enemie gets damage
 * Display hit points of player
 * Display hit points of enemy
@@ -16,13 +14,11 @@
 
 ## Next
 * Fix offset of creatures.png
-
 * Dungeons von Tobias nachbauen
   * Die verlorene Burg
   * Das Tierlabyrinth
   * Das Dragon-Dungeon
 * Hauptmenu zum Auswählen verschiedener Dungeons
-* Add DivisionExerciseGenerator
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Türen hinzufügen
 * Display character sheet of player
