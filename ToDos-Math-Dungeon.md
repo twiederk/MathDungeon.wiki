@@ -17,4 +17,4 @@
 
 
 # Ideas
-* Add DivisionExerciseGeneratorWithRest
+* Add DivisionWithRemainderExerciseGenerator
