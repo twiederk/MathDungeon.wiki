@@ -5,7 +5,8 @@
 
 ## Technical
 * Fix focus handling in quiz dialog
-  * It has problems with the arrow keys. Compare it with WASD 
+  * Check solution in Dungeon Crawler and Dialogic
+  
 
 
 # To-Dos
