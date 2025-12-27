@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add DivisionExerciseGenerator
+* ✅ Add DivisionExerciseGenerator
 
 
 ## Technical
