@@ -1,7 +1,10 @@
 # Ideen
 
-## Now
+## New
 * Add DivisionWithRemainderExerciseGenerator
+* Add camera border to dungoen
+
+## Now
 * Fix focus handling in quiz dialog
   * Check solution in Dungeon Crawler and Dialogic
 * Titelscreen hinzufügen
