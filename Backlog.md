@@ -5,6 +5,7 @@
 * Add camera border to dungeon
 * items.png
 * Fix image of healing potion
+* Refactor Item.execute()
 
 
 ## Now
