@@ -1,9 +1,9 @@
 # Requirements
 ## Business
 * ✅ Fix tile und sword in first dungeon
+* ✅ Remove Antwort button from Quiz-Dialog when workaround with <enter> works
 * Fix image of healing potion
   * items.png
-* Remove Antwort button from Quiz-Dialog when workaround with <enter> works
 * Es fehlt Baby-Zombie, 1 LP
 * Zombie nur 2 LP
 * Sound effekt wenn Trank getrunken wird
