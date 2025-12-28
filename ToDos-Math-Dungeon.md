@@ -1,7 +1,8 @@
 # Requirements
 ## Business
 * ✅ Add DivisionExerciseGenerator
-
+* Add DivisionWithRemainderExerciseGenerator
+* Add TimeTableExeciseGenerator
 
 ## Technical
 * Fix focus handling in quiz dialog
@@ -17,4 +18,4 @@
 
 
 # Ideas
-* Add DivisionWithRemainderExerciseGenerator
+
