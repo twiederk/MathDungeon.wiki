@@ -1,20 +1,6 @@
 # Ideen
 
 ## Now
-* items.png
-* Fix image of healing potion
-* Refactor Item.execute()
-* Fix tile und sword in first dungeon
-* Remove Antwort button from Quiz-Dialog when workaround with <enter> works
-* Es fehlt Baby-Zombie, 1 LP
-* Zombie nur 2 LP
-* Sound effekt wenn Trank getrunken wird
-* Speichern und Laden von Character
-* Check all occurences of randi
-  * `print(randi() % 50)` # Prints a random integer between 0 and 49.
-  * `print(randi() % 51 + 10)` # Prints a random integer between 10 and 60
-* Add DivisionWithRemainderExerciseGenerator
-
 * Titelscreen hinzufügen
   * Version anzeigen
 * You Won hinzufügen
@@ -26,6 +12,7 @@
 
 
 ## Next
+* Refactor Item.execute()
 * Fix focus handling in quiz dialog
   * Check solution in Dungeon Crawler and Dialogic
 * Add camera border to dungeon
