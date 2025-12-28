@@ -1,8 +1,8 @@
 # Requirements
 ## Business
 * ✅ Add DivisionExerciseGenerator
+* ✅ Add TimesTableExeciseGenerator
 * Add DivisionWithRemainderExerciseGenerator
-* Add TimesTableExeciseGenerator
 * Add ONE additional on same map
 
 ## Technical
