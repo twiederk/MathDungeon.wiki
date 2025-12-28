@@ -1,7 +1,9 @@
 # Ideen
 
 ## Now
-* Piglin sagt Reihen auf
+* Add DivisionWithRemainderExerciseGenerator
+* Fix focus handling in quiz dialog
+  * Check solution in Dungeon Crawler and Dialogic
 * Titelscreen hinzufügen
   * Version anzeigen
 * You Won hinzufügen
@@ -15,7 +17,6 @@
 ## Next
 * Fix offset of creatures.png
 * Dungeons von Tobias nachbauen
-  * Die verlorene Burg
   * Das Tierlabyrinth
   * Das Dragon-Dungeon
 * Hauptmenu zum Auswählen verschiedener Dungeons
