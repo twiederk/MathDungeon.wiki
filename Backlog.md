@@ -2,7 +2,10 @@
 
 ## New
 * Add DivisionWithRemainderExerciseGenerator
-* Add camera border to dungoen
+* Add camera border to dungeon
+* items.png
+* Fix image of healing potion
+
 
 ## Now
 * Fix focus handling in quiz dialog
