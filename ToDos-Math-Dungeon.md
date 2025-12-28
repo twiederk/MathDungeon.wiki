@@ -2,10 +2,10 @@
 ## Business
 * ✅ Fix tile und sword in first dungeon
 * ✅ Remove Antwort button from Quiz-Dialog when workaround with <enter> works
+* ✅ Zombie nur 2 LP
 * Fix image of healing potion
   * items.png
 * Es fehlt Baby-Zombie, 1 LP
-* Zombie nur 2 LP
 * Sound effekt wenn Trank getrunken wird
 * Speichern und Laden von Character
 * Check all occurences of randi
