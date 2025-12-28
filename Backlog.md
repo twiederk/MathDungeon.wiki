@@ -1,6 +1,9 @@
 # Ideen
 
 ## New
+* Check all occurences of randi
+  * `print(randi() % 50)` # Prints a random integer between 0 and 49.
+  * `print(randi() % 51 + 10)` # Prints a random integer between 10 and 60
 * Add DivisionWithRemainderExerciseGenerator
 * Add camera border to dungeon
 * items.png
