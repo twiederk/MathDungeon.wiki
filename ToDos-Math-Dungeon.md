@@ -6,7 +6,7 @@
 * ✅ Use items.png for sword and healing potion
 * ✅ Check all occurences of randi
 * ✅ Fix image of healing potion
-* Es fehlt Baby-Zombie, 1 LP
+* ✅ Es fehlt Baby-Zombie, 1 LP
 * Add DivisionWithRemainderExerciseGenerator
 * Sound effekt wenn Trank getrunken wird
 * Speichern und Laden von Character
