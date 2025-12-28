@@ -3,6 +3,7 @@
 * ✅ Add DivisionExerciseGenerator
 * Add DivisionWithRemainderExerciseGenerator
 * Add TimesTableExeciseGenerator
+* Add ONE additional on same map
 
 ## Technical
 * Fix focus handling in quiz dialog
