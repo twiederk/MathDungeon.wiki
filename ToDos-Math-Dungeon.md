@@ -2,7 +2,7 @@
 ## Business
 * ✅ Add DivisionExerciseGenerator
 * Add DivisionWithRemainderExerciseGenerator
-* Add TimeTableExeciseGenerator
+* Add TimesTableExeciseGenerator
 
 ## Technical
 * Fix focus handling in quiz dialog
