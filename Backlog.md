@@ -1,5 +1,18 @@
 # Ideen
 
+## Feedback
+* Tierlabyrinth
+  * TNT wegsprengen um zum Endgegner zu kommen
+  * Es fehlt ein Wolf in der Eingangshalle
+  * Es fehlt ein Wolf im unteren ersten Raum
+  * Es fehlen Treppen
+  * Wenn man ein Skelett tötet erhält man Knochen um die Wölfe zu zähmen
+  * Es fehlt Baby-Zombie, 1 LP
+* Zombie nur 2 LP
+* Sound effekt wenn Trank getrunken wird
+* Speichern und Laden von Character
+
+
 ## New
 * Check all occurences of randi
   * `print(randi() % 50)` # Prints a random integer between 0 and 49.
