@@ -6,6 +6,8 @@
 * items.png
 * Fix image of healing potion
 * Refactor Item.execute()
+* Fix tile und sword in first dungeon
+* Remove Antwort button from Quiz-Dialog when workaround with <enter> works
 
 
 ## Now
