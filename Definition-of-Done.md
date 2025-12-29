@@ -1,4 +1,4 @@
-* all code committed to VCS
+* all code committed and pushed to VCS
 * Tests: 0
 * create [pull request](https://github.com/twiederk/MathDungeon/pulls)
   * squash and merge pull request
