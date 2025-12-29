@@ -29,6 +29,9 @@
     * Es fehlen Treppen
     * Wenn man ein Skelett tötet erhält man Knochen um die Wölfe zu zähmen
   * Das Dragon-Dungeon
+  * Nether Dungeon
+    * viele lebende Piglins mit 8 Lebenspunkten und 1 Schaden
+* Lava Blöck => sofort tot
 * Hauptmenu zum Auswählen verschiedener Dungeons
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Türen hinzufügen
