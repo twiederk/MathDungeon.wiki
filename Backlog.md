@@ -35,6 +35,7 @@
 
 
 ## Later
+* Respawn killed enemies in spawn room. When enemy is killed in spawn room, it is gone.
 * Provide web version
 * Das Monster und der Spieler könnten sich gegenüberstehen und derjenige der Lebenspunkte verliert wird vom anderen gegen die Wand gedrängt
 * Dungeon aus Textdatei erstellen
