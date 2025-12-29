@@ -1,8 +1,9 @@
 # Requirements
 ## Business
-* Titelscreen hinzufügen
-  * Save and load of character
-  * Version anzeigen
+* ✅ Add titel screen
+* ✅ Display version
+* Save and load of character
+
 
 
 ## Technical
