@@ -1,18 +1,17 @@
 # Ideen
 
 ## Now
-* Titelscreen hinzufügen
-  * Version anzeigen
+* Create icon for MathDungeon
 * You Won hinzufügen
 * Game Over hinzufügen
 * Display hit animation when player or enemie gets damage
 * Display hit points of player
 * Display hit points of enemy
-* Gegenstände (Schwert, Helm, Heiltrank) hinzufügen
+* Add helmet as item
 
 
 ## Next
-* Refactor Item.execute()
+* Enemy can move to catch player
 * Fix focus handling in quiz dialog
   * Check solution in Dungeon Crawler and Dialogic
 * Add camera border to dungeon
@@ -40,14 +39,9 @@
 * Add unit tests (GUT)
 * Treppen hinzufügen
 * Truhen hinzufügen
-
-
-## Gegenstände
-* Schwert =>  Schaden: 2
-* Lederrüstung => Rüstung: 1
-* Heiltrank => Heilt alle Lebenspunkte
 * Schild => Abwehren einer Aufgabe
 * Bogen => kein Schaden bei falscher Antwort
+* Lederrüstung => Rüstung: 1
 
 
 ## Konsolenversion
