@@ -10,7 +10,7 @@
 * ✅ Add DivisionWithRemainderExerciseGenerator
 * ✅ Sound effekt wenn Trank getrunken wird
 * ✅ Support answer "1 r1" and "1 R1"
-* Create quiz folder
+* ✅ Create quiz folder
 
 
 ## Technical
