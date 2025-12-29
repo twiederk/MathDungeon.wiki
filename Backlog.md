@@ -6,12 +6,14 @@
 * Add better sword in dungeon 2
 * Add dungeon 3
 * Add animals
-* Play sound when sword is picked up, look for Zelda success sound
-* Play sound when enderman is defeated
+* Play sound when animal is picked up.
+* Play sound when sword is picked up
+* Play sound when enderman is defeated, look for Zelda success sound
 * Create icon for MathDungeon
 
 
 ## Next
+* Animals should follow the player
 * You Won hinzufügen
 * Display hit animation when player or enemie gets damage
 * Enemy can move to catch player
