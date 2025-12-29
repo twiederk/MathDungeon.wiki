@@ -27,4 +27,5 @@
 # Ideas
 * Enemy can move to catch player
 * Speichern und Laden von Character
+* Create icon for MathDungeon
 
