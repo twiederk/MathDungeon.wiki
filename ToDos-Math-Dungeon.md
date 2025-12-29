@@ -1,8 +1,5 @@
 # Requirements
 ## Business
-* ✅ Add titel screen
-* ✅ Display version
-* ✅ Save and load of character
 
 
 
@@ -18,6 +15,5 @@
 
 
 # Ideas
-* Provide web version
 
 
