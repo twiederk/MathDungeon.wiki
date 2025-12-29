@@ -9,9 +9,8 @@
 * ✅ Es fehlt Baby-Zombie, 1 LP
 * ✅ Add DivisionWithRemainderExerciseGenerator
 * ✅ Sound effekt wenn Trank getrunken wird
-* Speichern und Laden von Character
-* Create quiz folder
 * ✅ Support answer "1 r1" and "1 R1"
+* Create quiz folder
 
 
 ## Technical
@@ -27,4 +26,5 @@
 
 # Ideas
 * Enemy can move to catch player
+* Speichern und Laden von Character
 
