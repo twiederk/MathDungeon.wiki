@@ -3,7 +3,7 @@
 * ✅ Place drown in other room in dungeon 1
 * ✅ Drown change back to addition
 * ✅ Add creeper (type: division with remainder, hit_points: 3)
-* Piglin should ask for time tables again
+* ✅ Piglin should ask for time tables again
 * Game Over hinzufügen
   * How to restart when player died?
 * Display hit points of player
