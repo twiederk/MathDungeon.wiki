@@ -2,7 +2,7 @@
 ## Business
 * ✅ Add titel screen
 * ✅ Display version
-* Save and load of character
+* ✅ Save and load of character
 
 
 
