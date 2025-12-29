@@ -1,20 +1,18 @@
 # Ideen
 
-## New
-
-
 ## Now
-* Place a better swort in dungeon 2, to fight against Elderdragon in dungeon 3
+* Display hit points of enemy
+* Add helmet as item
+* Add bettewr sword in dungeon 2
 * Add dungeon 3
 * Play sound when sword is picked up, look for Zelda success sound
 * Play sound when enderman is defeated
 * Create icon for MathDungeon
-* You Won hinzufügen
-* Display hit animation when player or enemie gets damage
-* Add helmet as item
 
 
 ## Next
+* You Won hinzufügen
+* Display hit animation when player or enemie gets damage
 * Enemy can move to catch player
 * Fix focus handling in quiz dialog
   * Check solution in Dungeon Crawler and Dialogic
