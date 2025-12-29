@@ -11,7 +11,7 @@
 * ✅ Sound effekt wenn Trank getrunken wird
 * Speichern und Laden von Character
 * Create quiz folder
-* Support answer "1 r1" and "1 R1"
+* ✅ Support answer "1 r1" and "1 R1"
 
 
 ## Technical
