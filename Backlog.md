@@ -5,6 +5,7 @@
 * Add helmet as item
 * Add better sword in dungeon 2
 * Add dungeon 3
+* Add animals
 * Play sound when sword is picked up, look for Zelda success sound
 * Play sound when enderman is defeated
 * Create icon for MathDungeon
