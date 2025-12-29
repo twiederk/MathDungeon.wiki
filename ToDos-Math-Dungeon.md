@@ -8,9 +8,10 @@
 * ✅ Fix image of healing potion
 * ✅ Es fehlt Baby-Zombie, 1 LP
 * ✅ Add DivisionWithRemainderExerciseGenerator
-* Sound effekt wenn Trank getrunken wird
+* ✅ Sound effekt wenn Trank getrunken wird
 * Speichern und Laden von Character
 * Create quiz folder
+* Support answer "1 r1" and "1 R1"
 
 
 ## Technical
