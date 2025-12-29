@@ -3,7 +3,7 @@
 ## Now
 * Display hit points of enemy
 * Add helmet as item
-* Add bettewr sword in dungeon 2
+* Add better sword in dungeon 2
 * Add dungeon 3
 * Play sound when sword is picked up, look for Zelda success sound
 * Play sound when enderman is defeated
