@@ -2,7 +2,7 @@
 * Tests: 0
 * create [pull request](https://github.com/twiederk/MathDungeon/pulls)
   * squash and merge pull request
-* pull main branch
+* checkout and pull main branch
 * exported project to create release artifact
 * smoke test created artifact
 * deleted feature branch
