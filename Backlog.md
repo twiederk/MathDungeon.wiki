@@ -1,5 +1,20 @@
 # Ideen
 
+## New
+* Place drown in other room in dungeon 1
+* Place a better swort in dungeon 2, to fight against Elderdragon in dungeon 3
+* Add dungeon 3
+* Display hit points of player as hearts
+* Add creeper (type: division with remainder, hit_points: 3)
+* Drow change back to addition
+* Bug: When player dies. This is saved with zero or less hitpoints. When game is loaded the player is already dead. Avoid saving dead players.
+* Check fullscreen mode
+* How to restart when player died?
+* Piglin should ask for time tables again
+* Play sound when sword is picked up, look for Zelda success sound
+* Play sound when enderman is defeated
+
+
 ## Now
 * Create icon for MathDungeon
 * You Won hinzufügen
