@@ -1,12 +1,12 @@
 # Requirements
 ## Business
 * ✅ Bug: Drown is placed in wall in Tierlabyrinth dungeon
+* ✅ Creeper: hit points: 4
+* ✅ Remove time table form Enderdragon
 * Create icon for MathDungeon
 * Bug: max_health is not set for health bar when game is loaded
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
-* Remove time table form Enderman and Enderdragon
 * Display weapon_damage and armor
-* Creeper: hit points: 4
 
 
 ## Technical
