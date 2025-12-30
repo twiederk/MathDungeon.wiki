@@ -23,3 +23,4 @@
 
 
 # Ideas
+* Add pause menu
