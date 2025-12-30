@@ -4,12 +4,12 @@
 * Play sound when animal is picked up.
 * Play sound when sword is picked up
 * Play sound when enderman is defeated, look for Zelda success sound
-* Add more animals (armadillo, forg, pig)
+* Create icon for MathDungeon
 
 
 ## Next
+* Add more animals (armadillo, forg, pig)
 * Add skeleton with helmet
-* Create icon for MathDungeon
 * Add pause menu
 * Fix damage bonus of animals
 * Animals should follow the player
