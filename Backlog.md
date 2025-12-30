@@ -1,6 +1,21 @@
-# Ideen
+# Ideas
+
+## New
+* Creeper: hit points: 4
+* Check damage of Enderman while carring a helment
+* Wolf pick up sound: Wau
+* Quiz dialog should not depend on pause mode, it should have a quiz_mode flag, because pause mode is for pause menu only
+* Check behavior of grap_click_focus
+* Bug: max_health is not set for health bar when game is loaded
+* Bug: Drown is places in wall in Tierlabyrinth dungeon
+* Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
+* Remove time table form Enderman and Enderdragon
+* Add title image
+* Add screenshot to readme.md
+
 
 ## Now
+* Add unit tests (GUT)
 * Play sound when animal is picked up.
 * Play sound when sword is picked up
 * Play sound when enderman is defeated, look for Zelda success sound
@@ -43,7 +58,6 @@
 * Isometrische Ansicht
 * Alle Monster vom Monster-Handbuch hinzufügen
 * Alle Monster von creatures.png hinzufügen
-* Add unit tests (GUT)
 * Treppen hinzufügen
 * Truhen hinzufügen
 * Schild => Abwehren einer Aufgabe
