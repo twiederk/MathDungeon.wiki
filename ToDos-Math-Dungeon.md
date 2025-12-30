@@ -1,8 +1,8 @@
 # Requirements
 ## Business
+* ✅ Bug: Drown is placed in wall in Tierlabyrinth dungeon
 * Create icon for MathDungeon
 * Bug: max_health is not set for health bar when game is loaded
-* Bug: Drown is places in wall in Tierlabyrinth dungeon
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
 * Remove time table form Enderman and Enderdragon
 * Display weapon_damage and armor
