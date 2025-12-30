@@ -12,6 +12,7 @@
 * Remove time table form Enderman and Enderdragon
 * Add title image
 * Add screenshot to readme.md
+* Display weapon_damage and armor
 
 
 ## Now
