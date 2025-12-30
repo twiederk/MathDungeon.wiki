@@ -11,6 +11,7 @@
 * Add skeleton with helmet
 * Create icon for MathDungeon
 * Add pause menu
+* Fix damage bonus of animals
 * Animals should follow the player
 * You Won hinzufügen
 * Display hit animation when player or enemie gets damage
