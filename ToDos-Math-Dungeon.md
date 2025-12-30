@@ -1,9 +1,19 @@
 # Requirements
 ## Business
-
+* Create icon for MathDungeon
+* Bug: max_health is not set for health bar when game is loaded
+* Bug: Drown is places in wall in Tierlabyrinth dungeon
+* Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
+* Remove time table form Enderman and Enderdragon
+* Display weapon_damage and armor
+* Creeper: hit points: 4
 
 
 ## Technical
+* Quiz dialog should not depend on pause mode, it should have a quiz_mode flag, because pause mode is for pause menu only
+* Check behavior of grap_click_focus
+* Add unit tests (GUT)
+  * Check damage of Enderman while carring a helmet
   
 
 
