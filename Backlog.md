@@ -2,7 +2,7 @@
 
 ## New
 * Creeper: hit points: 4
-* Check damage of Enderman while carring a helment
+* Check damage of Enderman while carring a helmet
 * Wolf pick up sound: Wau
 * Quiz dialog should not depend on pause mode, it should have a quiz_mode flag, because pause mode is for pause menu only
 * Check behavior of grap_click_focus
