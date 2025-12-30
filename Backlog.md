@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Better sprite for Enderdragon
 
 
 ## Now
