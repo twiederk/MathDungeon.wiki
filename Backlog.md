@@ -1,10 +1,16 @@
 # Ideen
 
 ## Now
-* Create icon for MathDungeon
+* Play sound when animal is picked up.
+* Play sound when sword is picked up
+* Play sound when enderman is defeated, look for Zelda success sound
+* Add more animals (armadillo, forg, pig)
 
 
 ## Next
+* Add skeleton with helmet
+* Create icon for MathDungeon
+* Add pause menu
 * Animals should follow the player
 * You Won hinzufügen
 * Display hit animation when player or enemie gets damage
@@ -13,17 +19,15 @@
   * Check solution in Dungeon Crawler and Dialogic
 * Add camera border to dungeon
 * Fix offset of creatures.png
+* Show name of dungeon
 * Dungeons von Tobias nachbauen
   * Das Tierlabyrinth
     * TNT wegsprengen um zum Endgegner zu kommen
-    * Es fehlt ein Wolf in der Eingangshalle
-    * Es fehlt ein Wolf im unteren ersten Raum
     * Es fehlen Treppen
     * Wenn man ein Skelett tötet erhält man Knochen um die Wölfe zu zähmen
-  * Das Dragon-Dungeon
   * Nether Dungeon
     * viele lebende Piglins mit 8 Lebenspunkten und 1 Schaden
-* Lava Blöck => sofort tot
+* Lava Block => sofort tot
 * Hauptmenu zum Auswählen verschiedener Dungeons
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Türen hinzufügen
