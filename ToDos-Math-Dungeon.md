@@ -26,4 +26,6 @@
 * Check behavior of grap_click_focus
 * Add unit tests (GUT)
   * Check damage of Enderman while carring a helmet
+* Delete Kotlin code
+* Deactivate hardware acceleration for Godot on private PC
 
