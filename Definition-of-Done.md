@@ -5,10 +5,10 @@
 * checkout and pull main branch
 * exported project to create release artifact
 * smoke test created artifact
-* deleted feature branch
 * create new [release in GitHub](https://github.com/twiederk/MathDungeon/releases)
   * create tag
   * add description to release
   * upload artifact
+* deleted feature branch
 * move ideas to [Backlog](https://github.com/twiederk/MathDungeon/wiki/backlog)
 * send Know-How links to OnlineKnowHowList project
