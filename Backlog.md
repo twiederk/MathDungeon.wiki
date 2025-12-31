@@ -11,7 +11,6 @@
 
 
 ## Next
-* Add title image
 * Add screenshot to readme.md
 * Add more animals (armadillo, forg, pig)
 * Add skeleton with helmet
