@@ -3,6 +3,7 @@
 * ✅ Bug: Drown is placed in wall in Tierlabyrinth dungeon
 * ✅ Creeper: hit points: 4
 * ✅ Remove time table form Enderdragon
+* ✅ Add title image
 * Create icon for MathDungeon
   * Add missing resolutions
 * Bug: max_health is not set for health bar when game is loaded
