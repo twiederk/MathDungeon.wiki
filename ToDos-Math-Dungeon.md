@@ -4,6 +4,7 @@
 * ✅ Creeper: hit points: 4
 * ✅ Remove time table form Enderdragon
 * Create icon for MathDungeon
+  * Add missing resolutions
 * Bug: max_health is not set for health bar when game is loaded
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
 * Display weapon_damage and armor
