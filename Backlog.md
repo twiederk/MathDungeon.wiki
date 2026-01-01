@@ -12,6 +12,7 @@
 
 
 ## Now
+* Add missing resolutions of icon
 * Fix damage bonus of animals
 * Bug: max_health is not set for health bar when game is loaded
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
