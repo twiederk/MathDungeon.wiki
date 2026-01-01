@@ -1,12 +1,12 @@
 # Requirements
 ## Business
-* Display weapon_damage and armor
-* Add missing resolutions of icon
+* ✅ Display weapon_damage and armor
 
 
 
 ## Technical
 * ✅ Delete Kotlin code
+* Add missing resolutions of icon
   
 
 
