@@ -1,5 +1,7 @@
 # Requirements
 ## Business
+* Add pause menu
+  * Quiz dialog should not depend on pause mode, it should have a quiz_mode flag, because pause mode is for pause menu only
 
 
 
