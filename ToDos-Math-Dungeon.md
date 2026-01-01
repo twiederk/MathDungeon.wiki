@@ -4,7 +4,8 @@
 
 
 ## Technical
-  
+* Add missing resolutions of icon
+
 
 
 # To-Dos
