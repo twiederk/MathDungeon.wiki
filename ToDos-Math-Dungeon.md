@@ -10,7 +10,7 @@
 
 
 ## Technical
-* Check behavior of grap_click_focus
+* ✅ Check behavior of grap_click_focus
 * ✅ Add missing resolutions of icon (128, 64, 48, 32, 16)
 
 
