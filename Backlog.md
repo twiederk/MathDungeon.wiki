@@ -10,6 +10,7 @@
 6. Nächstes Dungeon 4 hinzufügen
 
 
+
 ## Now
 * Delete Kotlin code
 * Deactivate hardware acceleration for Godot on private PC
@@ -44,7 +45,7 @@
 * Show name of dungeon
 * Dungeons von Tobias nachbauen
   * Das Tierlabyrinth
-    * TNT wegsprengen um zum Endgegner zu kommen
+    * TNT mit Feuerzeug zünden, um Wand wegsprengen um zum Endgegner zu kommen
     * Es fehlen Treppen
     * Wenn man ein Skelett tötet erhält man Knochen um die Wölfe zu zähmen
   * Nether Dungeon
@@ -53,6 +54,7 @@
 * Hauptmenu zum Auswählen verschiedener Dungeons
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Türen hinzufügen
+  * Türen sollen sich öffnen und schließen, aber nur für den Spieler
 * Display character sheet of player
 
 
