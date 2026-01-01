@@ -2,10 +2,10 @@
 ## Business
 * ✅ Remove division with remainder from Enderman and Enderdragon
 * ✅ Companions should not overlap!!!
+* ✅ Items must be better guarded by enemies
+* Companion (wolf) should make a sound when picked up: Wau
 * Add pause menu
   * Quiz dialog should not depend on pause mode, it should have a quiz_mode flag, because pause mode is for pause menu only
-* Items must be better guarded by enemies
-* Companion (wolf) should make a sound when picked up: Wau
 * Fix damage bonus of animals
 
 
