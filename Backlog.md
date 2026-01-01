@@ -15,7 +15,6 @@
 * Fix damage bonus of animals
 * Bug: max_health is not set for health bar when game is loaded
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
-* Quiz dialog should not depend on pause mode, it should have a quiz_mode flag, because pause mode is for pause menu only
 * Check behavior of grap_click_focus
 * Add unit tests (GUT)
   * Check damage of Enderman while carring a helmet
@@ -29,7 +28,6 @@
 * Add screenshot to readme.md
 * Add more animals (armadillo, forg, pig)
 * Add skeleton with helmet
-* Add pause menu
 * You Won hinzufügen
 * Display hit animation when player or enemie gets damage
 * Enemy can move to catch player
