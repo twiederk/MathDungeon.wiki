@@ -4,8 +4,7 @@
 * ✅ Companions should not overlap!!!
 * ✅ Items must be better guarded by enemies
 * ✅ Companion (wolf) should make a sound when picked up: Wau
-* Add pause menu
-  * Quiz dialog should not depend on pause mode, it should have a quiz_mode flag, because pause mode is for pause menu only
+* ✅ Add pause menu
 * Fix damage bonus of animals
 
 
