@@ -9,6 +9,10 @@
 6. Nächstes Dungeon 4 hinzufügen
 
 ## New
+* Bug: Keyboard input is not working pause menu
+* Change text from "Zum Hauptmenu" to "Hauptmenü"
+* Remove QuitButton from pause menu
+
 
 
 ## Now
