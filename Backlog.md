@@ -1,14 +1,14 @@
 # Ideas
-* Animals should follow the player
 
-
-## New
+## Priority list of Tobias
 1. ✅ Schadensanzeige
-2. Wolf läuft hinter mir her
+2. ✅ Wolf läuft hinter mir her
 3. Besserer Helm (hinter Enderdrache)
 4. Pickup only better items
 5. Spiel mit ESC beantworten (Pause Menü) 
 6. Nächstes Dungeon 4 hinzufügen
+
+## New
 
 
 ## Now
