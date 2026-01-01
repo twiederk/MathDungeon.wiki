@@ -5,7 +5,6 @@
 * ✅ Items must be better guarded by enemies
 * ✅ Companion (wolf) should make a sound when picked up: Wau
 * ✅ Add pause menu
-* Fix damage bonus of animals
 
 
 ## Technical
