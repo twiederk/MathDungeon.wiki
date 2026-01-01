@@ -5,13 +5,14 @@
 2. ✅ Wolf läuft hinter mir her
 3. Besserer Helm (hinter Enderdrache)
 4. Pickup only better items
-5. Spiel mit ESC beantworten (Pause Menü) 
+5. ✅ Spiel mit ESC beantworten (Pause Menü) 
 6. Nächstes Dungeon 4 hinzufügen
 
 ## New
 
 
 ## Now
+* Fix damage bonus of animals
 * Bug: max_health is not set for health bar when game is loaded
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
 * Add unit tests (GUT)
