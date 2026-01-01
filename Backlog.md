@@ -9,7 +9,12 @@
 6. Nächstes Dungeon 4 hinzufügen
 
 ## New
-
+* Items must be better guarded by enemies
+* Companion (wolf) should make a sound when picked up
+* Companions should not overlap!!!
+* Save and load companions
+* Improve quality of tiles
+* Remove division with remainder from Enderman and Enderdragon
 
 ## Now
 * Fix damage bonus of animals
