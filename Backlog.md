@@ -1,4 +1,5 @@
 # Ideas
+* Animals should follow the player
 
 
 ## New
@@ -11,6 +12,7 @@
 
 
 ## Now
+* Fix damage bonus of animals
 * Bug: max_health is not set for health bar when game is loaded
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
 * Quiz dialog should not depend on pause mode, it should have a quiz_mode flag, because pause mode is for pause menu only
@@ -28,8 +30,6 @@
 * Add more animals (armadillo, forg, pig)
 * Add skeleton with helmet
 * Add pause menu
-* Fix damage bonus of animals
-* Animals should follow the player
 * You Won hinzufügen
 * Display hit animation when player or enemie gets damage
 * Enemy can move to catch player
@@ -66,15 +66,3 @@
 * Schild => Abwehren einer Aufgabe
 * Bogen => kein Schaden bei falscher Antwort
 * Lederrüstung => Rüstung: 1
-
-
-## Konsolenversion
-* Bug: Kollision mit Goblin funktioniert nicht
-* Tests erstellen
-* Farben verwenden
-* Monster als Buchstaben auf der Karte
-* Eigenschaften der Monster
-  * Lebenspunkte (Anzahl Aufgaben)
-  * unterstützte Operatoren (+, -, *, /)
-  * Zahlenbereich (1-10, 1-100, 1-1000)
-  * Zeitlimit zum Antworten
