@@ -9,8 +9,6 @@
 
 
 ## Technical
-* Add unit tests (GUT)
-  * Check damage of Enderman while carring a helmet
 
 
 
