@@ -6,7 +6,7 @@
 3. ✅ Besserer Helm (hinter Enderdrache)
 4. ✅ Pickup only better items
 5. ✅ Spiel mit ESC beantworten (Pause Menü) 
-6. Nächstes Dungeon 4 hinzufügen
+6. ✅ Nächstes Dungeon 4 hinzufügen
 
 ## New
 
