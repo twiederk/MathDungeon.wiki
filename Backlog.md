@@ -12,12 +12,11 @@
 
 
 ## Now
-* Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
-* Add unit tests (GUT)
-* Block player from leaving the map
 
 
 ## Next
+* Add unit tests (GUT)
+* Block player from leaving the map
 * Save and load companions
 * Improve quality of tiles
 * Better sprite for Enderdragon
