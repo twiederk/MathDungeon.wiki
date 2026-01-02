@@ -12,11 +12,20 @@
 
 
 ## Now
+* Block player from leaving the map
+* Add camera border to dungeon
+* Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
+* Türen hinzufügen
+  * Türen sollen sich öffnen und schließen, aber nur für den Spieler
+* Nether Dungeon
+  * viele lebende Piglins mit 8 Lebenspunkten und 1 Schaden
+* Lava Block => sofort tot
+* Fix offset of creatures.png
+
 
 
 ## Next
 * Add unit tests (GUT)
-* Block player from leaving the map
 * Save and load companions
 * Improve quality of tiles
 * Better sprite for Enderdragon
@@ -28,21 +37,13 @@
 * Enemy can move to catch player
 * Fix focus handling in quiz dialog
   * Check solution in Dungeon Crawler and Dialogic
-* Add camera border to dungeon
-* Fix offset of creatures.png
 * Show name of dungeon (Die verlassene Bufg, Das Tierlabyrith, Das Dragondungeon, Die Villa)
 * Dungeons von Tobias nachbauen
   * Das Tierlabyrinth
     * TNT mit Feuerzeug zünden, um Wand wegsprengen um zum Endgegner zu kommen
     * Es fehlen Treppen
     * Wenn man ein Skelett tötet erhält man Knochen um die Wölfe zu zähmen
-  * Nether Dungeon
-    * viele lebende Piglins mit 8 Lebenspunkten und 1 Schaden
-* Lava Block => sofort tot
 * Hauptmenu zum Auswählen verschiedener Dungeons
-* Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
-* Türen hinzufügen
-  * Türen sollen sich öffnen und schließen, aber nur für den Spieler
 * Display character sheet of player
 
 
