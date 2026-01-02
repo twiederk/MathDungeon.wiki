@@ -6,6 +6,9 @@
 
 
 ## New
+* Create castle which is guarded by angry villagers
+* Angry villagers can shoot with crossbow. Hit by crossbow causes one exercise
+* Shield allows to get a new exercise
 
 
 ## Now
