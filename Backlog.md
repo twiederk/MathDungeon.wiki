@@ -2,12 +2,14 @@
 
 ## Priority list of Tobias
 1. Speichern der Wölfe
+1. Engstellen entfernen
 
 
 ## New
 
 
 ## Now
+* Remove iron sword
 * Block player from leaving the map
 * Add camera border to dungeon
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
