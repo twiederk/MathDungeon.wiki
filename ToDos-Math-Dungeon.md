@@ -16,7 +16,7 @@
 
 
 # To-Dos
-
+* @onready var quiz: Control = get_node("../QuizDialog") => use absolute path
 
 
 # Know-How
