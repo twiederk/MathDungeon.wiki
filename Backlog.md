@@ -9,6 +9,7 @@
 6. Nächstes Dungeon 4 hinzufügen
 
 ## New
+* Player can't cross borders of map
 
 
 ## Now
