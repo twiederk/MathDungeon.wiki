@@ -12,7 +12,6 @@
 
 
 ## Now
-* Bug: max_health is not set for health bar when game is loaded
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
 * Add unit tests (GUT)
 * Block player from leaving the map
