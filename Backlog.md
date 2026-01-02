@@ -9,20 +9,11 @@
 6. Nächstes Dungeon 4 hinzufügen
 
 ## New
-* Bug: Keyboard input is not working pause menu
-* Change text from "Zum Hauptmenu" to "Hauptmenü"
-* Remove QuitButton from pause menu
-
 
 
 ## Now
-* Fix damage bonus of animals
 * Bug: max_health is not set for health bar when game is loaded
 * Bug: StartGuiButton was missing after being defeated by Enderdragon. Is it a timeout problem?
-* Add unit tests (GUT)
-  * Check damage of Enderman while carring a helmet
-* Play sound when sword is picked up
-* Play sound when enderman is defeated, look for Zelda success sound
 
 
 ## Next
