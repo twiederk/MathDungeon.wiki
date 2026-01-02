@@ -30,7 +30,7 @@
   * Check solution in Dungeon Crawler and Dialogic
 * Add camera border to dungeon
 * Fix offset of creatures.png
-* Show name of dungeon
+* Show name of dungeon (Die verlassene Bufg, Das Tierlabyrith, Das Dragondungeon, Die Villa)
 * Dungeons von Tobias nachbauen
   * Das Tierlabyrinth
     * TNT mit Feuerzeug zünden, um Wand wegsprengen um zum Endgegner zu kommen
