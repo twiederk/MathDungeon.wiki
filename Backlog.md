@@ -6,7 +6,7 @@
 
 
 ## New
-
+* Every enemy should have a time limit
 
 ## Now
 * Türen hinzufügen
