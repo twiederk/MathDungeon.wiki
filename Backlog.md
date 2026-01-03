@@ -6,6 +6,8 @@
 
 
 ## New
+* Bug: Version is not visible on StartGui
+
 
 ## Now
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
