@@ -1,16 +1,14 @@
 # Ideas
 
 ## Priority list of Tobias
-1. Speichern der Wölfe
+1. ✅ Speichern der Wölfe
 1. ✅ Engstellen entfernen
 
 
 ## New
-* Every enemy should have a time limit
 
 ## Now
-* Türen hinzufügen
-  * Türen sollen sich öffnen und schließen, aber nur für den Spieler
+* Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Nether Dungeon
   * viele lebende Piglins mit 8 Lebenspunkten und 1 Schaden
 * Lava Block => sofort tot
@@ -22,6 +20,9 @@
 
 
 ## Next
+* Every enemy should have a time limit
+* Türen hinzufügen
+  * Türen sollen sich öffnen und schließen, aber nur für den Spieler
 * Create castle which is guarded by angry villagers
 * Angry villagers can shoot with crossbow. Hit by crossbow causes one exercise
 * Shield allows to get a new exercise
