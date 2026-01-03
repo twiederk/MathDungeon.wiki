@@ -6,30 +6,25 @@
 
 
 ## New
-* Create castle which is guarded by angry villagers
-* Angry villagers can shoot with crossbow. Hit by crossbow causes one exercise
-* Shield allows to get a new exercise
 
 
 ## Now
-* Remove iron sword
-* Block player from leaving the map
-* Add camera border to dungeon
-* Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Türen hinzufügen
   * Türen sollen sich öffnen und schließen, aber nur für den Spieler
 * Nether Dungeon
   * viele lebende Piglins mit 8 Lebenspunkten und 1 Schaden
 * Lava Block => sofort tot
 * Fix offset of creatures.png
+* Add unit tests (GUT)
+* Improve quality of tiles
+* Better sprite for Enderdragon
 
 
 
 ## Next
-* Add unit tests (GUT)
-* Save and load companions
-* Improve quality of tiles
-* Better sprite for Enderdragon
+* Create castle which is guarded by angry villagers
+* Angry villagers can shoot with crossbow. Hit by crossbow causes one exercise
+* Shield allows to get a new exercise
 * Add screenshot to readme.md
 * Add more animals (armadillo, forg, pig)
 * Add skeleton with helmet
@@ -58,6 +53,3 @@
 * Alle Monster von creatures.png hinzufügen
 * Treppen hinzufügen
 * Truhen hinzufügen
-* Schild => Abwehren einer Aufgabe
-* Bogen => kein Schaden bei falscher Antwort
-* Lederrüstung => Rüstung: 1
