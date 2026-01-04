@@ -1,19 +1,14 @@
 # Ideas
 
 ## Priority list of Tobias
-1. ✅ Speichern der Wölfe
-1. ✅ Engstellen entfernen
+1. Nether Dungeon
 
 
 ## New
-* Bug: Version is not visible on StartGui
 
 
 ## Now
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
-* Nether Dungeon
-  * viele lebende Piglins mit 8 Lebenspunkten und 1 Schaden
-* Lava Block => sofort tot
 * Fix offset of creatures.png
 * Add unit tests (GUT)
 * Improve quality of tiles
