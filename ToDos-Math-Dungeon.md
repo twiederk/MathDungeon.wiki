@@ -1,8 +1,6 @@
 # Requirements
 
 ## Business
-* ✅ Bug: Version is not visible on StartGui
-* ✅ Nether Dungeon
 
 
 
