@@ -1,7 +1,7 @@
 # Ideas
 
 ## Priority list of Tobias
-1. Nether Dungeon
+1. ✅ Nether Dungeon
 
 
 ## New
