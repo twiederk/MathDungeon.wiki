@@ -11,12 +11,12 @@
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Fix offset of creatures.png
 * Add unit tests (GUT)
-* Improve quality of tiles
 * Better sprite for Enderdragon
 
 
 
 ## Next
+* Lava Block => sofort tot
 * Every enemy should have a time limit
 * Türen hinzufügen
   * Türen sollen sich öffnen und schließen, aber nur für den Spieler
