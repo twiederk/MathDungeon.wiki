@@ -8,13 +8,12 @@
 
 
 ## Now
-* Add unit tests (GUT)
-* Fix offset of creatures.png
-* Better sprite for Enderdragon
-
 
 
 ## Next
+* Add unit tests (GUT)
+* Fix offset of creatures.png
+* Better sprite for Enderdragon
 * Lava Block => sofort tot
 * Every enemy should have a time limit
 * Türen hinzufügen
