@@ -29,7 +29,7 @@
 * Enemy can move to catch player
 * Fix focus handling in quiz dialog
   * Check solution in Dungeon Crawler and Dialogic
-* Show name of dungeon (Die verlassene Bufg, Das Tierlabyrith, Das Dragondungeon, Die Villa)
+* Show name of dungeon (Die verlassene Burg, Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa)
 * Dungeons von Tobias nachbauen
   * Das Tierlabyrinth
     * TNT mit Feuerzeug zünden, um Wand wegsprengen um zum Endgegner zu kommen
