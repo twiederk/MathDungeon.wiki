@@ -1,26 +1,20 @@
 # Ideas
 
 ## Priority list of Tobias
-
+* Lava Block => Ask one exercise, if answered wrong the player dies instantly
 
 
 ## New
-* Bug: after losing a quiz by timeout no button appears
-* Bug: Forum sword should have damage 3
-* Add portal to return from nether to main level
-* Ghast: no armour, but damage 2
-* Piglin: damage 2
-* Piglin Boss: damage 3
 
 
 ## Now
 
 
 ## Next
+* Bug: after losing a quiz by timeout no button appears
 * Add unit tests (GUT)
 * Fix offset of creatures.png
 * Better sprite for Enderdragon
-* Lava Block => sofort tot
 * Every enemy should have a time limit
 * Türen hinzufügen
   * Türen sollen sich öffnen und schließen, aber nur für den Spieler
