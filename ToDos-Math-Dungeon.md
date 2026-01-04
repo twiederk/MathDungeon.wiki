@@ -1,8 +1,6 @@
 # Requirements
 
 ## Business
-* Add portal to return from nether to main level
-
 
 
 
