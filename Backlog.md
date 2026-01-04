@@ -8,9 +8,8 @@
 
 
 ## Now
-* Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
-* Fix offset of creatures.png
 * Add unit tests (GUT)
+* Fix offset of creatures.png
 * Better sprite for Enderdragon
 
 
@@ -42,6 +41,7 @@
 
 
 ## Later
+* Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Respawn killed enemies in spawn room. When enemy is killed in spawn room, it is gone.
 * Provide web version
 * Das Monster und der Spieler könnten sich gegenüberstehen und derjenige der Lebenspunkte verliert wird vom anderen gegen die Wand gedrängt
