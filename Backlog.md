@@ -5,6 +5,9 @@
 
 
 ## New
+* Addition and substraction until 1.000
+* Quersumme bilden
+* Nether Portal, collision only in purple parts
 
 
 ## Now
