@@ -6,6 +6,7 @@
 
 ## New
 * Addition and substraction until 1.000
+* Bug: Nether portal is rendered above player sprite
 
 
 ## Now
