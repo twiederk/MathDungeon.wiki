@@ -6,7 +6,6 @@
 
 ## New
 * Addition and substraction until 1.000
-* Nether Portal, collision only in purple parts
 
 
 ## Now
