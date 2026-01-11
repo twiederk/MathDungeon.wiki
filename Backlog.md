@@ -6,7 +6,6 @@
 
 ## New
 * Addition and substraction until 1.000
-* Quersumme bilden
 * Nether Portal, collision only in purple parts
 
 
@@ -15,7 +14,6 @@
 
 ## Next
 * Bug: after losing a quiz by timeout no button appears
-* Add unit tests (GUT)
 * Fix offset of creatures.png
 * Better sprite for Enderdragon
 * Every enemy should have a time limit
