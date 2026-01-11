@@ -6,6 +6,7 @@
 
 ## Technical
 * Add unit tests (GUT)
+* Just use class for Generators
 
 
 
