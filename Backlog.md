@@ -5,37 +5,33 @@
 
 
 ## New
-* Add animation to player, enemies and companions
-* Word Problems Exercises Generator
-* Sequential Challenges Exercises Generator
-* Themed Dungeons (Geometry Castle, Multiplication Maze)
-* Math Spell System: Cast spells by solving equations (healing spell needs addition, attack spells need multiplication)
-* Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
 
 
 
 ## Now
+* Word Problems Exercises Generator
+* Sequential Challenges Exercises Generator
+* Create castle which is guarded by angry villagers
+* Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
 
 
 ## Next
+* Add animation enemies
+* Themed Dungeons (Geometry Castle, Multiplication Maze)
 * Bug: after losing a quiz by timeout no button appears
 * Fix offset of creatures.png
 * Better sprite for Enderdragon
 * Every enemy should have a time limit
-* Türen hinzufügen
-  * Türen sollen sich öffnen und schließen, aber nur für den Spieler
-* Create castle which is guarded by angry villagers
-* Angry villagers can shoot with crossbow. Hit by crossbow causes one exercise
-* Shield allows to get a new exercise
-* Add screenshot to readme.md
 * Add more animals (armadillo, forg, pig)
 * Add skeleton with helmet
+* Fix focus handling in quiz dialog
+  * Check solution in Dungeon Crawler and Dialogic
+
+
+## Later
 * You Won hinzufügen
 * Display hit animation when player or enemie gets damage
 * Enemy can move to catch player
-* Fix focus handling in quiz dialog
-  * Check solution in Dungeon Crawler and Dialogic
-* Show name of dungeon (Die verlassene Burg, Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa)
 * Dungeons von Tobias nachbauen
   * Das Tierlabyrinth
     * TNT mit Feuerzeug zünden, um Wand wegsprengen um zum Endgegner zu kommen
@@ -43,9 +39,8 @@
     * Wenn man ein Skelett tötet erhält man Knochen um die Wölfe zu zähmen
 * Hauptmenu zum Auswählen verschiedener Dungeons
 * Display character sheet of player
-
-
-## Later
+* Shield allows to get a new exercise
+* Math Spell System: Cast spells by solving equations (healing spell needs addition, attack spells need multiplication)
 * Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
 * Respawn killed enemies in spawn room. When enemy is killed in spawn room, it is gone.
 * Provide web version
@@ -56,3 +51,5 @@
 * Alle Monster von creatures.png hinzufügen
 * Treppen hinzufügen
 * Truhen hinzufügen
+* Türen hinzufügen
+  * Türen sollen sich öffnen und schließen, aber nur für den Spieler
