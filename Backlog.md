@@ -6,7 +6,7 @@
 
 ## New
 * Addition and substraction until 1.000
-* Improve sprite of spider. Head should bei in middle l.
+* Improve sprite of spider. Head should bei in middle.
 * And animation to player, enemies and companions
 * Word Problems Exercises Generator
 * Sequential Challenges Exercises Generator
