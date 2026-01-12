@@ -5,9 +5,7 @@
 
 
 ## New
-* Numbers for digit sum should have at least 3 digits
 * Addition and substraction until 1.000
-* Bug: Nether portal is rendered above player sprite
 * Improve sprite of spider. Head should bei in middle l.
 * And animation to player, enemies and companions
 
