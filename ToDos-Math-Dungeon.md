@@ -3,7 +3,7 @@
 ## Business
 * ✅ Bug: Nether portal is rendered above player sprite
 * ✅ Numbers for digit sum should have at least 3 digits
-* Improve sprite of spider. Head should bei in middle.
+* ✅ Improve sprite of spider. Head should bei in middle.
 * Add animation companions
 * Add animation to player
 * Add screenshot to readme.md
