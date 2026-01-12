@@ -8,6 +8,12 @@
 * Addition and substraction until 1.000
 * Improve sprite of spider. Head should bei in middle l.
 * And animation to player, enemies and companions
+* Word Problems Exercises Generator
+* Sequential Challenges Exercises Generator
+* Themed Dungeons (Geometry Castle, Multiplication Maze)
+* Math Spell System: Cast spells by solving equations (healing spell needs addition, attack spells need multiplication)
+* Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
+
 
 
 ## Now
