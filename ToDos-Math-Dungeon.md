@@ -19,6 +19,9 @@
 
 
 # To-Dos
+* Show name of dungeon (Die verlassene Burg, Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa)
+  * Improve readability of title
+  * Add titles for Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa and the Nether"
 
 
 
