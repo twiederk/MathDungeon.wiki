@@ -6,7 +6,7 @@
 * ✅ Improve sprite of spider. Head should bei in middle.
 * ✅ Add screenshot to readme.md
 * ✅ Show name of dungeon (Die verlassene Burg, Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa)
-* Add shooting enemy (skeleton)
+* ✅ Add shooting enemy (skeleton)
 
 
 
