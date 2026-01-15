@@ -6,11 +6,7 @@
 * ✅ Improve sprite of spider. Head should bei in middle.
 * ✅ Add screenshot to readme.md
 * ✅ Show name of dungeon (Die verlassene Burg, Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa)
-* Angry villagers can shoot with crossbow. Hit by crossbow causes one exercise
-* Addition and substraction until 1.000
-* Add animation companions
-* Add animation to player
-
+* Add shooting enemy (skeleton)
 
 
 
@@ -19,9 +15,6 @@
 
 
 # To-Dos
-* Show name of dungeon (Die verlassene Burg, Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa)
-  * Improve readability of title
-  * Add titles for Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa and the Nether"
 
 
 
@@ -30,3 +23,7 @@
 
 
 # Ideas
+* Angry villagers can shoot with crossbow. Hit by crossbow causes one exercise
+* Addition and substraction until 1.000
+* Add animation companions
+* Add animation to player
