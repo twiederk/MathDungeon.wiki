@@ -5,6 +5,12 @@
 
 
 ## New
+* Create arrow sprite
+* Replace all skeletons with shooting skeletons
+* Add shooting villagers with crossbow
+* Addition and substraction until 1.000
+* Add animation companions
+* Add animation to player
 
 
 
