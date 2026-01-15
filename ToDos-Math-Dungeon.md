@@ -1,12 +1,6 @@
 # Requirements
 
 ## Business
-* ✅ Bug: Nether portal is rendered above player sprite
-* ✅ Numbers for digit sum should have at least 3 digits
-* ✅ Improve sprite of spider. Head should bei in middle.
-* ✅ Add screenshot to readme.md
-* ✅ Show name of dungeon (Die verlassene Burg, Das Tierlabyrinth, Das Dragon-Dungeon, Die Villa)
-* ✅ Add shooting enemy (skeleton)
 
 
 
@@ -23,7 +17,9 @@
 
 
 # Ideas
-* Angry villagers can shoot with crossbow. Hit by crossbow causes one exercise
+* Create arrow sprite
+* Replace all skeleton with shooting skeletions
+* Add shooting villagers with crossbow
 * Addition and substraction until 1.000
 * Add animation companions
 * Add animation to player
