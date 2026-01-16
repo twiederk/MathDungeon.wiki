@@ -1,29 +1,23 @@
 # Ideas
 
 ## Priority list of Tobias
-* Lava Block => Ask one exercise, if answered wrong the player dies instantly
 
 
 ## New
-* Play sound effect when shooting
-* Replace all skeletons with shooting skeletons
-* Make shooting area local to scene and configure it individually
-* Make Ghast shoot fireballs
-* Add shooting villagers with crossbow
-* Addition and substraction until 1.000
-* Add animation companions
-* Add animation to player
-
 
 
 ## Now
 * Word Problems Exercises Generator
 * Sequential Challenges Exercises Generator
 * Create castle which is guarded by angry villagers
+* Addition and substraction until 1.000
+* Add animation companions
+* Add animation to player
 * Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
 
 
 ## Next
+* Lava Block => Ask one exercise, if answered wrong the player dies instantly
 * Add animation enemies
 * Themed Dungeons (Geometry Castle, Multiplication Maze)
 * Bug: after losing a quiz by timeout no button appears
