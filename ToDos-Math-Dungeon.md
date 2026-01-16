@@ -7,8 +7,10 @@
 * ✅ Make shooting area local to scene and configure it individually
 * ✅ Arrow should collide with walls
 * ✅ Play sound effect when shooting
-* Make Ghast shoot fireballs
-* Add shooting villagers with crossbow
+* ✅ Make Ghast shoot fireballs
+* ✅ Add shooting villagers with crossbow
+* ✅ Add castle which is guarded by pillagers
+
 
 
 
