@@ -4,6 +4,9 @@
 
 
 ## New
+* Some castle walls use the wrong tile
+* The player should be able to enter the towers
+* The fireballs of the ghosts are to fast
 
 
 ## Now
