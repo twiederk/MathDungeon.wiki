@@ -9,7 +9,6 @@
 ## Now
 * Word Problems Exercises Generator
 * Sequential Challenges Exercises Generator
-* Create castle which is guarded by angry villagers
 * Addition and substraction until 1.000
 * Add animation companions
 * Add animation to player
