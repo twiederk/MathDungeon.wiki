@@ -2,6 +2,7 @@
 
 ## Business
 * ✅ Create arrow sprite
+* Arrow should collide with walls
 * Shooting skeleton should have same stats as normal skeletons
 * Play sound effect when shooting
 * Replace all skeletons with shooting skeletons
