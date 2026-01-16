@@ -6,7 +6,7 @@
 * ✅ Replace all skeletons with shooting skeletons
 * ✅ Make shooting area local to scene and configure it individually
 * ✅ Arrow should collide with walls
-* Play sound effect when shooting
+* ✅ Play sound effect when shooting
 * Make Ghast shoot fireballs
 * Add shooting villagers with crossbow
 
