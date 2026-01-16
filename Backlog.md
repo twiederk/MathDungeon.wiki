@@ -5,7 +5,10 @@
 
 
 ## New
+* Play sound effect when shooting
 * Replace all skeletons with shooting skeletons
+* Make shooting area local to scene and configure it individually
+* Make Ghast shoot fireballs
 * Add shooting villagers with crossbow
 * Addition and substraction until 1.000
 * Add animation companions
