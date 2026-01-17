@@ -9,6 +9,7 @@
 * Add baby villager with simple riddel an 1 hit point
 * Add healing spell
 * Run faster when pressing CTRL
+* Improve tiles: walls of houses and dungeons
 
 
 ## Now
