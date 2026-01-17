@@ -8,6 +8,8 @@
 
 
 ## Now
+* Word Problems Exercises Generator
+* Sequential Challenges Exercises Generator
 * Addition and substraction until 1.000
 * Add animation companions
 * Add animation to player
