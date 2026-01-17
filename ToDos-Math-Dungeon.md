@@ -5,7 +5,7 @@
 * ✅ Some castle walls use the wrong tile
 * ✅ The player should be able to enter the towers
 * ✅ The fireballs of the ghosts are to fast
-* Number Riddle Generator
+* ✅ Add Number Riddle Generator
 
 
 ## Technical
@@ -21,4 +21,6 @@
 
 
 # Ideas
+* Support multiple sound effects a the same time
+* Improve number riddle generator
 
