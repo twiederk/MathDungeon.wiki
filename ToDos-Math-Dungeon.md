@@ -5,8 +5,7 @@
 * ✅ Some castle walls use the wrong tile
 * ✅ The player should be able to enter the towers
 * ✅ The fireballs of the ghosts are to fast
-* Word Problems Exercises Generator
-* Sequential Challenges Exercises Generator
+* Number Riddle Generator
 
 
 ## Technical
