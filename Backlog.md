@@ -4,6 +4,9 @@
 
 
 ## New
+* Add dungeon title for castle and village
+* Add some kind of Highscore
+  * Numbers of correct answers 
 * Support multiple sound effects a the same time
 * Improve asserts of tests of NumberRiddleExerciseGenerator
 * Add baby villager with simple riddel an 1 hit point
