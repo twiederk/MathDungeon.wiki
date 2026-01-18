@@ -1,5 +1,5 @@
 * all code committed and pushed to VCS
-* Tests: 10
+* Tests: 9
 * create [pull request](https://github.com/twiederk/MathDungeon/pulls)
   * squash and merge pull request
 * checkout and pull main branch
