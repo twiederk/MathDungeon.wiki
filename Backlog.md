@@ -4,6 +4,11 @@
 
 
 ## New
+* Score should be based on monsters killed instead on questions answered
+* Add background image to name entry dialog
+* Back button in highscore menu is not totally visible
+* The highscores in the highscore menu should be arranged better
+* Delete save and load game feature
 * Support multiple sound effects a the same time
 * Improve asserts of tests of NumberRiddleExerciseGenerator
 * Add baby villager with simple riddel an 1 hit point
