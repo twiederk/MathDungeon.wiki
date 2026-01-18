@@ -23,5 +23,6 @@
 * Add background image to name entry dialog
 * Back button in highscore menu is not totally visible
 * The highscores in the highscore menu should be arranged better
+* Delete save and load game feature
 
 
