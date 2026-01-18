@@ -4,6 +4,7 @@
 
 
 ## New
+* Display score during game
 * Back button on high score menu can't be clicked with mouse
 * Try to consume input event, maybe this fixed the focus/cursor problem
 * Score should be based on monsters killed instead on questions answered
