@@ -4,6 +4,7 @@
 
 
 ## New
+* Add option to save high score on pause menu
 * Give a hint with the floor, where the pillagers shot an where not
 * Display score during game
 * Back button on high score menu can't be clicked with mouse
