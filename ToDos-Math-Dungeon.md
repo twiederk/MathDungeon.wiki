@@ -5,6 +5,7 @@
 
 
 ## Technical
+* Ask AI what happends to high_score file when newer version gets installed
 
 
 
