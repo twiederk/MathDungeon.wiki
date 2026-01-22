@@ -5,12 +5,12 @@
 * ✅ Display score during game
 * ✅ Score should be based on monsters killed instead on questions answered
 * ✅ Try to consume input event, maybe this fixed the focus/cursor problem
+* ✅ Support multiple sound effects a the same time
 * The arrange high scores in the high score menu in a better way
 * Back button on high score menu can't be clicked with mouse
 * Add background image to name entry dialog
 * Back button in highscore menu is not totally visible
 * Add option to save high score on pause menu
-* Support multiple sound effects a the same time
 * Add baby villager with simple riddel an 1 hit point
 
 
@@ -28,5 +28,5 @@
 
 
 # Ideas
-
+* Play sound also for defeating the enderdragon
 
