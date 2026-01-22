@@ -4,6 +4,8 @@
 
 
 ## New
+* Add simple riddel exercise generator for baby villager
+  * What is the next number of 42?
 * Delete save and load game feature
 * Improve asserts of tests of NumberRiddleExerciseGenerator
 * Add healing spell
