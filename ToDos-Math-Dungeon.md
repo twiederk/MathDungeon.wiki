@@ -8,11 +8,11 @@
 * ✅ Support multiple sound effects a the same time
 * ✅ Back button in highscore menu is not totally visible
 * ✅ Back button on high score menu can't be clicked with mouse
+* ✅ Play sound also for defeating the enderdragon
 * The arrange high scores in the high score menu in a better way
 * Add background image to name entry dialog
 * Add option to save high score on pause menu
 * Add baby villager with simple riddel an 1 hit point
-* Play sound also for defeating the enderdragon
 
 
 
