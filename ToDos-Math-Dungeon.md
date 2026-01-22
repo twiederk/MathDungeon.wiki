@@ -12,7 +12,7 @@
 * ✅ Add background image to name entry dialog
 * ✅ Add option to save high score on pause menu
 * ✅ The arrange high scores in the high score menu in a better way
-* Add baby villager with simple riddel an 1 hit point
+* ✅ Add baby villager with 1 hit point
 
 
 
@@ -29,4 +29,5 @@
 
 
 # Ideas
-
+* Add simple riddel exercise generator for baby villager
+  * What is the next number of 42?
