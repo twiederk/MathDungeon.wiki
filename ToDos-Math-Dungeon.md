@@ -10,8 +10,8 @@
 * ✅ Back button on high score menu can't be clicked with mouse
 * ✅ Play sound also for defeating the enderdragon
 * ✅ Add background image to name entry dialog
+* ✅ Add option to save high score on pause menu
 * The arrange high scores in the high score menu in a better way
-* Add option to save high score on pause menu
 * Add baby villager with simple riddel an 1 hit point
 
 
