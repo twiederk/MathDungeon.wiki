@@ -3,7 +3,7 @@
 ## Business
 * ✅ Give a hint with the floor, where the pillagers shot an where not
 * ✅ Display score during game
-* Score should be based on monsters killed instead on questions answered
+* ✅ Score should be based on monsters killed instead on questions answered
 * The arrange high scores in the high score menu in a better way
 * Back button on high score menu can't be clicked with mouse
 * Add background image to name entry dialog
