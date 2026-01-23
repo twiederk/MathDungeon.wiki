@@ -12,44 +12,31 @@
 * Addition and substraction until 1.000
 * Add animation companions
 * Add animation to player
-* Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
-* Delete save and load game feature
-* Add healing spell
-* Lava Block => Ask one exercise, if answered wrong the player dies instantly
 * Add animation enemies
-* Themed Dungeons (Geometry Castle, Multiplication Maze)
-* Bug: after losing a quiz by timeout no button appears
-* Fix offset of creatures.png
-* Better sprite for Enderdragon
-* Every enemy should have a time limit
 * Add more animals (armadillo, forg, pig)
 * Add skeleton with helmet
-* Fix focus handling in quiz dialog
-  * Check solution in Dungeon Crawler and Dialogic
+* Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
+* Remove save and load game feature
+* Bug: after losing a quiz by timeout no button appears
+* Better sprite for Enderdragon
+* Every enemy should have a time limit
 
 
 ## Later
-* You Won hinzufügen
+* Add all monsters of Monster-Handbuch
+* Add all monsters of creatures.png
+* Add stairs
+* Add chests
+* Add doors
+* Themed Dungeons (Geometry Castle, Multiplication Maze)
+* Add "You Won" screen when Enderdragon is killed
 * Display hit animation when player or enemie gets damage
 * Enemy can move to catch player
-* Dungeons von Tobias nachbauen
-  * Das Tierlabyrinth
-    * TNT mit Feuerzeug zünden, um Wand wegsprengen um zum Endgegner zu kommen
-    * Es fehlen Treppen
-    * Wenn man ein Skelett tötet erhält man Knochen um die Wölfe zu zähmen
-* Hauptmenu zum Auswählen verschiedener Dungeons
+* Ignite TNT with lighter to blow away wall to get to final opponent
+* Killing a skeleton gives you bones to tame the wolves
 * Display character sheet of player
 * Shield allows to get a new exercise
 * Math Spell System: Cast spells by solving equations (healing spell needs addition, attack spells need multiplication)
-* Map Klasse als Basisklasse für Dungeons erstellen (siehe Dungeon Crawler)
+* Add Map class as base class for dungeons (see Dungeon Crawler)
 * Respawn killed enemies in spawn room. When enemy is killed in spawn room, it is gone.
-* Provide web version
-* Das Monster und der Spieler könnten sich gegenüberstehen und derjenige der Lebenspunkte verliert wird vom anderen gegen die Wand gedrängt
-* Dungeon aus Textdatei erstellen
-* Isometrische Ansicht
-* Alle Monster vom Monster-Handbuch hinzufügen
-* Alle Monster von creatures.png hinzufügen
-* Treppen hinzufügen
-* Truhen hinzufügen
-* Türen hinzufügen
-  * Türen sollen sich öffnen und schließen, aber nur für den Spieler
+
