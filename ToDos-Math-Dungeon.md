@@ -7,7 +7,7 @@
 
 
 ## Technical
-
+* ✅ Create exercise generators only once in quiz dialog
 
 
 # To-Dos
