@@ -4,15 +4,15 @@
 
 
 ## Now
+
+
+## Next
 * Word Problems Exercises Generator
 * Sequential Challenges Exercises Generator
 * Addition and substraction until 1.000
 * Add animation companions
 * Add animation to player
 * Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
-
-
-## Next
 * Delete save and load game feature
 * Add healing spell
 * Lava Block => Ask one exercise, if answered wrong the player dies instantly
