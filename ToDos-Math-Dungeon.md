@@ -8,7 +8,6 @@
 
 
 ## Technical
-* Improve asserts of tests of NumberRiddleExerciseGenerator
 
 
 
