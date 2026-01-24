@@ -24,4 +24,5 @@
 * Play sound when lighter is picked up
 * Play sound when nether portal gets activated
 * Play animation when nether portal gets activated
+* While the nether portal is inactive no violate light should be shown
 
