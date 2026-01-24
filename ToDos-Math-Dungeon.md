@@ -1,6 +1,17 @@
 # Requirements
 
 ## Business
+* Quest 2: Collect Eyes of Ender & Defeat the Enderdragon
+  * Add PlayerStats.eyes_of_ender to count collected Eyes.
+  * Ensure PlayerStats.reset() sets eyes_of_ender to 0.
+  * Make each Enderman drop 1 Eye of Ender on defeat.
+  * Increment the Eye of Ender count in the player’s inventory when collected.
+  * Display the number of Eyes of Ender in the UI (e.g., HUD or inventory).
+  * Add more Endermen to the Nether scene so the total available is at least 12.
+  * Create an End scene (similar to main/nether scenes).
+  * Place the Enderdragon in the End scene as the final boss.
+  * Show a "You Won!" screen and summary when the Enderdragon is defeated.
+
 * ✅ Quest 1: Open the Nether Portal
   * ✅ Add a variable to track if the lighter is found
   * ✅ Place the lighter as a collectible item in the Overworld.
