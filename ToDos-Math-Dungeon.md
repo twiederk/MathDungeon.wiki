@@ -20,7 +20,7 @@
 
 
 # To-Dos
-* Check multiplication of Enderman
+
 
 
 # Know-How
@@ -36,4 +36,4 @@
 * Removed duplicate code in nether_portal.gd and end_portal.gd
 * Display the number of Eyes of Ender (e.g., HUD or inventory or end portal).
 * Show a "You Won!" screen and summary when the Enderdragon is defeated.
-
+* QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
