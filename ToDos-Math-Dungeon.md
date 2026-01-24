@@ -36,4 +36,5 @@
 * Play animation when nether portal gets activated
 * While the nether portal is inactive no violate light should be shown
 * Make each Enderman drop 1 Eye of Ender on defeat.
+* Removed duplicate code in nether_portal.gd and end_portal.gd
 
