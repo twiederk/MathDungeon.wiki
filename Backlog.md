@@ -1,6 +1,16 @@
 # Ideas
 
 ## New
+* Play sound when lighter is picked up
+* Play sound when nether portal gets activated
+* Play animation when nether portal gets activated
+* While the nether portal is inactive no violate light should be shown
+* Make each Enderman drop 1 Eye of Ender on defeat.
+* Removed duplicate code in nether_portal.gd and end_portal.gd
+* Display the number of Eyes of Ender (e.g., HUD or inventory or end portal).
+* Show a "You Won!" screen and summary when the Enderdragon is defeated.
+* QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
+
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
     
 * Optional Polish
