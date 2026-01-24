@@ -2,8 +2,8 @@
 
 ## Business
 * Quest 1: Open the Nether Portal
-  * Add a variable to track if the lighter is found (e.g., PlayerStats.has_lighter).
-  * Place the lighter as a collectible item in the Overworld.
+  * ✅ Add a variable to track if the lighter is found (e.g., PlayerStats.has_lighter).
+  * ✅ Place the lighter as a collectible item in the Overworld.
   * Make the Nether portal inactive/closed at the start.
   * When the player enters the portal area with the lighter, activate the Nether portal (visual/sound feedback).
 
