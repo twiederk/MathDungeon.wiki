@@ -2,18 +2,7 @@
 
 ## New
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
-  
-* Quest 2: Collect Eyes of Ender & Defeat the Enderdragon
-  * Add PlayerStats.eyes_of_ender to count collected Eyes.
-  * Ensure PlayerStats.reset() sets eyes_of_ender to 0.
-  * Make each Enderman drop 1 Eye of Ender on defeat.
-  * Increment the Eye of Ender count in the player’s inventory when collected.
-  * Display the number of Eyes of Ender in the UI (e.g., HUD or inventory).
-  * Add more Endermen to the Nether scene so the total available is at least 12.
-  * Create an End scene (similar to main/nether scenes).
-  * Place the Enderdragon in the End scene as the final boss.
-  * Show a "You Won!" screen and summary when the Enderdragon is defeated.
-  
+    
 * Optional Polish
   * Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
   * Add portal activation animation or sound.
