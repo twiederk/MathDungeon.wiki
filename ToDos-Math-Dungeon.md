@@ -2,10 +2,9 @@
 
 ## Business
 * Quest 2: Collect Eyes of Ender & Defeat the Enderdragon
-  * Add PlayerStats.eyes_of_ender to count collected Eyes.
-  * Ensure PlayerStats.reset() sets eyes_of_ender to 0.
-  * Make each Enderman drop 1 Eye of Ender on defeat.
-  * Increment the Eye of Ender count in the player’s inventory when collected.
+  * ✅ Add PlayerStats.eyes_of_ender to count collected Eyes.
+  * ✅ Ensure PlayerStats.reset() sets eyes_of_ender to 0.
+  * ✅ Increment the Eye of Ender count in the player’s inventory when collected.
   * Display the number of Eyes of Ender in the UI (e.g., HUD or inventory).
   * Add more Endermen to the Nether scene so the total available is at least 12.
   * Create an End scene (similar to main/nether scenes).
@@ -36,4 +35,5 @@
 * Play sound when nether portal gets activated
 * Play animation when nether portal gets activated
 * While the nether portal is inactive no violate light should be shown
+* Make each Enderman drop 1 Eye of Ender on defeat.
 
