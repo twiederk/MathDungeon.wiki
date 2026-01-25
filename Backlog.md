@@ -7,6 +7,7 @@
 * While the nether portal is inactive no violate light should be shown
 * Make each Enderman drop 1 Eye of Ender on defeat.
 * Removed duplicate code in nether_portal.gd and end_portal.gd
+* Remove duplicate code in enter_name_dialog.gd and victory_dialog.gd
 * QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
 
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
