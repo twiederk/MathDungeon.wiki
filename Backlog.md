@@ -2,6 +2,7 @@
 
 
 ## New
+* Add victory image to README.md
 * Play sound when nether portal gets activated
 * Play animation and sound when nether portal gets activated
 * While the nether portal is inactive no violate light should be shown
@@ -10,7 +11,6 @@
 * Removed duplicate code in nether_portal.gd and end_portal.gd
 * Remove duplicate code in enter_name_dialog.gd and victory_dialog.gd
 * QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
-
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 * Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
 * Add achievement or badge for collecting all Eyes of Ender.
