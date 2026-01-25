@@ -6,8 +6,8 @@
 * ✅ Passage to lighter is to small near the skeletons
 * ✅ Display the number of Eyes of Ender (e.g., HUD or inventory or end portal).
 * ✅ Show a "You Won!" screen and summary when the Enderdragon is defeated.
-* Better sprite for Enderdragon
-* Play sound when lighter is picked up
+* ✅ Better sprite for Enderdragon
+* ✅ Play sound when lighter is picked up
 
 
 ## Technical
@@ -23,4 +23,3 @@
 
 
 # Ideas
-* Remove duplicate code in enter_name_dialog.gd and victory_dialog.gd
