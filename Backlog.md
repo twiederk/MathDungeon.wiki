@@ -37,7 +37,6 @@
 * Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
 * Remove save and load game feature
 * Bug: after losing a quiz by timeout no button appears
-* Better sprite for Enderdragon
 * Every enemy should have a time limit
 
 
