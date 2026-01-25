@@ -2,6 +2,10 @@
 
 
 ## New
+* Can root nodes of main, nether an end be renamed or must they be named main?
+* Bug: Load game does not reset score and number of eyes
+* Format score in game, high score list, enter name dialog and victory dialog
+* Plan and add character administration
 * Add victory image to README.md
 * Play sound when nether portal gets activated
 * Play animation and sound when nether portal gets activated
