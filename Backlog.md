@@ -2,6 +2,8 @@
 
 
 ## New
+* LighterPickUp sound is played during tests
+* Display time passed since the high score was achieved (X years, X weeks, X days)
 * Plan and add character administration
 * Play sound when nether portal gets activated
 * Play animation and sound when nether portal gets activated
