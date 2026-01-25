@@ -14,6 +14,7 @@
 * LighterPickUp sound is played during tests
 * Removed duplicate code in nether_portal.gd and end_portal.gd
 * Remove duplicate code in enter_name_dialog.gd and victory_dialog.gd
+* Rename PlayerStats.current_score to PlayerStats.score
 
 
 
