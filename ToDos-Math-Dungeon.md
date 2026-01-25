@@ -14,7 +14,7 @@
 * ✅ Rename PlayerStats.current_score to PlayerStats.score
 * ✅ Add victory image to README.md
 * ✅ Removed duplicate code in nether_portal.gd and end_portal.gd
-* Remove duplicate code in enter_name_dialog.gd and victory_dialog.gd
+* ✅ Remove duplicate code in enter_name_dialog.gd and victory_dialog.gd
 
 
 
