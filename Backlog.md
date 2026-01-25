@@ -2,6 +2,7 @@
 
 
 ## New
+* Show defeated ender dragon as background image of high score list
 * Healing Potion can't be picked up, when player has max_hit_points
 * Rename dungeon Drachenhöhle to ???
 * Provide other companions like bear, cat, etc
