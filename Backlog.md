@@ -2,6 +2,7 @@
 
 
 ## New
+* Healing Potion can't be picked up, when player has max_hit_points
 * Rename dungeon Drachenhöhle to ???
 * Provide other companions like bear, cat, etc
 * Player and companions should flip sprite in direction they move
