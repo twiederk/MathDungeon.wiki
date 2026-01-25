@@ -2,6 +2,7 @@
 
 
 ## New
+* Is sound played when leather helm is picked up
 * Can root nodes of main, nether an end be renamed or must they be named main?
 * Bug: Load game does not reset score and number of eyes
 * Format score in game, high score list, enter name dialog and victory dialog
