@@ -2,6 +2,7 @@
 
 
 ## New
+* Rename dungeon Drachenhöhle to ???
 * Companion lost after entering the nether
 * Player and companions should flip sprite in direction they move
 * LighterPickUp sound is played during tests
