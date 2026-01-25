@@ -13,7 +13,7 @@
 * ✅ Can root nodes of main, nether an end be renamed or must they be named main?
 * ✅ Rename PlayerStats.current_score to PlayerStats.score
 * ✅ Add victory image to README.md
-* Removed duplicate code in nether_portal.gd and end_portal.gd
+* ✅ Removed duplicate code in nether_portal.gd and end_portal.gd
 * Remove duplicate code in enter_name_dialog.gd and victory_dialog.gd
 
 
