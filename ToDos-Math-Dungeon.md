@@ -2,8 +2,8 @@
 
 ## Business
 * ✅ Remove text "Gib deinen Namen ein"
+* ✅ Bug: Load game does not reset score and number of eyes
 * Add date to high score. Display time passed since the high score was achieved (X years, X weeks, X days)
-* Bug: Load game does not reset score and number of eyes
 * Format score in game, high score list, enter name dialog and victory dialog
 
 
