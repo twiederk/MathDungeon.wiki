@@ -2,20 +2,11 @@
 
 
 ## New
-* Add date to high score. Display time passed since the high score was achieved (X years, X weeks, X days)
-* Is sound played when leather helm is picked up
-* Can root nodes of main, nether an end be renamed or must they be named main?
-* Bug: Load game does not reset score and number of eyes
-* Format score in game, high score list, enter name dialog and victory dialog
 * Plan and add character administration
-* Add victory image to README.md
 * Play sound when nether portal gets activated
 * Play animation and sound when nether portal gets activated
 * While the nether portal is inactive no violate light should be shown
 * Make each Enderman drop 1 Eye of Ender on defeat.
-* LighterPickUp sound is played during tests
-* Removed duplicate code in nether_portal.gd and end_portal.gd
-* Remove duplicate code in enter_name_dialog.gd and victory_dialog.gd
 * QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 * Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
