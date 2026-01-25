@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* You need 12 eyes of ender to open the end portal (magic number)
+* ✅ You need 12 eyes of ender to open the end portal
 * Skeletons in small gangways can't shoot
 * Passage to lighter is to small near the skeletons
 * Play sound when lighter is picked up
