@@ -18,6 +18,7 @@
 * Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
 * Add achievement or badge for collecting all Eyes of Ender.
 * Achievements and Badgets
+  * per 1.000 points, per Enderman, Enderdragon, Nether
   * Show a small popup or banner at the top or bottom of the screen when an achievement is unlocked.
     * "Achievement Unlocked: First Enderman Defeated!", "Defeat 10 Endermen: 3/10"
   * AchievementPopup (PopupPanel or TextureRect, hidden by default)
