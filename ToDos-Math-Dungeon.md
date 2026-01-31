@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* Show defeated ender dragon as background image of high score list
+* ✅ Show defeated ender dragon as background image of high score list
 * Healing Potion can't be picked up, when player has max_hit_points
 * Rename dungeon Drachenhöhle to ???
 * Player and companions should flip sprite in direction they move
