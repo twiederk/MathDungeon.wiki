@@ -2,30 +2,13 @@
 
 
 ## New
-* Show defeated ender dragon as background image of high score list
-* Healing Potion can't be picked up, when player has max_hit_points
-* Rename dungeon Drachenhöhle to ???
-* Provide other companions like bear, cat, etc
-* Player and companions should flip sprite in direction they move
+
+## Now
 * LighterPickUp sound is played during tests
-* Display time passed since the high score was achieved (X years, X weeks, X days)
 * Play sound when nether portal gets activated
-* Play animation and sound when nether portal gets activated
-* While the nether portal is inactive no violate light should be shown
 * Make each Enderman drop 1 Eye of Ender on defeat.
-* QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
-* Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
 * Add achievement or badge for collecting all Eyes of Ender.
-* Achievements and Badgets
-  * per 1.000 points, per Enderman, Enderdragon, Nether
-  * Show a small popup or banner at the top or bottom of the screen when an achievement is unlocked.
-    * "Achievement Unlocked: First Enderman Defeated!", "Defeat 10 Endermen: 3/10"
-  * AchievementPopup (PopupPanel or TextureRect, hidden by default)
-    * Show small badge icons in a corner of the HUD for recently unlocked or most important achievements.
-    * AchievementBadges (HBoxContainer, below ScoreWidget)
-  * Play a cheerful sound and show a simple animation (e.g., badge spinning or glowing) when an achievement is unlocked.
-     * AudioStreamPlayer (for achievement sound)
 * Plan and add character administration
   * Add a Character Selection scene for listing, creating, and deleting characters.
   * Add a Character Creation scene for customizing new characters (name, appearance, class).
@@ -45,10 +28,13 @@
       - On manual save (if available).
       - On game exit or scene change (auto-save).
 
-## Now
-
 
 ## Next
+* Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
+* QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
+* Play animation when nether portal gets activated
+* Display time passed since the high score was achieved (X years, X weeks, X days)
+* Provide other companions like bear, cat, etc
 * Word Problems Exercises Generator
 * Sequential Challenges Exercises Generator
 * Addition and substraction until 1.000
