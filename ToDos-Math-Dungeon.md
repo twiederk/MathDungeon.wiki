@@ -22,7 +22,25 @@
 
 
 # To-Dos
-
+- [x] Project opens without errors in Godot Editor
+- [x] Review project.godot
+- [x] Review quiz_dialog.gd
+- [x] Review player_stats.godot
+- [x] Review main.tscn, nether.tscn, end.tscn
+- [ ] Review achievement_manager.gd
+- [ ] Review achievement_badges.gd
+- [ ] Review achievement_popup.gd
+- [ ] Review Main._ready()
+- [ ] Achievement popup appears when unlocking score milestones
+- [ ] Achievement popup appears when defeating Enderman
+- [ ] Achievement popup appears when defeating Enderdragon  
+- [ ] Achievement popup appears when entering Nether
+- [ ] Sound plays on achievement unlock
+- [ ] Badges display in UI
+- [ ] Badge animation plays on new unlock
+- [ ] Achievements persist after closing and reopening game
+- [ ] Multiple achievements queue properly in popup
+- [ ] UI elements work in all three scenes (main, nether, end)
 
 
 # Know-How
