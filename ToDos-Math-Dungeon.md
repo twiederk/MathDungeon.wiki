@@ -2,7 +2,7 @@
 
 ## Business
 * [x] Update to Godot 4.6
-* [ ] Allow to attack skeleton in dungeon 4 from the back
+* [x] Allow to attack skeleton in dungeon 4 from the back
 * [ ] Passage for dogs too small in dungeon 4
 * [ ] If player enters no name the dialog should stay
 * [ ] BadgetPopup should show up for 5 seconds 
