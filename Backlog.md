@@ -5,6 +5,7 @@
 
 
 ## Now
+* Entering nether portal through castle is to easy. Add more content to castle!
 * Passage for dogs too small in dungeon 4
 * BadgetPopup should show up for 5 seconds 
 * Delete ACHIEVEMENTS_README.md
