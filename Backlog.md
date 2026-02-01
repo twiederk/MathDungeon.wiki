@@ -5,6 +5,7 @@
 
 
 ## Now
+* Passage for dogs too small in dungeon 4
 * BadgetPopup should show up for 5 seconds 
 * Delete ACHIEVEMENTS_README.md
 * Badgets need margin to right screen border
