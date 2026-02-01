@@ -6,7 +6,7 @@
 * [x] Passage for dogs too small in dungeon 4
 * [x] BadgetPopup should show up for 4 seconds 
 * [x] Delete ACHIEVEMENTS_README.md
-* [ ] Check if Achievements are reset when loading game
+* [x] Check if Achievements are reset when loading game
 * [ ] If player enters no name the dialog should stay
 * [ ] Badgets need margin to right screen border
 * [ ] Use different sounds for achievements and victory
