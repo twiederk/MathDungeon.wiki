@@ -12,8 +12,8 @@
   * ✅ AchievementPopup (PopupPanel or TextureRect, hidden by default)
     * ✅ Show small badge icons in a corner of the HUD for recently unlocked or most important achievements.
     * ✅ AchievementBadges (HBoxContainer, below ScoreWidget)
-  * Play a cheerful sound and show a simple animation (e.g., badge spinning or glowing) when an achievement is unlocked.
-     * AudioStreamPlayer (for achievement sound)
+  * ✅ Play a cheerful sound and show a simple animation (e.g., badge spinning or glowing) when an achievement is unlocked.
+     * ✅ AudioStreamPlayer (for achievement sound)
 
 
 
