@@ -5,6 +5,7 @@
 
 
 ## Now
+* Badgets need margin to right screen border
 * Check if Achievements are reset when loading game
 * Update to Godot 4.6
 * Use different sounds for achievements and victory
