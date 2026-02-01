@@ -33,3 +33,4 @@
 * Refactor AchievementBadges scene to use static panel instead of creating the dynamically
 * Use different sounds for achievements and victory
 * Create and use all graphics for badgets
+* Add unit test to achievement feature
