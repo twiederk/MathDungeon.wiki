@@ -5,6 +5,7 @@
 
 
 ## Now
+* If player enters no name the dialog should stay
 * Allow to attach to skeleton in dungeon 4 from the back
 * Entering nether portal through castle is to easy. Add more content to castle!
 * Passage for dogs too small in dungeon 4
