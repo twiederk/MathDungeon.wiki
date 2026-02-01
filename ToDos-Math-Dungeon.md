@@ -7,7 +7,7 @@
 * [x] BadgetPopup should show up for 4 seconds 
 * [x] Delete ACHIEVEMENTS_README.md
 * [x] Check if Achievements are reset when loading game
-* [ ] If player enters no name the dialog should stay
+* [x] If player enters no name the dialog should stay
 * [ ] Badgets need margin to right screen border
 * [ ] Use different sounds for achievements and victory
 * [ ] Create and use all graphics for badgets
