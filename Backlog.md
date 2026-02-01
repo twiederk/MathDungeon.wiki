@@ -5,6 +5,8 @@
 
 
 ## Now
+* BadgetPopup should show up for 5 seconds 
+* Delete ACHIEVEMENTS_README.md
 * Badgets need margin to right screen border
 * Check if Achievements are reset when loading game
 * Update to Godot 4.6
