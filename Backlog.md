@@ -3,12 +3,11 @@
 
 ## New
 
+
 ## Now
-* LighterPickUp sound is played during tests
-* Play sound when nether portal gets activated
-* Make each Enderman drop 1 Eye of Ender on defeat.
-* When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
-* Add achievement or badge for collecting all Eyes of Ender.
+* Update to Godot 4.6
+* Use different sounds for achievements and victory
+* Create and use all graphics for badgets
 * Plan and add character administration
   * Add a Character Selection scene for listing, creating, and deleting characters.
   * Add a Character Creation scene for customizing new characters (name, appearance, class).
@@ -30,6 +29,13 @@
 
 
 ## Next
+* When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
+* Add achievement or badge for collecting all Eyes of Ender.
+* Make each Enderman drop 1 Eye of Ender on defeat.
+* Play sound when nether portal gets activated
+* Add unit test to achievement feature
+* LighterPickUp sound is played during tests
+* Refactor AchievementBadges scene to use static panel instead of creating the dynamically
 * Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
 * QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
 * Play animation when nether portal gets activated
