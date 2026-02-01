@@ -5,6 +5,7 @@
 
 
 ## Now
+* Check if Achievements are reset when loading game
 * Update to Godot 4.6
 * Use different sounds for achievements and victory
 * Create and use all graphics for badgets
