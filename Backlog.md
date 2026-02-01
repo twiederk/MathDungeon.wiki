@@ -2,6 +2,8 @@
 
 
 ## New
+* Count number of correct answers and add to high score
+
 
 
 ## Now
