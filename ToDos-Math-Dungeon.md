@@ -35,11 +35,10 @@
 - [x] Achievement popup appears when defeating Enderman
 - [ ] Achievement popup appears when defeating Enderdragon  
 - [ ] Achievement popup appears when entering Nether
-- [ ] Sound plays on achievement unlock
-- [ ] Badges display in UI
-- [ ] Badge animation plays on new unlock
-- [ ] Achievements persist after closing and reopening game
-- [ ] Multiple achievements queue properly in popup
+- [x] Sound plays on achievement unlock
+- [x] Badges display in UI
+- [x] Badge animation plays on new unlock
+- [x] Multiple achievements queue properly in popup
 - [ ] UI elements work in all three scenes (main, nether, end)
 
 
