@@ -2,22 +2,12 @@
 
 
 ## New
-* Count number of correct answers and add to high score
 
 
 
 ## Now
-* If player enters no name the dialog should stay
-* Allow to attach to skeleton in dungeon 4 from the back
+* Count number of correct answers and add to high score
 * Entering nether portal through castle is to easy. Add more content to castle!
-* Passage for dogs too small in dungeon 4
-* BadgetPopup should show up for 5 seconds 
-* Delete ACHIEVEMENTS_README.md
-* Badgets need margin to right screen border
-* Check if Achievements are reset when loading game
-* Update to Godot 4.6
-* Use different sounds for achievements and victory
-* Create and use all graphics for badgets
 * Plan and add character administration
   * Add a Character Selection scene for listing, creating, and deleting characters.
   * Add a Character Creation scene for customizing new characters (name, appearance, class).
