@@ -34,3 +34,4 @@
 * Use different sounds for achievements and victory
 * Create and use all graphics for badgets
 * Add unit test to achievement feature
+* Update to Godot 4.6
