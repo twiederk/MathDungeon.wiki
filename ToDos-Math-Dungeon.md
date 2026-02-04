@@ -1,6 +1,7 @@
 # Requirements
 
 ## Business
+* Filename of achievement graphics should be suited in achievement manager not in achievement badget. Maybe we need an achievement class.
 * [x] Update to Godot 4.6
 * [x] Allow to attack skeleton in dungeon 4 from the back
 * [x] Passage for dogs too small in dungeon 4
