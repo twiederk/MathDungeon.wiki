@@ -3,6 +3,7 @@
 
 ## New
 * Bug: if multiple achievements are received only the one popup is display
+* The word badget does not exist
 
 
 ## Now
