@@ -21,7 +21,7 @@
 # To-Dos
 * Create graphics for badgets
   * [ ] score_1000
-  * [ ] score_2000
+  * [x] score_2000
   * [ ] score_3000
   * [ ] score_5000
   * [ ] score_10000 
@@ -34,9 +34,7 @@
   * [ ] nether_1
   * [ ] nether_5
   * [ ] nether_10
-* Convert graphics to proper pixel size (Infran view batch)
-* Add text to graphics
-* Implement usage of graphics instead of label and text
+
 
 
 
