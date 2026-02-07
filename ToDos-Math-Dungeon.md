@@ -19,7 +19,6 @@
 
 
 # To-Dos
-* Filename of achievement graphics should be suited in achievement manager not in achievement badget. Maybe we need an achievement class.
 * Create graphics for badgets
   * [ ] score_1000
   * [x] score_2000
