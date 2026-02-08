@@ -11,6 +11,7 @@
 * [x] Badgets need margin to right screen border
 * [ ] Use different sounds for achievements and victory
 * [ ] Create and use all graphics for badgets
+* [ ] Format number in question of digit sum
 
 
 
