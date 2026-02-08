@@ -11,7 +11,7 @@
 * [x] Badgets need margin to right screen border
 * [x] Format number in question of digit sum
 * [x] Use different sounds for achievements and victory
-* [ ] Create and use all graphics for badgets
+* [x] Create and use all graphics for badgets
 
 
 
@@ -20,21 +20,6 @@
 
 
 # To-Dos
-* Create graphics for badgets
-  * [ ] score_1000
-  * [x] score_2000
-  * [ ] score_3000
-  * [ ] score_5000
-  * [ ] score_10000 
-  * [ ] enderman_1
-  * [ ] enderman_5
-  * [ ] enderman_10
-  * [ ] enderdragon_1
-  * [ ] enderdragon_3
-  * [ ] enderdragon_5
-  * [ ] nether_1
-  * [ ] nether_5
-  * [ ] nether_10
 
 
 
