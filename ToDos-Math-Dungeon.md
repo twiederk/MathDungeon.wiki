@@ -9,9 +9,9 @@
 * [x] Check if Achievements are reset when loading game
 * [x] If player enters no name the dialog should stay
 * [x] Badgets need margin to right screen border
+* [x] Format number in question of digit sum
 * [ ] Use different sounds for achievements and victory
 * [ ] Create and use all graphics for badgets
-* [ ] Format number in question of digit sum
 
 
 
