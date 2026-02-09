@@ -5,8 +5,9 @@
 
 
 ## Now
+* Refactor AchievementBadges scene to use static panel instead of creating the dynamically
 * Bug: if multiple achievements are received only the one popup is display
-* The word badget does not exist
+* The word badget does not exist, remove from project
 * Count number of correct answers and add to high score
 
 
@@ -17,7 +18,6 @@
 * Play sound when nether portal gets activated
 * Add unit test to achievement feature
 * LighterPickUp sound is played during tests
-* Refactor AchievementBadges scene to use static panel instead of creating the dynamically
 * Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
 * QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
 * Play animation when nether portal gets activated
