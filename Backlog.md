@@ -2,6 +2,8 @@
 
 
 ## New
+* Add EnglishVocabularyExerciseGenerator
+* Add enemy (zombie villager) for English vocabulary
 
 
 ## Now
