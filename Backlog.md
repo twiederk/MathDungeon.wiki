@@ -2,6 +2,7 @@
 
 
 ## New
+* Change Badge for Enderman (violet colour)
 * Add EnglishVocabularyExerciseGenerator
 * Add enemy (zombie villager) for English vocabulary
 
