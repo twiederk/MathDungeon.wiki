@@ -3,11 +3,11 @@
 
 ## New
 * Change Badge for Enderman (violet colour)
-* Add EnglishVocabularyExerciseGenerator
-* Add enemy (zombie villager) for English vocabulary
 
 
 ## Now
+* Check if counting of Enderman works
+* Is Achivement.score property used?
 * Refactor AchievementBadges scene to use static panel instead of creating the dynamically
 * Bug: if multiple achievements are received only the one popup is display
 * The word badget does not exist, remove from project
