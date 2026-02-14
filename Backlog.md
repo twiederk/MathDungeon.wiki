@@ -3,6 +3,7 @@
 
 ## New
 * Change Badge for Enderman (violet colour)
+* Updated [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
 
 
 ## Now
