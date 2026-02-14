@@ -2,6 +2,7 @@
 
 
 ## New
+* Bug: Badges disappear by entering the nether
 * Add iron golem to village asking question about one hundred overflow: 198 + 12
 * Change Badge for Enderman (violet colour)
 * Add monster manual
