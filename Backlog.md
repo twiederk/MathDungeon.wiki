@@ -2,6 +2,7 @@
 
 
 ## New
+* Add iron golem to village asking question about one hundred overflow: 198 + 12
 * Change Badge for Enderman (violet colour)
 * Add monster manual
 * Updated [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
