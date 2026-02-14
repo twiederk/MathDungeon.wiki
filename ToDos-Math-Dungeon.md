@@ -9,13 +9,13 @@
 
 
 ## Technical
-* [ ] Clean up export on private system
+* [x] Clean up export on private system
 
 
 
 # To-Dos
-* Check: Is the file dictionary.txt part of the project export?
-* Add colors and number to dictionary.txt
+
+
 
 # Know-How
 
