@@ -2,6 +2,7 @@
 
 
 ## New
+* Add baby zombie villager and place them on marketplace of zombie village
 * Dictionary: gray -> grey
 * Bug: Badges disappear by entering the nether
 * Add iron golem to village asking question about one hundred overflow: 198 + 12
