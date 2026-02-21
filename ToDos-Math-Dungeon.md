@@ -1,17 +1,17 @@
 # Requirements
 
 ## Business
-* Add baby zombie villager and place them on marketplace of zombie village
-* Dictionary: gray -> grey
-* Bug: Badges disappear by entering the nether
-* Change Badge for Enderman (violet colour)
-* Ask Tobias about monster manual
+* [x] Dictionary: gray -> grey
+* [ ] Add baby zombie villager and place them on marketplace of zombie village
+* [ ] Bug: Badges disappear by entering the nether
+* [ ] Change Badge for Enderman (violet colour)
+* [ ] Ask Tobias about monster manual
 
 
 ## Technical
-* Updated [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
-* Is Achivement.score property used?
-* Refactor AchievementBadges scene to use static panel instead of creating the dynamically
+* [ ] Updated [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
+* [ ] Is Achivement.score property used?
+* [ ] Refactor AchievementBadges scene to use static panel instead of creating the dynamically
 
 
 
