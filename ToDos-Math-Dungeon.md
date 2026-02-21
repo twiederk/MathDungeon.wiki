@@ -10,7 +10,7 @@
 
 ## Technical
 * [ ] Updated [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
-* [ ] Is Achivement.score property used?
+* [x] Remove unused Achivement.score property
 * [ ] Refactor AchievementBadges scene to use static panel instead of creating the dynamically
 
 
