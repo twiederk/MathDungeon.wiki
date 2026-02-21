@@ -5,6 +5,7 @@
 * Dictionary: gray -> grey
 * Bug: Badges disappear by entering the nether
 * Change Badge for Enderman (violet colour)
+* Ask Tobias about monster manual
 
 
 ## Technical
