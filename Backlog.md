@@ -2,6 +2,7 @@
 
 
 ## New
+* Move dictionary files in subfolder
 * Add iron golem to village asking question about one hundred overflow: 198 + 12
 * Add monster manual
 * Ask Tobias about monster manual
