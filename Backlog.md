@@ -33,6 +33,7 @@
       - On game exit or scene change (auto-save).
 
 ## Next
+* Change Badge for Enderman (violet colour)
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 * Add achievement or badge for collecting all Eyes of Ender.
 * Make each Enderman drop 1 Eye of Ender on defeat.
