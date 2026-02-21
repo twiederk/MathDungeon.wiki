@@ -2,19 +2,11 @@
 
 
 ## New
-* Add baby zombie villager and place them on marketplace of zombie village
-* Dictionary: gray -> grey
-* Bug: Badges disappear by entering the nether
 * Add iron golem to village asking question about one hundred overflow: 198 + 12
-* Change Badge for Enderman (violet colour)
-* Add monster manual
-* Updated [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
 
 
 ## Now
 * Check if counting of Enderman works
-* Is Achivement.score property used?
-* Refactor AchievementBadges scene to use static panel instead of creating the dynamically
 * Bug: if multiple achievements are received only the one popup is display
 * The word badget does not exist, remove from project
 * Count number of correct answers and add to high score
