@@ -14,7 +14,6 @@
 
 ## Now
 * Update to [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
-* Check if counting of Enderman works
 * Bug: if multiple achievements are received only the one popup is display
 * The word badget does not exist, remove from project
 * Count number of correct answers and add to high score
