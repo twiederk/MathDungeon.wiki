@@ -4,7 +4,6 @@
 * [x] Dictionary: gray -> grey
 * [ ] Add baby zombie villager and place them on marketplace of zombie village
 * [ ] Bug: Badges disappear by entering the nether
-* [ ] Change Badge for Enderman (violet colour)
 * [ ] Ask Tobias about monster manual
 
 
