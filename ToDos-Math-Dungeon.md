@@ -2,8 +2,7 @@
 
 ## Business
 * [x] Dictionary: gray -> grey
-* [ ] Add baby zombie villager and place them on marketplace of zombie village
-* [ ] Ask Tobias about monster manual
+* [x] Add baby zombie villager and place them on marketplace of zombie village
 
 
 ## Technical
