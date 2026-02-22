@@ -1,10 +1,14 @@
 # Requirements
 
 ## Business
-
+* [ ] Add iron golem to village asking question about one hundred overflow: 198 + 12
+* [ ] Ask Tobias about monster manual
+* [ ] Gap between points and badges is to large 
+* [ ] The two villages babies zombies should play on the grass near the marketplace.
 
 
 ## Technical
+* [ ] Move dictionary files in subfolder
 
 
 
