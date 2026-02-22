@@ -9,7 +9,7 @@
 
 
 ## Technical
-* [ ] Move dictionary files in subfolder
+* [x] Move dictionary files in subfolder
 
 
 
