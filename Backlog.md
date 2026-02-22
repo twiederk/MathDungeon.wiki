@@ -2,7 +2,8 @@
 
 
 ## New
-* Add monster manual
+* Ask Tobias about monster manual
+
 
 
 
