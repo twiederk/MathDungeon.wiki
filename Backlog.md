@@ -2,10 +2,6 @@
 
 
 ## New
-* Ask Tobias about monster manual
-
-
-
 
 
 
