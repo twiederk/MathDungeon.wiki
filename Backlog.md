@@ -5,7 +5,9 @@
 
 
 
+
 ## Now
+* Add Lernwörter
 * Update to [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
 * Bug: if multiple achievements are received only the one popup is display
 * The word badget does not exist, remove from project
