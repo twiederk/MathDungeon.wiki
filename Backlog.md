@@ -2,7 +2,7 @@
 
 
 ## New
-
+* Der unterirdische Teich: place Piglin closer to entrance, so the player can pass him
 
 
 
