@@ -2,6 +2,7 @@
 
 
 ## New
+* The title for the " Das verlassene Dorf" is missing when the player enters this area
 * Der unterirdische Teich: place Piglin closer to entrance, so the player can pass him
 
 
