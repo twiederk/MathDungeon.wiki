@@ -2,7 +2,7 @@
 
 
 ## New
-
+* Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
 
 
 
