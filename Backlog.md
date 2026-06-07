@@ -1,5 +1,5 @@
 # Ideas
-* Add [Lohr](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs. 
+* Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs. 
 
 
 ## New
