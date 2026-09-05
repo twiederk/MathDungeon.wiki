@@ -1,10 +1,11 @@
 # Ideas
-* Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs. 
 
 
 ## New
+* Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs.
 * Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
 * Change title from Burg to Waldanwesen
+* Add servants to the Waldanwesen. They are armed with an axe and deal two damage.
 
 
 
