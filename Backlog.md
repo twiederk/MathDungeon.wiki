@@ -6,6 +6,7 @@
 * Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
 * Change title from Burg to Waldanwesen
 * Add servants to the Waldanwesen. They are armed with an axe and deal two damage.
+* Animate lava
 
 
 
