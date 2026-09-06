@@ -7,8 +7,20 @@
 * Change title from Burg to Waldanwesen
 * Add servants to the Waldanwesen. They are armed with an axe and deal two damage.
 * Animate lava
-
-
+* Use procedural content creation for world
+  * Init whole tilemap with grass
+  * Divide world in sections
+  * Place procedural crated dungeons in world
+    * Create dungeons with rooms
+    * Add monsters to dungeon
+    * Add treasure to dungeon
+  * Place Nether portal
+  * Place End portal
+* Change ground of End level to end stone (yellow)
+* Add hint to hit enter when cursor is missing
+* Research the learning content of the 4th elemetary class
+* Add new button to start game for 4th elementary class
+* Rename button "Neues Spiel" to 3rd elementary class
 
 ## Now
 * Add Lernwörter
