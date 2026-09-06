@@ -2,7 +2,7 @@
 
 
 ## New
-* Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs.
+* Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs. 6 hit points. Division-Aufgaben. Zeitlimit 20 sec, 2 Schaden.
 * Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
 * Change title from Burg to Waldanwesen
 * Add servants to the Waldanwesen. They are armed with an axe and deal two damage.
@@ -21,6 +21,13 @@
 * Research the learning content of the 4th elemetary class
 * Add new button to start game for 4th elementary class
 * Rename button "Neues Spiel" to 3rd elementary class
+
+
+## Tobias
+* Nether Festung hinzufügen
+  * Wiether Skeletten (6 Leben, Division Aufgaben, 2 Schaden)
+* Acient City (dunkle Stadt)
+  * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
 
 ## Now
 * Add Lernwörter
