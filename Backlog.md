@@ -2,13 +2,21 @@
 
 
 ## New
-* Automate execution of test
-* Automate export of project
-* Update to latest Godot version
-* Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs. 6 hit points. Division-Aufgaben. Zeitlimit 20 sec, 2 Schaden.
-* Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
-* Add servants to the Waldanwesen. They are armed with an axe and deal two damage.
-* Animate lava
+
+
+
+## Now
+* Add Lernwörter
+* Change ground of End level to end stone (yellow)
+* Add hint to hit enter when cursor is missing
+* Research the learning content of the 4th elemetary class
+* Update to [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
+* The word badget does not exist, remove from project
+* Count number of correct answers and add to high score
+
+
+
+## Next
 * Use procedural content creation for world
   * Init whole tilemap with grass
   * Divide world in sections
@@ -18,45 +26,13 @@
     * Add treasure to dungeon
   * Place Nether portal
   * Place End portal
-* Change ground of End level to end stone (yellow)
-* Add hint to hit enter when cursor is missing
-* Research the learning content of the 4th elemetary class
 * Add new button to start game for 4th elementary class
 * Rename button "Neues Spiel" to 3rd elementary class
-
-
-## Tobias
 * Nether Festung hinzufügen
   * Wiether Skeletten (6 Leben, Division Aufgaben, 2 Schaden)
 * Acient City (dunkle Stadt)
   * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
-
-## Now
-* Add Lernwörter
-* Update to [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
 * Bug: if multiple achievements are received only the one popup is display
-* The word badget does not exist, remove from project
-* Count number of correct answers and add to high score
-* Plan and add character administration
-  * Add a Character Selection scene for listing, creating, and deleting characters.
-  * Add a Character Creation scene for customizing new characters (name, appearance, class).
-  * Add a Character Profile scene to view and edit character details (optional).
-  * Update the main menu to access Character Selection before starting the game.
-  * Integrate character data management into `save_manager.gd` for saving/loading.
-  * Character Data Process
-    * Creation
-      - Player uses Character Creation scene to set up a new character.
-      - On confirmation, character data is saved via `save_manager.gd`.
-    * Loading
-      - On game start, Character Selection scene loads available characters from storage.
-      - Player selects a character; data is loaded into the game session.
-    * Saving
-      - After character creation.
-      - On game progress (level up, inventory change, quest completion).
-      - On manual save (if available).
-      - On game exit or scene change (auto-save).
-
-## Next
 * Change Badge for Enderman (violet colour)
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 * Add achievement or badge for collecting all Eyes of Ender.
@@ -84,6 +60,24 @@
 
 
 ## Later
+* Plan and add character administration
+  * Add a Character Selection scene for listing, creating, and deleting characters.
+  * Add a Character Creation scene for customizing new characters (name, appearance, class).
+  * Add a Character Profile scene to view and edit character details (optional).
+  * Update the main menu to access Character Selection before starting the game.
+  * Integrate character data management into `save_manager.gd` for saving/loading.
+  * Character Data Process
+    * Creation
+      - Player uses Character Creation scene to set up a new character.
+      - On confirmation, character data is saved via `save_manager.gd`.
+    * Loading
+      - On game start, Character Selection scene loads available characters from storage.
+      - Player selects a character; data is loaded into the game session.
+    * Saving
+      - After character creation.
+      - On game progress (level up, inventory change, quest completion).
+      - On manual save (if available).
+      - On game exit or scene change (auto-save).
 * Animate water of underground sea
 * Add all monsters of Monster-Handbuch
 * Add all monsters of creatures.png
