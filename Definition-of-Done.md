@@ -1,9 +1,9 @@
 * all code committed and pushed to VCS
-* Tests: 25
+* run all test: `test*.bat`. Tests: 25
 * create [pull request](https://github.com/twiederk/MathDungeon/pulls)
   * squash and merge pull request
 * checkout and pull main branch
-* exported project to create release artifact
+* exported project to create release artifact (`export*.bat`)
 * smoke test created artifact
 * create new [release in GitHub](https://github.com/twiederk/MathDungeon/releases)
   * create tag
