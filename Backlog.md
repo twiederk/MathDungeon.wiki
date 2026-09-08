@@ -2,6 +2,8 @@
 
 
 ## New
+* Automate execution of test
+* Automate export of project
 * Update to latest Godot version
 * Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs. 6 hit points. Division-Aufgaben. Zeitlimit 20 sec, 2 Schaden.
 * Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
