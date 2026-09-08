@@ -3,6 +3,7 @@
 ## Business
 * [x] Add animals (allay, axolot, dolphin, frog, octopus, pufferfish, salmon, tadpole, turtle)
 * [x] Add new blocks
+* [x] Change title from Burg to Waldanwesen
 
 
 ## Technical
