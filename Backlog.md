@@ -7,7 +7,6 @@
 * Update to latest Godot version
 * Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs. 6 hit points. Division-Aufgaben. Zeitlimit 20 sec, 2 Schaden.
 * Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
-* Change title from Burg to Waldanwesen
 * Add servants to the Waldanwesen. They are armed with an axe and deal two damage.
 * Animate lava
 * Use procedural content creation for world
