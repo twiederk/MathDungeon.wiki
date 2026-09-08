@@ -10,7 +10,6 @@
 * Change ground of End level to end stone (yellow)
 * Add hint to hit enter when cursor is missing
 * Research the learning content of the 4th elemetary class
-* Update to [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
 * The word badget does not exist, remove from project
 * Count number of correct answers and add to high score
 
