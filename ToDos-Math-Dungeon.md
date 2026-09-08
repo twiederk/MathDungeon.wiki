@@ -9,8 +9,8 @@
 
 
 ## Technical
-* [ ] Automate execution of test
-* [ ] Automate export of project
+* [x] Automate execution of test
+* [x] Automate export of project
 * [x] Update to latest Godot version
 * [x] Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
 * [x] Update to [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
