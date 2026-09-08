@@ -13,6 +13,7 @@
 * [ ] Automate export of project
 * [x] Update to latest Godot version
 * [ ] Replace fullscreen exclusive mode with max windows mode (see Pirate Game)
+* [ ] Update to [GUT to official version for Godot 4.6](https://github.com/bitwes/Gut?tab=readme-ov-file)
 
 
 
