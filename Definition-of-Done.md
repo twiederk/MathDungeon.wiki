@@ -10,5 +10,4 @@
   * add description to release
   * upload artifact
 * deleted feature branch
-* move ideas to [Backlog](https://github.com/twiederk/MathDungeon/wiki/backlog)
-* send Know-How links to OnlineKnowHowList project
+
