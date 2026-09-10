@@ -3,7 +3,7 @@
 ## Business
 * [ ] Add [Lohe](https://de.minecraft.wiki/w/Lohe) to hand. They shoot footballs. 6 hit points. Division-Aufgaben. Zeitlimit 20 sec, 2 Schaden.
 * [ ] Add Wizards the shoot Allays
-* [ ] Add servants to the Waldanwesen. They are armed with an axe and deal two damage.
+* [x] Add Vindicator to wood madison. They are armed with an axe and deal two damage.
 * [ ] Animate lava
 * [ ] Fix dead ends in nether fortress (larger passages, room at end of passage)
 
@@ -20,6 +20,8 @@
 
 
 # To-Dos
+* Place Vindicator in wood madison
+
 
 
 
