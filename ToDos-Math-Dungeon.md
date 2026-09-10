@@ -20,7 +20,6 @@
 
 
 # To-Dos
-* Place Vindicator in wood madison
 
 
 
