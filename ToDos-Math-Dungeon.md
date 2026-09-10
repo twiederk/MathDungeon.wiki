@@ -5,6 +5,7 @@
 * [ ] Add Wizards the shoot Allays
 * [ ] Add servants to the Waldanwesen. They are armed with an axe and deal two damage.
 * [ ] Animate lava
+* [ ] Fix dead ends in nether fortress (larger passages, room at end of passage)
 
 
 
