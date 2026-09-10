@@ -6,6 +6,7 @@
 
 
 ## Now
+* Animate lava
 * Add Lernwörter
 * Change ground of End level to end stone (yellow)
 * Add hint to hit enter when cursor is missing
