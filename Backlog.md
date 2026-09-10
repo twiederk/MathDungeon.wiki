@@ -2,6 +2,7 @@
 
 
 ## New
+* Blaze Fireball has 2 hit points
 
 
 
