@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Blaze Fireball has 2 hit points
+* [x] Blaze Fireball has 2 hit points
 * [ ] Arrange shooting area of blaze and Ghost in nether
 * [ ] Animate lava
 
