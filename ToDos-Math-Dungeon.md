@@ -8,7 +8,6 @@
 
 
 ## Technical
-* [ ] The word badget does not exist, remove from project
 * [ ] Research on procedural dungeon creation
 
 
