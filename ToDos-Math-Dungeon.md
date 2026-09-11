@@ -8,7 +8,7 @@
 
 
 ## Technical
-* [ ] Research on procedural dungeon creation
+
 
 
 
