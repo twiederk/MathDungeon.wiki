@@ -2,18 +2,15 @@
 
 
 ## New
-* Blaze Fireball has 2 hit points
-* Arrange shooting area of blaze and Ghost in nether
+
 
 
 
 ## Now
-* Animate lava
 * Add Lernwörter
 * Change ground of End level to end stone (yellow)
 * Add hint to hit enter when cursor is missing
 * Research the learning content of the 4th elemetary class
-* The word badget does not exist, remove from project
 * Count number of correct answers and add to high score
 
 
