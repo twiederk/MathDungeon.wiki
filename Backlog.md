@@ -2,17 +2,13 @@
 
 
 ## New
-* Research on procedural dungeon creation
-* All enemies should have a time limit
-* Blaze cool down strategy: shoot quickly 4x, then pause
-* Red brick tile has an graphic error, check in wall of nether fortress
-* Add block for nether fortress, which look similar to the one we already have
-* Allay should be company and add 1 armor to player
+
 * Allay should leave player, when passing a specific stone (see main scene)
 
 
 
 ## Now
+* All enemies should have a time limit
 * Add Lernwörter
 * Change ground of End level to end stone (yellow)
 * Add hint to hit enter when cursor is missing
