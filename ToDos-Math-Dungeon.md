@@ -10,8 +10,10 @@
 
 ## Technical
 * Research on procedural dungeon creation
-
-
+* [BSP-Tutorial](* https://jonoshields.com/post/bsp-dungeon/?hl=de-DE)
+* Create world with one dungeon
+  * How and where to place the entrance?
+  * How to place enemies and items?
 
 # To-Dos
 
