@@ -3,11 +3,17 @@
 
 ## New
 
-* Allay should leave player, when passing a specific stone (see main scene)
+
 
 
 
 ## Now
+* Bug: missing focus on quiz 
+  * Ask in Godot forum
+  * Analyse focus problem with latest AI model
+  * Analyse which key click removes the focus
+  * Look for dirty hack (timeout)
+* Allay should leave player, when passing a specific stone (see main scene)
 * All enemies should have a time limit
 * Add Lernwörter
 * Change ground of End level to end stone (yellow)
@@ -52,7 +58,6 @@
 * Add animation companions
 * Add animation to player
 * Add animation enemies
-* Add more animals (armadillo, forg, pig)
 * Add skeleton with helmet
 * Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
 * Remove save and load game feature
