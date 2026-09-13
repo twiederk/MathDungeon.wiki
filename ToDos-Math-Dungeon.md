@@ -13,7 +13,7 @@
 
 ## Technical
 * [ ] Research on procedural dungeon creation
-* [ ] Do [BSP-Tutorial](* https://jonoshields.com/post/bsp-dungeon/?hl=de-DE)
+* [ ] Do [BSP-Tutorial](https://jonoshields.com/post/bsp-dungeon/?hl=de-DE)
 
 
 
