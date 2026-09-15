@@ -22,7 +22,6 @@
 * Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
 * Remove magic numbers from `Branch.split`: (see comment: `splits will be between 30% and 70%`)
 * Extract if condition in separate method: `size.y >= size.x # if it is taller than it is wide`
-* ProcGenWorld has TileMapLayer(s)
 * init TileMapLayer with grass (statically or programatically)
 * `DungeonGenerator` class creates dungeon and returns arrays of floor, walls, entrance field. Encapsle them in `Dungeon` class.
 * Create dungeon entrance field is by creating a line from outside the dungeon to the center of the first room
