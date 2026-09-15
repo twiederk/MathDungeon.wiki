@@ -2,22 +2,13 @@
 
 
 ## New
-* Remove instance vars from `DungeonCreator` (`floor_arr`, `wall_arr`)
-* Add nether and end portal to `ProcGenWorld`
-* Place Feuerzeug, Enderman with Enderperal in rooms
 * Each dungeon has 8 rooms, including first room and last room. Last room contains Enderman with Enderperal. Leaving 6 room to place random monsters and items
 * Rename `main.gd` to `world.gd` or something similar
-* Remove scenes and scripts from root directory (create `classic` folder and move content of static world their)
-* Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
 * Blaze cool down strategy: shoot quickly 4x, then pause
 * Add block for nether fortress, which look similar to the one we already have
 * Allay should be company and add 1 armor to player
 * Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
-* Remove magic numbers from `Branch.split`: (see comment: `splits will be between 30% and 70%`)
-* Extract if condition in separate method: `size.y >= size.x # if it is taller than it is wide`
-* Cover DungeonGenerator with unit tests
 * Create path from players starting position to different dungeon entrance fields
-* Add enderman, ender pearl and treasure in last room of dungeon
 
 
 
