@@ -18,6 +18,7 @@
 
 
 # To-Dos
+* Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
 * Remove magic numbers from `Branch.split`: (see comment: `splits will be between 30% and 70%`)
 * Extract if condition in separate method: `size.y >= size.x # if it is taller than it is wide`
 * ProcGenWorld has TileMapLayer(s)
