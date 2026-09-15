@@ -11,8 +11,8 @@
   * How to place enemies and items?
 
 ## Technical
-* [ ] Research on procedural dungeon creation
-* [ ] Do [BSP-Tutorial](https://jonoshields.com/post/bsp-dungeon/?hl=de-DE)
+* [x] Research on procedural dungeon creation
+* [x] Do [BSP-Tutorial](https://jonoshields.com/post/bsp-dungeon/?hl=de-DE)
 
 
 
