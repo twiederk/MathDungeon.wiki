@@ -23,12 +23,9 @@
 * Remove magic numbers from `Branch.split`: (see comment: `splits will be between 30% and 70%`)
 * Extract if condition in separate method: `size.y >= size.x # if it is taller than it is wide`
 * init TileMapLayer with grass (statically or programatically)
-* `DungeonGenerator` class creates dungeon and returns arrays of floor, walls, entrance field. Encapsle them in `Dungeon` class.
-* Create dungeon entrance field is by creating a line from outside the dungeon to the center of the first room
 * `ProcGenWorld` places dungeons based on arrays returned from DungeonGenerator with offset
-* Create path from players starting position to different dungeon entrance fields
-* Add enderman, ender pearl and treasure in last room of dungeon
-* Use unit tests (best would be tdd) to generate dungeon
+* Cover DungeonGenerator with unit tests
+
 
 
 
