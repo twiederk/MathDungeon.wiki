@@ -2,6 +2,10 @@
 
 
 ## New
+* Remove instance vars from `DungeonCreator` (`floor_arr`, `wall_arr`)
+* Add nether and end portal to `ProcGenWorld`
+* Place Feuerzeug, Enderman with Enderperal in rooms
+* Each dungeon has 8 rooms, including first room and last room. Last room contains Enderman with Enderperal. Leaving 6 room to place random monsters and items
 * Rename `main.gd` to `world.gd` or something similar
 * Remove scenes and scripts from root directory (create `classic` folder and move content of static world their)
 * Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
