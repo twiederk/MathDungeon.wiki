@@ -2,6 +2,8 @@
 
 
 ## New
+* Create path from players starting position to different dungeon entrance fields
+* Add enderman, ender pearl and treasure in last room of dungeon
 
 
 
