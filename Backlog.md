@@ -2,6 +2,7 @@
 
 
 ## New
+* Rename `main.gd` to `world.gd` or something similar
 * Remove scenes and scripts from root directory (create `classic` folder and move content of static world their)
 * Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
 * Blaze cool down strategy: shoot quickly 4x, then pause
