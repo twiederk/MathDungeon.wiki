@@ -1,10 +1,10 @@
 # Requirements
 
 ## Business
+* [x] Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
 * [ ] Add nether and end portal to `ProcGenWorld`
 * [ ] Place Feuerzeug
 * [ ] Add enderman, ender pearl and treasure in last room of dungeon
-* [ ] Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
 
 
 
