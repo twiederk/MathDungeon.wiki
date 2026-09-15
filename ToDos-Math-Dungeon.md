@@ -6,9 +6,8 @@
 * [ ] Add block for nether fortress, which look similar to the one we already have
 * [ ] Allay should be company and add 1 armor to player
 * [ ] Add button "Starte neues generisches Spiel"
-* [ ] Create world with one dungeon
-  * How and where to place the entrance?
-  * How to place enemies and items?
+* [ ] Create world with one generic dungeon
+
 
 ## Technical
 * [x] Research on procedural dungeon creation
@@ -18,7 +17,6 @@
 
 
 # To-Dos
-* Script of `ProcGenWorld` must derive from `main.gd`
 * Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
 * Remove magic numbers from `Branch.split`: (see comment: `splits will be between 30% and 70%`)
 * Extract if condition in separate method: `size.y >= size.x # if it is taller than it is wide`
