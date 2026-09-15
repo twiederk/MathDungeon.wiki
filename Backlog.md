@@ -2,6 +2,7 @@
 
 
 ## New
+* Remove scenes and scripts from root directory
 * Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
 * Blaze cool down strategy: shoot quickly 4x, then pause
 * Add block for nether fortress, which look similar to the one we already have
