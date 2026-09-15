@@ -5,7 +5,7 @@
 * [ ] Blaze cool down strategy: shoot quickly 4x, then pause
 * [ ] Add block for nether fortress, which look similar to the one we already have
 * [ ] Allay should be company and add 1 armor to player
-* [ ] Add button "Starte neues generisches Spiel"
+* [x] Add button "Starte neues generisches Spiel"
 * [ ] Create world with one generic dungeon
 
 
