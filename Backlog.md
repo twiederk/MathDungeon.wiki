@@ -2,6 +2,10 @@
 
 
 ## New
+* Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
+* Remove magic numbers from `Branch.split`: (see comment: `splits will be between 30% and 70%`)
+* Extract if condition in separate method: `size.y >= size.x # if it is taller than it is wide`
+* Cover DungeonGenerator with unit tests
 * Create path from players starting position to different dungeon entrance fields
 * Add enderman, ender pearl and treasure in last room of dungeon
 
