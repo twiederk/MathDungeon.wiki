@@ -2,7 +2,7 @@
 
 ## Business
 * [x] Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
-* [ ] Add nether and end portal to `ProcGenWorld`
+* [x] Add nether and end portal to `ProcGenWorld`
 * [ ] Place Feuerzeug
 * [ ] Add enderman, ender pearl and treasure in last room of dungeon
 
@@ -20,7 +20,7 @@
 
 
 # To-Dos
-
+* Fix dungeon path of nether portal in nether back to proc_gen_world.
 
 
 
