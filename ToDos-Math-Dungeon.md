@@ -10,7 +10,7 @@
 
 ## Technical
 * [x] Remove instance vars from `DungeonCreator` (`floor_arr`, `wall_arr`)
-* [ ] Remove scenes and scripts from root directory (create `classic` folder and move content of static world their)
+* [x] Remove scenes and scripts from root directory (create `classic` folder and move content of static world their)
 * [ ] Remove magic numbers from `Branch.split`: (see comment: `splits will be between 30% and 70%`)
 * [ ] Extract if condition in separate method: `size.y >= size.x # if it is taller than it is wide`
 * [ ] Cover DungeonGenerator with unit tests
