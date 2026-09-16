@@ -2,6 +2,7 @@
 
 
 ## New
+* Add overview map
 * Each dungeon has 8 rooms, including first room and last room. Last room contains Enderman with Enderperal. Leaving 6 room to place random monsters and items
 * Rename `main.gd` to `world.gd` or something similar
 * Blaze cool down strategy: shoot quickly 4x, then pause
