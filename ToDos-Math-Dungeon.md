@@ -4,7 +4,7 @@
 * [x] Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
 * [x] Add nether and end portal to `ProcGenWorld`
 * [ ] Place Feuerzeug
-* [ ] Add enderman, ender pearl and treasure in last room of dungeon
+* [ ] Add enderman and eye of ender in last room of dungeon
 
 
 
