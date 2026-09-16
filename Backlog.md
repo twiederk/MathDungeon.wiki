@@ -2,6 +2,7 @@
 
 
 ## New
+* Refactor `ProcGenWorld._ready()` (use a loop)
 * Place lighter randomly in `ProGenWorld`
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 * Add overview map
