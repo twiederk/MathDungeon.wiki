@@ -2,6 +2,7 @@
 
 
 ## New
+* Placing enemies and items needs to add `TILE_SIZE / 2` to the position
 * Refactor `ProcGenWorld._ready()` (use a loop)
 * Place lighter randomly in `ProGenWorld`
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
