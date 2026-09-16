@@ -3,8 +3,8 @@
 ## Business
 * [x] Change caption of button from "Neues Spiel starten" to "Neues klassisches Spiel starten"
 * [x] Add nether and end portal to `ProcGenWorld`
+* [x] Add enderman and eye of ender in last room of dungeon
 * [ ] Place Feuerzeug
-* [ ] Add enderman and eye of ender in last room of dungeon
 
 
 
