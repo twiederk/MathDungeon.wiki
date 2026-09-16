@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Placing enemies and items needs to add `TILE_SIZE / 2` to the position
+* [x] Placing enemies and items needs to add `TILE_SIZE / 2` to the position
 * [ ] Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
 * [ ] Place monster and items in the dungeon rooms
 * [ ] Blaze cool down strategy: shoot quickly 4x, then pause
@@ -14,7 +14,7 @@
 
 
 ## Technical
-* [ ] Refactor `ProcGenWorld._ready()` (use a loop)
+* [x] Refactor `ProcGenWorld._ready()` (use a loop)
 
 
 
