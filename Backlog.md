@@ -1,30 +1,30 @@
 # Ideas
+* Placing enemies and items needs to add `TILE_SIZE / 2` to the position
+* Refactor `ProcGenWorld._ready()` (use a loop)
+* Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
+* Place monster and items in the dungeon rooms
+* Blaze cool down strategy: shoot quickly 4x, then pause
+* Add block for nether fortress, which look similar to the one we already have
+* Bug: missing focus on quiz 
+  * Ask in Godot forum
+  * Analyse focus problem with latest AI model
+  * Analyse which key click removes the focus
+  * Look for dirty hack (timeout)
 
 
 ## New
-* Placing enemies and items needs to add `TILE_SIZE / 2` to the position
-* Refactor `ProcGenWorld._ready()` (use a loop)
-* Place lighter randomly in `ProGenWorld`
-* Fix dungeon path of nether portal in nether back to proc_gen_world.
-* Add overview map
-* Each dungeon has 8 rooms, including first room and last room. Last room contains Enderman with Enderperal. Leaving 6 room to place random monsters and items
-* Rename `main.gd` to `world.gd` or something similar
-* Blaze cool down strategy: shoot quickly 4x, then pause
-* Add block for nether fortress, which look similar to the one we already have
-* Allay should be company and add 1 armor to player
-* Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
-* Create path from players starting position to different dungeon entrance fields
 
 
 
 
 
 ## Now
-* Bug: missing focus on quiz 
-  * Ask in Godot forum
-  * Analyse focus problem with latest AI model
-  * Analyse which key click removes the focus
-  * Look for dirty hack (timeout)
+* Place lighter randomly in `ProGenWorld`
+* Fix dungeon path of nether portal in nether back to proc_gen_world.
+* Add overview map
+* Rename `main.gd` to `world.gd` or something similar
+* Allay should be company and add 1 armor to player
+* Create path from players starting position to different dungeon entrance fields
 * Allay should leave player, when passing a specific stone (see main scene)
 * All enemies should have a time limit
 * Add Lernwörter
@@ -36,15 +36,6 @@
 
 
 ## Next
-* Use procedural content creation for world
-  * Init whole tilemap with grass
-  * Divide world in sections
-  * Place procedural crated dungeons in world
-    * Create dungeons with rooms
-    * Add monsters to dungeon
-    * Add treasure to dungeon
-  * Place Nether portal
-  * Place End portal
 * Add new button to start game for 4th elementary class
 * Rename button "Neues Spiel" to 3rd elementary class
 * Nether Festung hinzufügen
