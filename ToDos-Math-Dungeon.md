@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
+* [x] Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
 * [ ] Blaze cool down strategy: shoot quickly 4x, then pause
 * [ ] Add block for nether fortress, which look similar to the one we already have
 * [ ] Bug: missing focus on quiz 
