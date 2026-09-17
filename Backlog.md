@@ -1,6 +1,10 @@
 # Ideas
 
 ## New
+* Add animals to `DungeonGenerator`
+* Add companions to `DungeonGenerator`
+* Add water tile to `DungeonGenerator`
+* Extract `DungeonGenerator._place` to separate class.
 
 
 
