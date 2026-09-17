@@ -12,7 +12,7 @@
 
 ## Technical
 * [x] Add block for nether fortress, which look similar to the one we already have
-* [ ] Add all blocks to `world_tiles.png`
+* [x] Add all blocks to `world_tiles.png`
 
 
 
