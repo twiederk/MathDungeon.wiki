@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Spawn enemies outside of dungeon
 * Add animals to `DungeonGenerator`
 * Add companions to `DungeonGenerator`
 * Add water tile to `DungeonGenerator`
