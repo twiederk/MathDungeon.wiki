@@ -2,6 +2,7 @@
 
 ## Business
 * [x] Add `seed` to `ProcGenWorld` to generate the same dungeon with same seed (see Pirate game for details)
+* [ ] No piglins in the overworld
 * [ ] Blaze cool down strategy: shoot quickly 4x, then pause
 * [ ] Bug: missing focus on quiz 
 
