@@ -4,7 +4,7 @@
 * [ ] Add companions to `DungeonGenerator`
 * [ ] Bug: missing focus on quiz
   * Check if caret is show if not press enter
-  * Remove all other gui controls, so that the focus/caret
+  * Remove all other gui controls, so that the focus/caret can't move anywhere
 
 
 ## Technical
