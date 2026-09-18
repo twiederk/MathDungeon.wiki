@@ -7,8 +7,8 @@
 
 
 ## Technical
-* [ ] Extract `DungeonGenerator._place_enemies` to separate class.
-* [ ] Extract `DungeonGenerator._place_items` to separate class.
+* [x] Extract `DungeonGenerator._place_enemies` to separate class.
+* [x] Extract `DungeonGenerator._place_items` to separate class.
 
 
 
