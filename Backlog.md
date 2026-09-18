@@ -1,35 +1,39 @@
 # Ideas
 
 ## New
-* Add loot system where defeated enemies drop items.
-* Spawn enemies outside of dungeon.
-* Add animals to `DungeonGenerator`
-* Add companions to `DungeonGenerator`
-* Add water tile to `DungeonGenerator`
-* Extract `DungeonGenerator._place_enemies` to separate class.
-* Extract `DungeonGenerator._place_items` to separate class.
 
 
 
 ## Now
-* Bug: missing focus on quiz
-* Place lighter randomly in `ProGenWorld`
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 * Add overview map
-* Rename `main.gd` to `world.gd` or something similar
 * Allay should be company and add 1 armor to player
-* Create path from players starting position to different dungeon entrance fields
-* Allay should leave player, when passing a specific stone (see main scene)
-* All enemies should have a time limit
-* Add Lernwörter
-* Change ground of End level to end stone (yellow)
 * Add hint to hit enter when cursor is missing
 * Research the learning content of the 4th elemetary class
-* Count number of correct answers and add to high score
+* Add Lernwörter
+* All enemies should have a time limit
+* Add character administration
+  * Display character in main menu (damage, hit points, max hit points, armor)
+  * When application is started default character is displayed (damage: 1, armor: 0, hit point: 4, max hit points: 4)
+  * Rename "Spiel laden" to "Character laden"
+  * By pressing the "Character laden" Button the saved charater is loaded and displayed in the main menu
+  * By starting the game (generic or classic) the displayed character is used
+  * When and how to reload the default character
+
 
 
 
 ## Next
+* Place lighter randomly in `ProGenWorld`
+* Create path from players starting position to different dungeon entrance fields
+* Allay should leave player, when passing a specific stone (see main scene)
+* Rename `main.gd` to `world.gd` or something similar
+* Change ground of End level to end stone (yellow)
+* Count number of correct answers and add to high score
+* Add loot system where defeated enemies drop items.
+* Spawn enemies outside of dungeon.
+* Add animals to `DungeonGenerator`
+* Add water tile to `DungeonGenerator`
 * Add new button to start game for 4th elementary class
 * Rename button "Neues Spiel" to 3rd elementary class
 * Nether Festung hinzufügen
@@ -59,7 +63,6 @@
 * Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
 * Remove save and load game feature
 * Bug: after losing a quiz by timeout no button appears
-* Every enemy should have a time limit
 
 
 ## Later
