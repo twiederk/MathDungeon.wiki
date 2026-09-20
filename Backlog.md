@@ -1,7 +1,6 @@
 # Ideas
 
 ## New
-* Fix warnings shown by GUT
 
 
 
