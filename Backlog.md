@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* When companions are stored as real object to Character the root node of nether, end and proc_gen_world can be renamed from Main to proper one.
 * [ ] Add hint to hit enter when cursor is missing
 * [ ] Fix warnings shown by GUT
 * Display number of companions in `CharacterWidget`
