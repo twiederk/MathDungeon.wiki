@@ -1,7 +1,7 @@
 # Ideas
 * Animals should walk around (see bats in ActionRPG)
 * Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
-* Iron Golem attacks enemies (pillager, hostile character
+* Iron Golem attacks enemies (pillager, hostile character)
 * Add paths to illager in wood mansion, so they can patrol
 
 ## New
