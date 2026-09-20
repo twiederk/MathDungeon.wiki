@@ -1,6 +1,7 @@
 # Requirements
 
 ## Business
+* [x] Add separate characters
 * [x] Fix: Iron Golem can't be attacked in wood mansion
 * [x] Place zombie piglin in center of passage in wood mansion
 * [x] Place tiles where pillager don't shoot
@@ -10,7 +11,7 @@
 
 
 ## Technical
-* [x] Implement phase 1 of character administration. Separate character data from run data.
+
 
 
 
