@@ -1,9 +1,9 @@
 # Requirements
 
 ## Business
+* [x] Fix: Iron Golem can't be attacked in wood mansion
+* [x] Place zombie piglin in center of passage in wood mansion
 * [ ] Place tiles where pillager don't shoot
-* [ ] Fix: Iron Golem can't be attacked in wood mansion
-* [ ] Place zombie piglin in center of passage in wood mansion
 * [ ] Add hint to hit enter when cursor is missing
 * [ ] Display number of companions in `CharacterWidget`
 
