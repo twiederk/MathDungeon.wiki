@@ -1,6 +1,8 @@
 # Ideas
 
 ## New
+* [ ] Add hint to hit enter when cursor is missing
+* [ ] Fix warnings shown by GUT
 * Display number of companions in `CharacterWidget`
 
 
