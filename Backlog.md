@@ -11,7 +11,6 @@
 
 
 ## Now
-* Bug: missing focus on quiz
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 * Add overview map
 * Allay should be company and add 1 armor to player
