@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* Place tiles where pillager don't shoot
+* [ ] Place tiles where pillager don't shoot
 * [ ] Fix: Iron Golem can't be attacked in wood mansion
 * [ ] Place zombie piglin in center of passage in wood mansion
 * [ ] Add hint to hit enter when cursor is missing
