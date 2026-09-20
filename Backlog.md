@@ -6,11 +6,9 @@
 
 ## Now
 * Bug: missing focus on quiz
-* Add companions to `DungeonGenerator`
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 * Add overview map
 * Allay should be company and add 1 armor to player
-* Add hint to hit enter when cursor is missing
 * Research the learning content of the 4th elemetary class
 * Add Lernwörter
 * All enemies should have a time limit
