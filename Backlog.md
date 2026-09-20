@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Display number of companions in `CharacterWidget`
 
 
 
@@ -12,7 +13,6 @@
 * Research the learning content of the 4th elemetary class
 * Add Lernwörter
 * All enemies should have a time limit
-
 * Plan and add character administration
   * Add a Character Selection scene for listing, creating, and deleting characters.
   * Add a Character Creation scene for customizing new characters (name, appearance, class).
