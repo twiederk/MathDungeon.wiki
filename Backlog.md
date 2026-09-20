@@ -84,6 +84,7 @@
 
 
 ## Later
+* Fix warnings shown by GUT. Caused by `test_healing_potion.test_execute_heal_player`, because sound resources aren't release fast enough in execution via console.
 * Animate water of underground sea
 * Add all monsters of Monster-Handbuch
 * Add all monsters of creatures.png
