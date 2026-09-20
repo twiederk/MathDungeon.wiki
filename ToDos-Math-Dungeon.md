@@ -1,6 +1,7 @@
 # Requirements
 
 ## Business
+* [ ] Place zombie piglin in center of passage in wood mansion
 * [ ] Add hint to hit enter when cursor is missing
 * [ ] Display number of companions in `CharacterWidget`
 
