@@ -9,7 +9,6 @@
 
 
 ## Technical
-* [ ] Fix warnings shown by GUT
 * [ ] Implement phase 1 of character administration. Separate character data from run data.
 
 
