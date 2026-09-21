@@ -1,4 +1,7 @@
 # Ideas
+* Ask Tobias to ask his teacher to publish the game in his school class
+* Update screenshots in game description
+* Add tutorial. Start with hin how to move character
 * Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
 * Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
 * Animals should walk around (see bats in ActionRPG)
