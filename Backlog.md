@@ -1,21 +1,12 @@
 # Ideas
-* Ask Tobias to ask his teacher to publish the game in his school class
-* Update screenshots in game description
-* Add tutorial. Start with hin how to move character
-* Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
-* Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
-* Animals should walk around (see bats in ActionRPG)
-* Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
-* Iron Golem attacks enemies (pillager, hostile character)
-* Add paths to illager in wood mansion, so they can patrol
 
 ## New
-* When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
-
 
 
 
 ## Now
+* Add paths to illager in wood mansion, so they can patrol
+* When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 * Add overview map
 * Allay should be company and add 1 armor to player
@@ -46,6 +37,12 @@
 
 
 ## Next
+* Add credits screen.
+* Add settings/control screen, explaining key controls
+* Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
+* Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
+* Animals should walk around (see bats in ActionRPG)
+* Iron Golem attacks enemies (pillager, hostile character)
 * Place lighter randomly in `ProGenWorld`
 * Create path from players starting position to different dungeon entrance fields
 * Allay should leave player, when passing a specific stone (see main scene)
@@ -88,6 +85,7 @@
 
 
 ## Later
+* Add tutorial. Start with hin how to move character
 * Fix warnings shown by GUT. Caused by `test_healing_potion.test_execute_heal_player`, because sound resources aren't release fast enough in execution via console.
 * Animate water of underground sea
 * Add all monsters of Monster-Handbuch
