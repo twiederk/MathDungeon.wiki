@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
 
 
 
