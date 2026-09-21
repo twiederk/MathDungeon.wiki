@@ -1,4 +1,6 @@
 # Ideas
+* Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
+* Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
 * Animals should walk around (see bats in ActionRPG)
 * Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
 * Iron Golem attacks enemies (pillager, hostile character)
