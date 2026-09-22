@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
+
 
 
 
