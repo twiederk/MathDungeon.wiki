@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
 * Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
 
