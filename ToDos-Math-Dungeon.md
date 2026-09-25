@@ -13,5 +13,3 @@
 
 
 # To-Dos
-* In Patrol path_follow.progress += patrol_speed * delta. Is this save?
-* AI review the Patrol.gd script
