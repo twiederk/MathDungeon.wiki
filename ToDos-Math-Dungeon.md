@@ -1,7 +1,6 @@
 # Requirements
 
 ## Business
-* [ ] Implement next phase of character administration
 * [x] Add paths to illager in wood mansion, so they can patrol
 
 
