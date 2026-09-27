@@ -1,6 +1,8 @@
 # Ideas
 
 ## New
+* Rename Vindicator to Patrolling Vindicator.
+* Bring old Vindicator back
 * In `Patrol` `path_follow.progress += patrol_speed * delta`. Is this save?
 * AI review the Patrol.gd script
 * Implement next phase of character administration
