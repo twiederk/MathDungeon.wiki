@@ -1,11 +1,6 @@
 # Ideas
 
 ## New
-* Rename Vindicator to Patrolling Vindicator.
-* Bring old Vindicator back
-* In `Patrol` `path_follow.progress += patrol_speed * delta`. Is this save?
-* AI review the Patrol.gd script
-* Implement next phase of character administration
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
 * Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
@@ -19,7 +14,6 @@
 * Allay should be company and add 1 armor to player
 * Research the learning content of the 4th elemetary class
 * Add Lernwörter
-* All enemies should have a time limit
 * Plan and add character administration
   * Add a Character Selection scene for listing, creating, and deleting characters.
   * Add a Character Creation scene for customizing new characters (name, appearance, class).
