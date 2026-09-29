@@ -7,6 +7,7 @@
 
 
 ## Now
+* All enemies should have a time limit
 * When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 * Add overview map
