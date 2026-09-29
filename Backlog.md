@@ -1,19 +1,15 @@
 # Ideas
 
+
 ## New
-* Update screenshot of start menu with character portrait
-
-
 
 
 ## Now
-* All enemies should have a time limit
-* When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
-* Fix dungeon path of nether portal in nether back to proc_gen_world.
+* Add Lernwörter
 * Add overview map
 * Allay should be company and add 1 armor to player
-* Research the learning content of the 4th elemetary class
-* Add Lernwörter
+* When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
+* Fix dungeon path of nether portal in nether back to proc_gen_world.
 * Plan and add character administration
   * Add a Character Selection scene for listing, creating, and deleting characters.
   * Add a Character Creation scene for customizing new characters (name, appearance, class).
@@ -34,10 +30,8 @@
       - On game exit or scene change (auto-save).
 
 
-
-
-
 ## Next
+* Research the learning content of the 4th elemetary class
 * Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
 * Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
 * Add credits screen.
