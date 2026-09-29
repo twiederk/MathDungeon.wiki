@@ -1,8 +1,7 @@
 # Requirements
 
 ## Business
-* [x] Implement next phase of character administration
-* [ ] Use Sprite of character in game
+* [x] Add portrait to character
 
 
 
