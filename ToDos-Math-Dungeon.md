@@ -1,8 +1,8 @@
 # Requirements
 
 ## Business
-* [ ] Implement next phase of character administration
-* [ ] All enemies should have a time limit
+* [x] Implement next phase of character administration
+* [ ] Use Sprite of character in game
 
 
 
