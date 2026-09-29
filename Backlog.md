@@ -1,7 +1,7 @@
 # Ideas
 
 ## New
-
+* Update screenshot of start menu with character portrait
 
 
 
