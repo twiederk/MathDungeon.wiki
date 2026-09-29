@@ -1,9 +1,8 @@
 # Ideas
 
 ## New
-* Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
-* Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
-* Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
+
+
 
 
 
@@ -38,6 +37,8 @@
 
 
 ## Next
+* Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
+* Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
 * Add credits screen.
 * Add settings/control screen, explaining key controls
 * Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
@@ -86,6 +87,7 @@
 
 
 ## Later
+* Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Add tutorial. Start with hin how to move character
 * Fix warnings shown by GUT. Caused by `test_healing_potion.test_execute_heal_player`, because sound resources aren't release fast enough in execution via console.
 * Animate water of underground sea
