@@ -6,6 +6,7 @@
 
 
 ## Now
+* Bug: lost focus when pressing ESC during quiz => disable pause menu during quiz
 * Add overview map
 * When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
