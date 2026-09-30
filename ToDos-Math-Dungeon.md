@@ -1,13 +1,13 @@
 # Requirements
 
 ## Business
-* [ ] All enemies should have a time limit
+* [x] All enemies should have a time limit
 
 
 
 
 ## Technical
-* [ ] Update screenshot of start menu with character portrait
+* [x] Update screenshot of start menu with character portrait
 
 
 
