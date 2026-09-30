@@ -4,10 +4,9 @@
 ## New
 
 
+
 ## Now
-* Add Lernwörter
 * Add overview map
-* Allay should be company and add 1 armor to player
 * When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 * Plan and add character administration
