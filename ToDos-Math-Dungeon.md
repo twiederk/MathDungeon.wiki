@@ -9,4 +9,5 @@
 
 
 # To-Dos
+* Remove outdated feature plan
 
