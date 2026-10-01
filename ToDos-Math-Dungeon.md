@@ -13,6 +13,7 @@
 
 
 ## Technical
+* [ ] Rename PlayerStats to GameSession
 
 
 
