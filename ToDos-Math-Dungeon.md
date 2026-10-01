@@ -13,4 +13,5 @@
 
 
 # To-Dos
-
+* The character create scene should be own scene and not a child of start_menu.
+* In character create scene extract character creation in separate method.
