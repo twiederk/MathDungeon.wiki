@@ -3,6 +3,7 @@
 
 ## New
 * Provide more healing potions at hard difficulty level
+* Place more healing postions in overworld, for example in wood mansion
 
 
 ## Now
