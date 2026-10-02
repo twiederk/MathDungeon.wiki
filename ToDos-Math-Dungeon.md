@@ -18,3 +18,6 @@
 * Rename loadButton to rotateCharacterButton
 * Replace hard coded rotation of characters with dynamic one
 * Game creates only default character when delivered
+* Fix this: W 0:00:03:477   warnings_manager.gd:173 @ load_script_using_custom_warnings(): res://gui/portrait_button.tscn:3 - ext_resource, invalid UID: uid://d15oi5p7l0lsndgfjdn - using text path instead: res://gui/portrait_button.gd
+
+
