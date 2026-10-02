@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Rename loadButton to rotateCharacterButton
 * Use Ids 000 - 999 for characters only
 * Highlight should be a frame, because the current highlight changes the colors of the selected portrait
-* Extract CharacterPortraitButton
+* Rename loadButton to rotateCharacterButton
