@@ -1,8 +1,9 @@
 # Requirements
 
 ## Business
-* Bug: when player dies in quiz, button is missing to get to main menu
-* Character get full hit points in start menu
+* [ ] Impressive game of creeper
+* [ ] Bug: when player dies in quiz, button is missing to get to main menu
+* [ ] Character get full hit points in start menu
 * [ ] Add Lernwörter
 * [ ] Allay should be company and add 1 armor to player
 * [x] Highlight should be a frame, because the current highlight changes the colors of the selected portrait
