@@ -9,7 +9,7 @@
 
 
 ## Technical
-* Version 4.0.0 has wrong tag `fd9137a (tag: release_4_4_0) Version 4.0.0`
+* [ ] Version 4.0.0 has wrong tag `fd9137a (tag: release_4_4_0) Version 4.0.0`
 * [ ] Rename CharacterCreate to CharacterCreateDialog
 * [x] Update screenshot of main menu
 
