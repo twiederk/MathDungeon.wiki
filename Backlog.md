@@ -6,6 +6,7 @@
 
 
 ## Now
+* Rename CharacterCreate to CharacterCreateDialog
 * Highlight should be a frame, because the current highlight changes the colors of the selected portrait
 * Add overview map
 * When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
