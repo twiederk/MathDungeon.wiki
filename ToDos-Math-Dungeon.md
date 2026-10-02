@@ -3,10 +3,14 @@
 ## Business
 * [ ] Add Lernwörter
 * [ ] Allay should be company and add 1 armor to player
+* [ ] Highlight should be a frame, because the current highlight changes the colors of the selected portrait
+* [ ] Create background image for character create dialog
 
 
 
 ## Technical
+* Version 4.0.0 has wrong tag `fd9137a (tag: release_4_4_0) Version 4.0.0`
+* [ ] Rename CharacterCreate to CharacterCreateDialog
 * [x] Update screenshot of main menu
 
 
