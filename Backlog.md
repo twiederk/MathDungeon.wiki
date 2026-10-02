@@ -2,7 +2,7 @@
 
 
 ## New
-
+* Provide more healing potions at hard difficulty level
 
 
 ## Now
