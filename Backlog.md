@@ -2,9 +2,6 @@
 
 
 ## New
-* Version 4.0.0 has wrong tag `fd9137a (tag: release_4_4_0) Version 4.0.0`
-* Create background image for character create dialog
-* Character can meet other characters in game, which the became selectable in character list
 
 
 
@@ -84,6 +81,7 @@
 
 
 ## Later
+* Character can meet other characters in game, which the became selectable in character list
 * Add server to store high scores, that player can compare their stores with other players around the world.
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Add tutorial. Start with hin how to move character
