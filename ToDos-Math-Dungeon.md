@@ -7,7 +7,7 @@
 
 
 ## Technical
-* [ ] Update screenshot of main menu
+* [x] Update screenshot of main menu
 
 
 
