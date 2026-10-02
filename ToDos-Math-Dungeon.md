@@ -2,7 +2,7 @@
 
 ## Business
 * [ ] Impressive game of creeper
-* [ ] Bug: when player dies in quiz, button is missing to get to main menu
+* [ ] Bug: when player dies in quiz, had no Highscore and died because of timeout, button is missing to get to main menu
 * [ ] Character get full hit points in start menu
 * [ ] Add Lernwörter
 * [ ] Allay should be company and add 1 armor to player
