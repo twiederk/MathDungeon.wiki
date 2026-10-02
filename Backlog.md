@@ -3,6 +3,8 @@
 
 ## New
 * Version 4.0.0 has wrong tag `fd9137a (tag: release_4_4_0) Version 4.0.0`
+* Create background image for character create dialog
+* Character can meet other characters in game, which the became selectable in character list
 
 
 
