@@ -2,6 +2,8 @@
 
 
 ## New
+* Add Warden with 30 hit points.
+* Add strider as mount. They can be mounted when their exercise is solved.
 * Provide more healing potions at hard difficulty level
 * Place more healing postions in overworld, for example in wood mansion
 
