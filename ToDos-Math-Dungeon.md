@@ -7,6 +7,7 @@
 
 
 ## Technical
+* [ ] Update screenshot of main menu
 
 
 
