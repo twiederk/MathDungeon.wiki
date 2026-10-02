@@ -81,6 +81,7 @@
 
 
 ## Later
+* Add server to store high scores, that player can compare their stores with other players around the world.
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Add tutorial. Start with hin how to move character
 * Fix warnings shown by GUT. Caused by `test_healing_potion.test_execute_heal_player`, because sound resources aren't release fast enough in execution via console.
