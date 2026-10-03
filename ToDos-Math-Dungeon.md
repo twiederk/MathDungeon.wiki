@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [x] Improve images of creatures
+* [x] Improve images of creatures and portraits
 * [ ] Bug: when player dies in quiz, had no Highscore and died because of timeout, button is missing to get to main menu
 * [ ] Character get full hit points in start menu
 * [ ] Add Lernwörter
