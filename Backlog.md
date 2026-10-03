@@ -2,13 +2,12 @@
 
 
 ## New
-* Add Warden with 30 hit points.
-* Add strider as mount. They can be mounted when their exercise is solved.
-* Provide more healing potions at hard difficulty level
-* Place more healing postions in overworld, for example in wood mansion
 
 
 ## Now
+* Add Lernwörter
+* Add Warden with 30 hit points.
+* Place more healing postions in overworld, for example in wood mansion
 * Add overview map
 * When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
@@ -84,6 +83,8 @@
 
 
 ## Later
+* Add strider as mount. They can be mounted when their exercise is solved.
+* Provide more healing potions at hard difficulty level
 * Character can meet other characters in game, which the became selectable in character list
 * Add server to store high scores, that player can compare their stores with other players around the world.
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
