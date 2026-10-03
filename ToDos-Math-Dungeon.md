@@ -5,7 +5,7 @@
 * [x] Create background image for character create dialog
 * [x] Improve images of creatures and portraits
 * [x] Character gets full hit points in start menu
-* [ ] Bug: when player dies in quiz, had no Highscore and died because of timeout, button is missing to get to main menu
+* [x] Bug: when player dies in quiz, had no Highscore and died because of timeout, button is missing to get to main menu
 * [ ] Add Lernwörter
 * [ ] Allay should be company and add 1 armor to player
 
