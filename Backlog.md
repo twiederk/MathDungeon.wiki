@@ -2,7 +2,7 @@
 
 
 ## New
-
+* When companion falls out of range of character, it teleports next to character.
 
 ## Now
 * Add Lernwörter
