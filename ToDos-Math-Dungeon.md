@@ -8,7 +8,7 @@
 
 
 ## Technical
-
+* [ ] Redesign companions. Remove coupling between companions and scene. Remove dependency from get_total_damage to root node.
 
 
 
