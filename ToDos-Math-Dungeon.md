@@ -1,8 +1,8 @@
 # Requirements
 
 ## Business
-* [ ] Allay should be company and add 1 armor to player
-* [ ] Fix collision of trees
+* [x] Allay should be company and add 1 armor to player
+* [x] Fix collision of trees
 * [x] Add 2 pixel outline
 * [x] Add corners to portrait
 * [x] Shorten trousers in portrait
