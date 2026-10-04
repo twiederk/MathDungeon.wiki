@@ -2,7 +2,11 @@
 
 
 ## New
-* When companion falls out of range of character, it teleports next to character.
+* When companion falls out of range of character, it teleports next to character
+* Display difficulty level in high score list
+* Fix ranges of blazes on nether
+
+
 
 ## Now
 * Add Lernwörter
