@@ -16,6 +16,7 @@
 
 
 # To-Dos
+* Rename function `Character.add_companion_type` to `Character.add_companion`
 
 
 
