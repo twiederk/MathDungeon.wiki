@@ -17,6 +17,8 @@
 
 # To-Dos
 * Rename function `Character.add_companion_type` to `Character.add_companion`
+* Rename var `used` in function CompanionSetup.setup to `used_companion_nodes`
+* Rename var `companion_types` in function CompanionSetup.setup to `companions`
 
 
 
