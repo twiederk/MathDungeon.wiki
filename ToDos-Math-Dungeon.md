@@ -2,7 +2,7 @@
 
 ## Business
 * [ ] Add Lernwörter
-* [ ] Add proper sound of Allay
+* [x] Add proper sound of Allay
 * [ ] Add animation when Allay disappears
 * [ ] Display difficulty level in high score list
 * [ ] Fix ranges of blazes on nether
