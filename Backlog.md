@@ -2,23 +2,26 @@
 
 
 ## New
-* When companion falls out of range of character, it teleports next to character
-* Display difficulty level in high score list
-* Fix ranges of blazes on nether
 
 
 
 ## Now
 * Add Lernwörter
-* Add Warden with 30 hit points.
+* Review code of version 4.6.0, particularly of tests
+* Add proper sound of Allay
+* Add animation when Allay disappears
+* Display difficulty level in high score list
+* Fix ranges of blazes on nether
 * Place more healing postions in overworld, for example in wood mansion
-* Add overview map
 * When companions are stored as real object to Character the root node of `nether`, `end` and `proc_gen_world` can be renamed from `Main` to proper one.
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 
 
 
 ## Next
+* When companion falls out of range of character, it teleports next to character
+* Add overview map
+* Add Warden with 30 hit points.
 * Research the learning content of the 4th elemetary class
 * Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
 * Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
