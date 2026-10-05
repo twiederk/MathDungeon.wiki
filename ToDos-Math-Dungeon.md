@@ -1,11 +1,11 @@
 # Requirements
 
 ## Business
-* [ ] Add Lernwörter
 * [x] Add proper sound of Allay
+* [x] Fix ranges of blazes on nether
+* [ ] Add Lernwörter
 * [ ] Add animation when Allay disappears
 * [ ] Display difficulty level in high score list
-* [ ] Fix ranges of blazes on nether
 
 
 
