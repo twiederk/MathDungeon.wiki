@@ -2,11 +2,13 @@
 
 
 ## New
-* Rename root node of main.gd to overworld. Rename main.tscn to overworld. Rename main.gd to world.gd or world_level.gd.
 
 
 
 ## Now
+* Add animation when Allay disappears
+* Display difficulty level in high score list
+* Rename root node of main.gd to overworld. Rename main.tscn to overworld. Rename main.gd to world.gd or world_level.gd.
 * Place more healing postions in overworld, for example in wood mansion
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 
