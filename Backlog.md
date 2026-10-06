@@ -7,11 +7,6 @@
 
 ## Now
 * Add answer, that allows to generate another question from `GermanWordFormExerciseGenerator` or `EnglishVocabularyExerciseGenerator`
-* Check exercises of `GermanWordFormExerciseGenerator`
-* Add animation when Allay disappears
-* Display difficulty level in high score list
-* Rename root node of main.gd to overworld. Rename main.tscn to overworld. Rename main.gd to world.gd or world_level.gd.
-* Place more healing postions in overworld, for example in wood mansion
 * Fix dungeon path of nether portal in nether back to proc_gen_world.
 
 
