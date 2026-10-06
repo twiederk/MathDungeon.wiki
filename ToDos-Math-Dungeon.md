@@ -9,7 +9,7 @@
 
 
 ## Technical
-* [ ] Rename root node of main.gd to overworld. Rename main.tscn to overworld. Rename main.gd to world.gd or world_level.gd.
+* [x] Rename root node of main.gd to overworld. Rename main.tscn to overworld. Rename main.gd to world.gd or world_level.gd.
 
 
 
