@@ -6,12 +6,13 @@
 
 
 ## Now
-* Add answer, that allows to generate another question from `GermanWordFormExerciseGenerator` or `EnglishVocabularyExerciseGenerator`
-* Fix dungeon path of nether portal in nether back to proc_gen_world.
+
 
 
 
 ## Next
+* Add answer, that allows to generate another question from `GermanWordFormExerciseGenerator` or `EnglishVocabularyExerciseGenerator`
+* Fix dungeon path of nether portal in nether back to proc_gen_world.
 * When companion falls out of range of character, it teleports next to character
 * Add overview map
 * Add Warden with 30 hit points.
