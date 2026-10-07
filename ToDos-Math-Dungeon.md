@@ -3,8 +3,8 @@
 ## Business
 * [x] Check exercises of `GermanWordFormExerciseGenerator`
 * [x] Add animation when Allay disappears
-* [ ] Display difficulty level in high score list
-* [ ] Place more healing postions in overworld, for example in wood mansion
+* [x] Display difficulty level in high score list
+* [x] Place more healing postions in overworld, for example in wood mansion
 
 
 
