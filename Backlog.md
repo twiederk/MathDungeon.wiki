@@ -27,7 +27,6 @@
 * Place lighter randomly in `ProGenWorld`
 * Create path from players starting position to different dungeon entrance fields
 * Allay should leave player, when passing a specific stone (see main scene)
-* Rename `main.gd` to `world.gd` or something similar
 * Change ground of End level to end stone (yellow)
 * Count number of correct answers and add to high score
 * Add loot system where defeated enemies drop items.
