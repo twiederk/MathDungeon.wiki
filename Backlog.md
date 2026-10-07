@@ -33,8 +33,6 @@
 * Spawn enemies outside of dungeon.
 * Add animals to `DungeonGenerator`
 * Add water tile to `DungeonGenerator`
-* Add new button to start game for 4th elementary class
-* Rename button "Neues Spiel" to 3rd elementary class
 * Nether Festung hinzufügen
   * Wiether Skeletten (6 Leben, Division Aufgaben, 2 Schaden)
 * Acient City (dunkle Stadt)
