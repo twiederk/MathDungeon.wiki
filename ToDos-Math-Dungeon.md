@@ -1,8 +1,8 @@
 # Requirements
 
 ## Business
-* [ ] Add loot system where defeated enemies drop items.
-* [ ] Make each Enderman drop 1 Eye of Ender on defeat.
+* [x] Add loot system where defeated enemies drop items.
+* [x] Make each Enderman drop 1 Eye of Ender on defeat.
 
 
 
