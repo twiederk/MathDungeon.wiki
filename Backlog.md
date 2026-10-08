@@ -2,14 +2,11 @@
 
 
 ## New
-* Update screeshot of start menu
+
 
 
 
 ## Now
-* Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
-* Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
-* When the player clears a dungeon he gets extra points.
 * Animals should walk around (see bats in ActionRPG)
 * Iron Golem attacks enemies (pillager, hostile character)
 * Count number of correct answers and add to high score
