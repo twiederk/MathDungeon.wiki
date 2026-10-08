@@ -4,16 +4,15 @@
 ## New
 
 
-
 ## Now
 * Display message and sound (badge) when all pillager, evoker and pillager are killed. Telling that you conquered the wood mansion
 * Add all enemies of a dungeon to a group. When the player kills all enemies of this group he receives a badge
+* When the player clears a dungeon he gets extra points.
 * Animals should walk around (see bats in ActionRPG)
 * Iron Golem attacks enemies (pillager, hostile character)
-* Add loot system where defeated enemies drop items.
-* Make each Enderman drop 1 Eye of Ender on defeat.
 * Count number of correct answers and add to high score
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
+* Change ground of End level to end stone (yellow)
 
 
 
@@ -21,7 +20,6 @@
 ## Next
 * Add answer, that allows to generate another question from `GermanWordFormExerciseGenerator` or `EnglishVocabularyExerciseGenerator`
 * Add settings/control screen, explaining key controls
-* Change ground of End level to end stone (yellow)
 * Add achievement or badge for collecting all Eyes of Ender.
 * Procedural content generation
   * Place lighter randomly in `ProGenWorld`
