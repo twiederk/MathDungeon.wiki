@@ -2,6 +2,8 @@
 
 
 ## New
+* Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
+* Display fireworks when player is in top three of Highscore
 * Rename `feature_character_administration.md` to `feature_inventory_system.md`
 * Implemenmt inventory system
 * When an enemy drops a healing potion it is picked up directly => check collision shapes.
