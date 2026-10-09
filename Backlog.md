@@ -2,6 +2,7 @@
 
 
 ## New
+* Add surprise attack, when player attacks enemy in his back
 * Remove file feature_dungeon_clear.md
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
 * Display fireworks when player is in top three of Highscore
