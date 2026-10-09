@@ -10,7 +10,7 @@
 
 ## Technical
 * [ ] Update screeshot of start menu
-* [ ] Remove file feature_dungeon_clear.md
+* [x] Remove file feature_dungeon_clear.md
 * [ ] Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
 * [ ] Rename `feature_character_administration.md` to `feature_inventory_system.md`
 
