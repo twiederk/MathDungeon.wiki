@@ -3,7 +3,7 @@
 
 ## New
 * Show all possible achivements, so the player knows for what actions he gets achivements.
-* Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
+* Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
 
 
 
