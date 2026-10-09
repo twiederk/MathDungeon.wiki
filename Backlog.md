@@ -2,6 +2,7 @@
 
 
 ## New
+* When an enemy drops a healing potion it is picked up directly => check collision shapes.
 * Add the title of the dungeon to display message of the achievement
 * Add missing badges for achievements of dungeon_0-3, woodland mansion and nether fortress.
 * Show all possible achivements, so the player knows for what actions he gets achivements.
