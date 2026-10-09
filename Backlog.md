@@ -1,27 +1,14 @@
 # Ideas
 
 
+
 ## New
-* Bug: the game does not end when the player defeats the ender dragon
-* Achievements for cleaning dungeons can be achieved multiple times
-* Improve/clean up entry of nether fortress
-* Add surprise attack, when player attacks enemy in his back
-* Remove file feature_dungeon_clear.md
-* Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
-* Display fireworks when player is in top three of Highscore
-* Rename `feature_character_administration.md` to `feature_inventory_system.md`
-* Implemenmt inventory system
-* When an enemy drops a healing potion it is picked up directly => check collision shapes.
-* Add the title of the dungeon to display message of the achievement
-* Add missing badges for achievements of dungeon_0-3, woodland mansion and nether fortress.
-* Show all possible achivements, so the player knows for what actions he gets achivements.
-* Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
 
 
 
 ## Now
-* Update screeshot of start menu
-* When the player clears a dungeon he gets extra points
+* When an enemy drops a healing potion it is picked up directly => check collision shapes.
+* Achievements for cleaning dungeons can be achieved multiple times
 * Animals should walk around (see bats in ActionRPG)
 * Iron Golem attacks enemies (pillager, hostile character)
 * Count number of correct answers and add to high score
@@ -32,6 +19,12 @@
 
 
 ## Next
+* Show all possible achivements, so the player knows for what actions he gets achivements.
+* Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
+* Add the title of the dungeon to display message of the achievement
+* Implemenmt inventory system
+* Display fireworks when player is in top three of Highscore
+* Add surprise attack, when player attacks enemy in his back
 * Add answer, that allows to generate another question from `GermanWordFormExerciseGenerator` or `EnglishVocabularyExerciseGenerator`
 * Add settings/control screen, explaining key controls
 * Add achievement or badge for collecting all Eyes of Ender.
