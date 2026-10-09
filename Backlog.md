@@ -8,6 +8,7 @@
 
 
 ## Now
+* When the player clears a dungeon he gets extra points
 * Animals should walk around (see bats in ActionRPG)
 * Iron Golem attacks enemies (pillager, hostile character)
 * Count number of correct answers and add to high score
