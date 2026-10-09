@@ -2,6 +2,7 @@
 
 
 ## New
+* Achievements for cleaning dungeons can be achieved multiple times
 * Improve/clean up entry of nether fortess
 * Add surprise attack, when player attacks enemy in his back
 * Remove file feature_dungeon_clear.md
