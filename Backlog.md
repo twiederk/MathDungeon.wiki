@@ -2,6 +2,7 @@
 
 
 ## New
+* Add missing badges for achievements of dungeon_0-3, woodland mansion and nether fortress.
 * Show all possible achivements, so the player knows for what actions he gets achivements.
 * Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
 
