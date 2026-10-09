@@ -2,8 +2,9 @@
 
 
 ## New
+* Bug: the game does not end when the player defeats the ender dragon
 * Achievements for cleaning dungeons can be achieved multiple times
-* Improve/clean up entry of nether fortess
+* Improve/clean up entry of nether fortress
 * Add surprise attack, when player attacks enemy in his back
 * Remove file feature_dungeon_clear.md
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
