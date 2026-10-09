@@ -2,7 +2,7 @@
 
 
 ## New
-
+* Show all possible achivements, so the player knows for what actions he gets achivements.
 
 
 
