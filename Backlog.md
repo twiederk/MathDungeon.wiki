@@ -3,6 +3,7 @@
 
 
 ## New
+* Replace dynamically created controls in `QuestLogGui` with scenes.
 * Remove achievements which doesn't belong to a quest
 * Move `Character.hit_points` to `GameSession`
 * Move quest and achievement code out of gui folder in separate folder
