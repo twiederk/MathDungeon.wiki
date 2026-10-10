@@ -4,6 +4,7 @@
 
 ## New
 * Move `Character.hit_points` to `GameSession`
+* Move quest and achievement code out of gui folder in separate folder
 
 
 
