@@ -5,7 +5,7 @@
 ## New
 * Move `Character.hit_points` to `GameSession`
 * Move quest and achievement code out of gui folder in separate folder
-* Badge art is outstanding. I set `badge_graphic` to `""` for all four new achievements, so `_get_badge_graphic()` falls back to `score_1000.png` rather than crashing on a missing path. The `enderman_*.png` files are untouched and still available as source art. The plan now flags this.
+* Bug: Badge art is outstanding. I set `badge_graphic` to `""` for all four new achievements, so `_get_badge_graphic()` falls back to `score_1000.png` rather than crashing on a missing path. The `enderman_*.png` files are untouched and still available as source art. The plan now flags this.
 
 
 
