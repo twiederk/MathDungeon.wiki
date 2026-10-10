@@ -3,6 +3,7 @@
 
 
 ## New
+* Implement polish part of feature quest log
 * Replace dynamically created controls in `QuestLogGui` with scenes.
 * Remove achievements which doesn't belong to a quest
 * Move `Character.hit_points` to `GameSession`
