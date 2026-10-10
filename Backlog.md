@@ -8,9 +8,9 @@
 
 
 ## Now
+* Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
 * When an enemy drops a healing potion it is picked up directly => check collision shapes.
 * Achievements for cleaning dungeons can be achieved multiple times
-* Animals should walk around (see bats in ActionRPG)
 * Iron Golem attacks enemies (pillager, hostile character)
 * Count number of correct answers and add to high score
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
@@ -20,6 +20,7 @@
 
 
 ## Next
+* Animals should walk around (see bats in ActionRPG)
 * Show all possible achivements, so the player knows for what actions he gets achivements.
 * Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
 * Add the title of the dungeon to display message of the achievement
@@ -52,7 +53,6 @@
 * Play sound when nether portal gets activated
 * Add unit test to achievement feature
 * LighterPickUp sound is played during tests
-* Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
 * QuizDialog._create_exercise calls Multiplication.create_exercise without max_number parameter.
 * Play animation when nether portal gets activated
 * Display time passed since the high score was achieved (X years, X weeks, X days)
