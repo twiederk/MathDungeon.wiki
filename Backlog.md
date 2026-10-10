@@ -3,6 +3,8 @@
 
 
 ## New
+* Move `Character.hit_points` to `GameSession`
+
 
 
 
