@@ -3,18 +3,15 @@
 
 
 ## New
-* Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
 
 
 
 ## Now
-* Add quest log or simple dialog to guide the player (e.g., “Find the lighter to open the Nether portal!”).
 * When an enemy drops a healing potion it is picked up directly => check collision shapes.
 * Achievements for cleaning dungeons can be achieved multiple times
 * Iron Golem attacks enemies (pillager, hostile character)
 * Count number of correct answers and add to high score
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
-* Change ground of End level to end stone (yellow)
 
 
 
