@@ -13,6 +13,8 @@
 
 
 ## Now
+* Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
+* Change ground of End level to end stone (yellow)
 * When an enemy drops a healing potion it is picked up directly => check collision shapes.
 * Achievements for cleaning dungeons can be achieved multiple times
 * Iron Golem attacks enemies (pillager, hostile character)
