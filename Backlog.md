@@ -2,7 +2,7 @@
 
 
 ## New
-
+* Pause menu and quest menu should not overlap
 
 
 
