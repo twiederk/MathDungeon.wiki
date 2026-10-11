@@ -4,6 +4,7 @@
 ## New
 * Pause menu and quest menu should not overlap
 * Add progress to other quests, like `eyes_of_ender`
+* Display points of quest in quest log
 
 
 
