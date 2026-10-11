@@ -2,6 +2,11 @@
 
 
 ## New
+* Add title to Nether Fortress
+* Analyse if Ender Dragon achievement is applied, because when ender dragon is defeatet a new scene is loaded.
+* Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
+* Create DiktatExerciseGenerator, which creates a Lückentext
+* Bug: Eye of ender is placed in last room of dungeon, but also Enderman drops eye of ender in same place
 * Pause menu and quest menu should not overlap
 * Add progress to other quests, like `eyes_of_ender`
 * Display points of quest in quest log
