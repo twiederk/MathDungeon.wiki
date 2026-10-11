@@ -1,23 +1,15 @@
 # Ideas
-* Fix image of Piglin Force
-* Add difficulty: hardcore 
-* Rename heading of QuestLogGui from "Quest - aktueller Lauf" to "Quests"
-* Rename quests to what the goal is: Activate the end portal, instead of 12 ender eyes
-* New game mode. Player has 10 mins to play the game and check how many points were achieved
 
 
 ## New
-* Implement polish part of feature quest log
-* Replace dynamically created controls in `QuestLogGui` with scenes.
-* Remove achievements which doesn't belong to a quest
-* Move `Character.hit_points` to `GameSession`
-* Move quest and achievement code out of gui folder in separate folder
-* Bug: Badge art is outstanding. I set `badge_graphic` to `""` for all four new achievements, so `_get_badge_graphic()` falls back to `score_1000.png` rather than crashing on a missing path. The `enderman_*.png` files are untouched and still available as source art. The plan now flags this.
 
 
 
 
 ## Now
+* Implement polish part of feature quest log
+* Replace dynamically created controls in `QuestLogGui` with scenes.
+* Move quest and achievement code out of gui folder in separate folder
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
 * Change ground of End level to end stone (yellow)
 * When an enemy drops a healing potion it is picked up directly => check collision shapes.
@@ -30,6 +22,9 @@
 
 
 ## Next
+* Move `Character.hit_points` to `GameSession`
+* New game mode. Player has 10 mins to play the game and check how many points were achieved
+* Add difficulty: hardcore 
 * Animals should walk around (see bats in ActionRPG)
 * Show all possible achivements, so the player knows for what actions he gets achivements.
 * Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
