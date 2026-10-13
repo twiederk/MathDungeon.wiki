@@ -10,7 +10,6 @@
 * Analyse if Ender Dragon achievement is applied, because when ender dragon is defeatet a new scene is loaded.
 * Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
 * Implement polish part of feature quest log
-* Move quest and achievement code out of gui folder in separate folder
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
 * Change ground of End level to end stone (yellow)
 * Iron Golem attacks enemies (pillager, hostile character)
