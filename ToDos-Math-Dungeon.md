@@ -2,7 +2,7 @@
 
 ## Business
 * [x] Add title to Nether Fortress
-* [ ] Bug: Eye of ender is placed in last room of dungeon, but also Enderman drops eye of ender in same place
+* [x] Bug: Eye of ender is placed in last room of dungeon, but also Enderman drops eye of ender in same place
 * [ ] Pause menu and quest menu should not overlap
 * [ ] Display points of quest in quest log
 * [ ] Achievements for cleaning dungeons can be achieved multiple times
