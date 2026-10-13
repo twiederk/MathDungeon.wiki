@@ -12,6 +12,8 @@
 
 ## Technical
 * [ ] Replace dynamically created controls in `QuestLogGui` with scenes.
+* [ ] Move quest and achievement code out of gui folder in separate folder
+
 
 
 
