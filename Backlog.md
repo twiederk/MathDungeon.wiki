@@ -5,16 +5,12 @@
 
 
 
+
 ## Now
 * Add progress to other quests, like `eyes_of_ender`
 * Analyse if Ender Dragon achievement is applied, because when ender dragon is defeatet a new scene is loaded.
 * Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
-* Implement polish part of feature quest log
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
-* Change ground of End level to end stone (yellow)
-* Iron Golem attacks enemies (pillager, hostile character)
-* Count number of correct answers and add to high score
-* When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 
 
 
