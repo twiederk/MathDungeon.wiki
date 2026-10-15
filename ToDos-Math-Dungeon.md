@@ -15,6 +15,7 @@
 
 
 # To-Dos
+* Replace dictionary for new entry in highscore_manager.gd with a class.
 
 
 
