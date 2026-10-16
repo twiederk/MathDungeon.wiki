@@ -3,6 +3,7 @@
 
 ## New
 * Player has problems to move through narrow gaps. Check collision shapes.
+* Badget of conquered dungeon looks cool, badget of lighter looks bad. Maybe just change background.
 
 
 
