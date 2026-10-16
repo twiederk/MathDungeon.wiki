@@ -2,6 +2,7 @@
 
 
 ## New
+* Player has problems to move through narrow gaps. Check collision shapes.
 
 
 
