@@ -3,7 +3,7 @@
 ## Business
 * [ ] Add block of end tower (black with purple stripes)
 * [ ] Set size of panel in achievement to 32x32 pixel
-* [ ] Check outline of blaze
+* [x] Check outline of blaze
 * [ ] Check shooting area of pillager (top-left)
 * [ ] Player has problems to move through narrow gaps. Check collision shapes.
 * [ ] Quest of dungeon is completed after one dungeon, but 4 dungeons exist.
