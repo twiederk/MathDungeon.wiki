@@ -15,9 +15,7 @@
 
 
 # To-Dos
-* Replace dictionary for new entry in highscore_manager.gd with a class.
-* Add a heading row to the highscore table
-* Display just the number of correct answers without the word "richtig"
+
 
 
 
