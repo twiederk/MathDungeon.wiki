@@ -1,33 +1,22 @@
 # Ideas
 
-
 ## New
-* Add block of end tower (black with purple stripes)
-* Set size of panel in achievement to 32x32 pixel
-* Check outline of blaze
-* Check shooting area of pillager (top-left)
-* Player has problems to move through narrow gaps. Check collision shapes.
-* Badget of conquered dungeon looks cool, other badget look bad. Maybe just change background.
-* Badget of eye of ender are all the same
-* Quest of dungeon is completed after one dungeon, but 4 dungeons exist.
-* "Wall" in Nether fortress is irritating, also you can walk to the ghasts now
 
 
 
 ## Now
-* Display fireworks when player is in top three of Highscore
 * Add surprise attack, when player attacks enemy in his back
 * Iron Golem attacks enemies (pillager, hostile character)
-* When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 * Add progress to other quests, like `eyes_of_ender`
-* Analyse if Ender Dragon achievement is applied, because when ender dragon is defeatet a new scene is loaded.
-* Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
+* Bug: Achievement of ender dragon isn't applied, because when ender dragon is defeatet a new scene is loaded.
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
 
 
 
 
 ## Next
+* Display fireworks when player is in top three of Highscore
+* Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
 * Create DiktatExerciseGenerator, which creates a Lückentext
 * Move `Character.hit_points` to `GameSession`
 * New game mode. Player has 10 mins to play the game and check how many points were achieved
@@ -52,6 +41,9 @@
 
 
 ## Later
+* Badget of conquered dungeon looks cool, other badget look bad. Maybe just change background.
+* Badget of eye of ender are all the same
+* "Wall" in Nether fortress is irritating, also you can walk to the ghasts now
 * Research the learning content of the 4th elemetary class
 * Allay should leave player, when passing a specific stone (see main scene)
 * Nether Festung hinzufügen
