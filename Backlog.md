@@ -4,7 +4,6 @@
 ## New
 * Check outline of blaze
 * Check shooting area of pillager (top-left)
-* 
 * Player has problems to move through narrow gaps. Check collision shapes.
 * Badget of conquered dungeon looks cool, other badget look bad. Maybe just change background.
 * Badget of eye of ender are all the same
@@ -14,6 +13,8 @@
 
 
 ## Now
+* Display fireworks when player is in top three of Highscore
+* Add surprise attack, when player attacks enemy in his back
 * Iron Golem attacks enemies (pillager, hostile character)
 * When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 * Add progress to other quests, like `eyes_of_ender`
@@ -34,8 +35,6 @@
 * Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
 * Add the title of the dungeon to display message of the achievement
 * Implemenmt inventory system
-* Display fireworks when player is in top three of Highscore
-* Add surprise attack, when player attacks enemy in his back
 * Add answer, that allows to generate another question from `GermanWordFormExerciseGenerator` or `EnglishVocabularyExerciseGenerator`
 * Add settings/control screen, explaining key controls
 * Add achievement or badge for collecting all Eyes of Ender.
