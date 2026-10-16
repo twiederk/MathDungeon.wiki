@@ -7,6 +7,8 @@
 
 
 ## Now
+* Iron Golem attacks enemies (pillager, hostile character)
+* When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 * Add progress to other quests, like `eyes_of_ender`
 * Analyse if Ender Dragon achievement is applied, because when ender dragon is defeatet a new scene is loaded.
 * Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
