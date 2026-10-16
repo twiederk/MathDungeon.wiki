@@ -4,6 +4,7 @@
 ## New
 * Player has problems to move through narrow gaps. Check collision shapes.
 * Badget of conquered dungeon looks cool, badget of lighter looks bad. Maybe just change background.
+* Quest of dungeon is completed after one dungeon, but 4 dungeons exist.
 
 
 
