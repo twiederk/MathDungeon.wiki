@@ -2,6 +2,7 @@
 
 
 ## New
+* Add block of end tower (black with purple stripes)
 * Set size of panel in achievement to 32x32 pixel
 * Check outline of blaze
 * Check shooting area of pillager (top-left)
