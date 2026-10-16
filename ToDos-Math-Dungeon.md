@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Add block of end tower (black with purple stripes)
+* [x] Add block of end tower (black with purple stripes)
 * [ ] Set size of panel in achievement to 32x32 pixel
 * [x] Check outline of blaze
 * [x] Check shooting area of pillager (top-left)
