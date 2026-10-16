@@ -2,6 +2,9 @@
 
 
 ## New
+* Check outline of blaze
+* Check shooting area of pillager (top-left)
+* 
 * Player has problems to move through narrow gaps. Check collision shapes.
 * Badget of conquered dungeon looks cool, other badget look bad. Maybe just change background.
 * Badget of eye of ender are all the same
