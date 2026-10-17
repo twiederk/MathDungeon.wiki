@@ -1,7 +1,8 @@
 # Ideas
 
 ## New
-
+* Check outline of drown
+* Wolf is stuck in wall of woodland mansion
 
 
 ## Now
