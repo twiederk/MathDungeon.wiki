@@ -6,8 +6,8 @@
 * [x] Check outline of blaze
 * [x] Check shooting area of pillager (top-left)
 * [x] Player has problems to move through narrow gaps. Check collision shapes.
+* [x] When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 * [ ] Quest of dungeon is completed after one dungeon, but 4 dungeons exist.
-* [ ] When the player travels through a portal, spawn them next to the corresponding portal in the target scene.
 
 
 
