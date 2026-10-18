@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Sort highscores by score or answers, put buttons on to of each column
 * Wolf should move faster, especially when the player runs
 * Add world in RPG settign (tileset, player, enemies)
 * Add new game mode "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
