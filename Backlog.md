@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Please sound when Allay disappears 
 * Bug: bug of placement of wolf still exist 
 * Error message when loading `end.tscn`: `world_level.gd:13 @ @implicit_ready(): Node not found: "Locations/NetherPortal" (relative to "/root/End").`
 * Sort highscores by score or answers, put buttons on to of each column
