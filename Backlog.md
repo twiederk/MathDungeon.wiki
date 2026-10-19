@@ -12,6 +12,7 @@
 
 
 ## Now
+* Iron Golem attacks enemies (pillager, hostile character)
 
 
 
