@@ -15,7 +15,8 @@
 
 
 # To-Dos
-
+* Get save file of tobias from private laptop
+* Get sound for surprise attack
 
 
 
