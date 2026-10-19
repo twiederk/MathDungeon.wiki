@@ -3,6 +3,8 @@
 ## Business
 * [x] Bug: Achievement of ender dragon isn't applied, because when ender dragon is defeatet a new scene is loaded.
 * [ ] Add surprise attack, when player attacks enemy in his back
+* [ ] Bug: bug of placement of wolf still exist 
+
 
 
 
