@@ -11,6 +11,7 @@
 
 ## Technical
 * [ ] Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called?
+* [ ] Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
 
 
 
