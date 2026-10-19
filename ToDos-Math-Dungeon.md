@@ -19,6 +19,7 @@
 # To-Dos
 * Get save file of tobias from private laptop
 * Get sound for surprise attack
+* Check with enemies need to flip to avoid suprise attack
 
 
 
