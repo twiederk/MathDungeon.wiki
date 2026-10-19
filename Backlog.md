@@ -18,7 +18,6 @@
 
 ## Next
 * Display fireworks when player is in top three of Highscore
-* Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
 * Create DiktatExerciseGenerator, which creates a Lückentext
 * Move `Character.hit_points` to `GameSession`
 * New game mode. Player has 10 mins to play the game and check how many points were achieved
