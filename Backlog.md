@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Display animation (red/white blinking) and hit sound, when player or enemy is hurt
 * Play sound when Allay disappears 
 * Error message when loading `end.tscn`: `world_level.gd:13 @ @implicit_ready(): Node not found: "Locations/NetherPortal" (relative to "/root/End").`
 * Sort highscores by score or answers, put buttons on to of each column
