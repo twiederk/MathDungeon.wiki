@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Add hurt sound and hurt effect to player
 * Bug: Surprise attack from front can happen, when player attacks more from top
 * Bug: When enemie with 1 hit point gets surprise attack, the game crashes. Current workaround all baby enemies have 2 hit points
 * Error message when loading `end.tscn`: `world_level.gd:13 @ @implicit_ready(): Node not found: "Locations/NetherPortal" (relative to "/root/End").`
