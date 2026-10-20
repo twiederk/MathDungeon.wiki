@@ -2,9 +2,9 @@
 
 ## Business
 * [x] Display effect when enemies get hurt
-* [x] Check which enemies need to flip to avoid suprise attack
-* [ ] Bug: bug of placement of wolf still exist
-* [ ] Play sound when Allay disappears 
+* [x] Bug: bug of placement of wolf still exist
+* [x] Play sound when Allay disappears 
+* [ ] Check which enemies need to flip to avoid suprise attack
 
 
 
