@@ -14,9 +14,6 @@
 
 ## Now
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called? Get save file of tobias from private laptop.
-* Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
-* Check which enemies need to flip to avoid suprise attack
-* Bug: bug of placement of wolf still exist 
 * Iron Golem attacks enemies (pillager, hostile character)
 
 
