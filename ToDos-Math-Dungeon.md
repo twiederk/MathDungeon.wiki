@@ -11,7 +11,7 @@
 
 
 ## Technical
-* [ ] Analyse if quiz dialog can be displayed without pause enabled, pause should only be used for pause menu.
+* [x] Redsign: only pause menu uses `get_tree().pause`.
 
 
 
