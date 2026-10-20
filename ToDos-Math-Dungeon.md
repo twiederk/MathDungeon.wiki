@@ -17,9 +17,10 @@
 
 
 # To-Dos
+* Set process of Sound to `always`
 * Get save file of tobias from private laptop
 * Get sound for surprise attack
-* Check with enemies need to flip to avoid suprise attack
+* Check which enemies need to flip to avoid suprise attack
 
 
 
