@@ -66,7 +66,6 @@
 * Add skeleton with helmet
 * Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
 * Add credits screen.
-* When companion falls out of range of character, it teleports next to character
 * Add overview map
 * Add Warden with 30 hit points.
 * Add strider as mount. They can be mounted when their exercise is solved.
