@@ -5,8 +5,8 @@
 * [x] Play different sound when player or enemy gets hurt. Projectiles don't play a sound.
 * [x] Wolf should move faster, especially when the player runs
 * [x] When companion falls out of range of character, it teleports next to character
-* [ ] Iron Golem attacks enemies (pillager, hostile character)
 * [x] Bug: When enemie with 1 hit point gets surprise attack, the game crashes. Current workaround all baby enemies have 2 hit points
+* [ ] Iron Golem attacks enemies (pillager, hostile character)
 
 
 
