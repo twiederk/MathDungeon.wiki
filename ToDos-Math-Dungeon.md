@@ -2,6 +2,7 @@
 
 ## Business
 * [ ] Iron Golem attacks enemies (pillager, hostile character)
+* [ ] Iron Golem groans when starting chasing the player
 
 
 
