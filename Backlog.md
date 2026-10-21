@@ -1,21 +1,16 @@
 # Ideas
 
+
 ## New
-* Add hurt sound and hurt effect to player
 * Bug: Surprise attack from front can happen, when player attacks more from top
-* Bug: When enemie with 1 hit point gets surprise attack, the game crashes. Current workaround all baby enemies have 2 hit points
-* Error message when loading `end.tscn`: `world_level.gd:13 @ @implicit_ready(): Node not found: "Locations/NetherPortal" (relative to "/root/End").`
 * Sort highscores by score or answers, put buttons on to of each column
-* Wolf should move faster, especially when the player runs
 * Add world in RPG setting (tileset, player, enemies)
 * Add new game mode "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
-* Play different sound when player or enemy gets hurt. Projectiles don't play a sound.
 
 
 
 ## Now
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called? Get save file of tobias from private laptop.
-* Iron Golem attacks enemies (pillager, hostile character)
 
 
 
