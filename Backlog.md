@@ -8,27 +8,35 @@
 ## Now
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called? Get save file of tobias from private laptop.
 * Check outline of creeper
+* Add strider as mount. They can be mounted when their exercise is solved.
 
 
 
 
 
 ## Next
+* New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
+* New game mode: Player has 10 mins to play the game and check how many points were achieved
+* New game mode: hardcore 
+* Implemenmt inventory system
+* Display character sheet of player
+* Ignite TNT with lighter to blow away wall to get to final opponent
+* Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
+* Nether Festung hinzufügen
+  * Wiether Skeletten (6 Leben, Division Aufgaben, 2 Schaden)
+* Acient City (dunkle Stadt)
+  * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
 * Bug: Surprise attack from front can happen, when player attacks more from top
 * Better hurt sound
 * Sort highscores by score or answers, put buttons on to of each column
 * Display fireworks when player is in top three of Highscore
 * Create DiktatExerciseGenerator, which creates a Lückentext
 * Move `Character.hit_points` to `GameSession`
-* New game mode. Player has 10 mins to play the game and check how many points were achieved
-* Add difficulty: hardcore 
 * Animals should walk around (see bats in ActionRPG)
 * Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
 * Add the title of the dungeon to display message of the achievement
-* Implemenmt inventory system
 * Add answer, that allows to generate another question from `GermanWordFormExerciseGenerator` or `EnglishVocabularyExerciseGenerator`
 * Add settings/control screen, explaining key controls
-* Add achievement or badge for collecting all Eyes of Ender.
 * Procedural content generation
   * Place lighter randomly in `ProGenWorld`
   * Spawn enemies outside of dungeon.
@@ -42,18 +50,12 @@
 
 ## Later
 * Add world in RPG setting (tileset, player, enemies)
-* Add new game mode "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * Badge of conquered dungeon looks cool, other badge look bad. Maybe just change background.
 * Badge of eye of ender are all the same
 * "Wall" in Nether fortress is irritating, also you can walk to the ghasts now
 * Research the learning content of the 4th elemetary class
 * Allay should leave player, when passing a specific stone (see main scene)
-* Nether Festung hinzufügen
-  * Wiether Skeletten (6 Leben, Division Aufgaben, 2 Schaden)
-* Acient City (dunkle Stadt)
-  * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
 * Bug: if multiple achievements are received only the one popup is display
-* Change Badge for Enderman (violet colour)
 * Play sound when nether portal gets activated
 * Add unit test to achievement feature
 * LighterPickUp sound is played during tests
@@ -70,11 +72,9 @@
 * Add credits screen.
 * Add overview map
 * Add Warden with 30 hit points.
-* Add strider as mount. They can be mounted when their exercise is solved.
 * Provide more healing potions at hard difficulty level
 * Character can meet other characters in game, which the became selectable in character list
 * Add server to store high scores, that player can compare their stores with other players around the world.
-* Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Add tutorial. Start with hin how to move character
 * Fix warnings shown by GUT. Caused by `test_healing_potion.test_execute_heal_player`, because sound resources aren't release fast enough in execution via console.
 * Animate water of underground sea
@@ -84,14 +84,8 @@
 * Add chests
 * Add doors
 * Themed Dungeons (Geometry Castle, Multiplication Maze)
-* Add "You Won" screen when Enderdragon is killed
-* Display hit animation when player or enemie gets damage
 * Enemy can move to catch player
-* Ignite TNT with lighter to blow away wall to get to final opponent
 * Killing a skeleton gives you bones to tame the wolves
-* Display character sheet of player
 * Shield allows to get a new exercise
 * Math Spell System: Cast spells by solving equations (healing spell needs addition, attack spells need multiplication)
-* Add Map class as base class for dungeons (see Dungeon Crawler)
-* Respawn killed enemies in spawn room. When enemy is killed in spawn room, it is gone.
 
