@@ -2,30 +2,27 @@
 
 
 ## New
-* Better hurt sound
-* Check outline of creeper
-* Bug: Surprise attack from front can happen, when player attacks more from top
-* Sort highscores by score or answers, put buttons on to of each column
-* Add world in RPG setting (tileset, player, enemies)
-* Add new game mode "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 
 
 
 ## Now
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called? Get save file of tobias from private laptop.
+* Check outline of creeper
 
 
 
 
 
 ## Next
+* Bug: Surprise attack from front can happen, when player attacks more from top
+* Better hurt sound
+* Sort highscores by score or answers, put buttons on to of each column
 * Display fireworks when player is in top three of Highscore
 * Create DiktatExerciseGenerator, which creates a Lückentext
 * Move `Character.hit_points` to `GameSession`
 * New game mode. Player has 10 mins to play the game and check how many points were achieved
 * Add difficulty: hardcore 
 * Animals should walk around (see bats in ActionRPG)
-* Show all possible achivements, so the player knows for what actions he gets achivements.
 * Bug: Loot drop for patrolling enemies does not work. `PatrollingEnemy does` not forward `defeated`. `WorldLevel._setup_signals()` only looks at direct children.
 * Add the title of the dungeon to display message of the achievement
 * Implemenmt inventory system
@@ -44,6 +41,8 @@
 
 
 ## Later
+* Add world in RPG setting (tileset, player, enemies)
+* Add new game mode "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * Badge of conquered dungeon looks cool, other badge look bad. Maybe just change background.
 * Badge of eye of ender are all the same
 * "Wall" in Nether fortress is irritating, also you can walk to the ghasts now
