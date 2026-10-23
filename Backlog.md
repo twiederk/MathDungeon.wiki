@@ -2,6 +2,8 @@
 
 
 ## New
+* Better hurt sound
+* Check outline of creeper
 * Bug: Surprise attack from front can happen, when player attacks more from top
 * Sort highscores by score or answers, put buttons on to of each column
 * Add world in RPG setting (tileset, player, enemies)
