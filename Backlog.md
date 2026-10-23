@@ -44,7 +44,7 @@
 
 
 ## Later
-* Badge of conquered dungeon looks cool, other badget look bad. Maybe just change background.
+* Badge of conquered dungeon looks cool, other badge look bad. Maybe just change background.
 * Badge of eye of ender are all the same
 * "Wall" in Nether fortress is irritating, also you can walk to the ghasts now
 * Research the learning content of the 4th elemetary class
