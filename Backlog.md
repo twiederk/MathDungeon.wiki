@@ -44,8 +44,8 @@
 
 
 ## Later
-* Badget of conquered dungeon looks cool, other badget look bad. Maybe just change background.
-* Badget of eye of ender are all the same
+* Badge of conquered dungeon looks cool, other badget look bad. Maybe just change background.
+* Badge of eye of ender are all the same
 * "Wall" in Nether fortress is irritating, also you can walk to the ghasts now
 * Research the learning content of the 4th elemetary class
 * Allay should leave player, when passing a specific stone (see main scene)
