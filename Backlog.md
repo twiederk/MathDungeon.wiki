@@ -7,8 +7,6 @@
 
 
 ## Now
-* Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called? Get save file of tobias from private laptop.
-* Add strider as mount. They can be mounted when their exercise is solved.
 
 
 
@@ -18,8 +16,6 @@
 * New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * New game mode: Player has 10 mins to play the game and check how many points were achieved
 * New game mode: hardcore 
-* Implemenmt inventory system
-* Display character sheet of player
 * Ignite TNT with lighter to blow away wall to get to final opponent
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Nether Festung hinzufügen
