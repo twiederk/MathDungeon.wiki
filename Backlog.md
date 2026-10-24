@@ -2,14 +2,12 @@
 
 
 ## New
-* Bug: Shooting enemy shoot to fast
-* Check collision shape of drown, zombie piglin
+
 
 
 
 ## Now
 * Analyse why Tobias displays danger of 5 in start menu? Is get_total_damage called? Get save file of tobias from private laptop.
-* Check outline of creeper
 * Add strider as mount. They can be mounted when their exercise is solved.
 
 
