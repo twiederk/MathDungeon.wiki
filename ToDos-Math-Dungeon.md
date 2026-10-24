@@ -2,7 +2,7 @@
 
 ## Business
 * [x] Bug: Shooting enemy shoot to fast
-* [ ] Check collision shape of drown, zombie piglin
+* [x] Check collision shape of drown, zombie piglin
 * [x] Check outline of creeper
 
 
