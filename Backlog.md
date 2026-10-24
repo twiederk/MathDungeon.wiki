@@ -6,6 +6,7 @@
 * Play sound when character uses potion
 * Add different hurt sound to different enemies
 * Fix leaked objects in GUT tests
+* Display pause menu when ESC is pressed during display of character sheet
 
 
 
