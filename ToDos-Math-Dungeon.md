@@ -1,9 +1,9 @@
 # Requirements
 
 ## Business
-* [ ] Bug: Shooting enemy shoot to fast
+* [x] Bug: Shooting enemy shoot to fast
 * [ ] Check collision shape of drown, zombie piglin
-* [ ] Check outline of creeper
+* [x] Check outline of creeper
 
 
 
