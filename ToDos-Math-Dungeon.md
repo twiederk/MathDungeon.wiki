@@ -1,13 +1,18 @@
 # Requirements
 
 ## Business
-* [x] Implemenmt inventory system
-* [x] Display character sheet of player
+* [ ] Display name of weapon and armor
+* [ ] Improve layout of character sheet
+* [ ] Play sound when character uses potion
+* [ ] Fix leaked objects in GUT tests
+* [ ] Display pause menu when ESC is pressed during display of character sheet
+
 
 
 
 ## Technical
-* [x] Delete old implementation plans
+
+
 
 
 ## To-Do
