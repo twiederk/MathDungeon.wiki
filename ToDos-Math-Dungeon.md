@@ -8,13 +8,11 @@
 * [ ] Display healing potions in character sheet
 * [ ] Display lighter in character sheet
 * [ ] Display eye of ender in character sheet
-* [ ] Display companions in character sheet
-* [ ] Add different hurt sound to different enemies
 
 
 
 ## Technical
-* [ ] Expand inventory system to include goods as GoodResource (eye of ender, lighter, healing potion)
+* [x] Expand inventory system to include goods as GoodResource (eye of ender, lighter, healing potion)
 
 
 
