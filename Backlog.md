@@ -2,7 +2,7 @@
 
 
 ## New
-
+* Add death sounds to `enemy_stats` and play them when enemie dies.
 
 
 
