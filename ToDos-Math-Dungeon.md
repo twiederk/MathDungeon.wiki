@@ -14,7 +14,7 @@
 
 
 ## Technical
-
+* [ ] Expand inventory system to include goods as GoodResource (eye of ender, lighter, healing potion)
 
 
 
