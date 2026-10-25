@@ -7,8 +7,9 @@
 
 
 ## Now
+* Display companions in character sheet
+* Better hurt sound. Add different hurt sound to different enemies
 * Add strider as mount. They can be mounted when their exercise is solved.
-* Better hurt sound
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Nether Festung hinzufügen
   * Wiether Skeletten (6 Leben, Division Aufgaben, 2 Schaden)
