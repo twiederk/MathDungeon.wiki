@@ -1,16 +1,12 @@
 # Requirements
 
 ## Business
-* [x] Add wood_sword with damage 1
-* [x] New character starts with wood_sword => base_damage = 0
-* [x] Display character name in character sheet
-* [x] Display icons of armor and weapon in character sheet
 
 
 
 
 ## Technical
-* [x] Expand inventory system to include goods as GoodResource (eye of ender, lighter, healing potion)
+
 
 
 
