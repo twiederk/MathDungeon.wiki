@@ -5,9 +5,7 @@
 * [x] New character starts with wood_sword => base_damage = 0
 * [x] Display character name in character sheet
 * [x] Display icons of armor and weapon in character sheet
-* [ ] Display healing potions in character sheet
-* [ ] Display lighter in character sheet
-* [ ] Display eye of ender in character sheet
+
 
 
 
