@@ -2,6 +2,8 @@
 
 
 ## New
+* Skeleton and zombie should drop stone sword
+* Add red Halsband to wolf's (Tobias)
 * Add exit to narrow passage in "Tierhöhle"
 * Don't play sound when potion can't be picked up
 * Fix side effects of tests. `TestCharacter` files are added with each test run.
