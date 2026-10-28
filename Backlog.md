@@ -2,6 +2,7 @@
 
 
 ## New
+* Add option to leave a quiz
 * Skeleton and zombie should drop stone sword
 * Add red Halsband to wolf's (Tobias)
 * Add exit to narrow passage in "Tierhöhle"
