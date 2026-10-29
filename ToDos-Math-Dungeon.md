@@ -3,8 +3,8 @@
 ## Business
 * [x] Skeleton should drop stone sword
 * [x] Add exit to narrow passage in "Tierhöhle"
+* [x] Don't play sound when potion can't be picked up
 * [ ] Add red Halsband to wolf's (Tobias)
-* [ ] Don't play sound when potion can't be picked up
 * [ ] Add death sounds to `enemy_stats` and play them when enemie dies.
 * [ ] Display fireworks when player is in top three of Highscore
 
