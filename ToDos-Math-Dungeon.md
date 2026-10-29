@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Skeleton and zombie should drop stone sword
+* [x] Skeleton should drop stone sword
 * [ ] Add red Halsband to wolf's (Tobias)
 * [ ] Add exit to narrow passage in "Tierhöhle"
 * [ ] Don't play sound when potion can't be picked up
