@@ -2,13 +2,8 @@
 
 
 ## New
-* Add option to leave a quiz
-* Skeleton and zombie should drop stone sword
-* Add red Halsband to wolf's (Tobias)
-* Add exit to narrow passage in "Tierhöhle"
-* Don't play sound when potion can't be picked up
-* Fix side effects of tests. `TestCharacter` files are added with each test run.
-* Add death sounds to `enemy_stats` and play them when enemie dies.
+
+
 
 
 
@@ -21,13 +16,14 @@
   * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
 * Add settings/control screen, explaining key controls
 * Sort highscores by score or answers, put buttons on to of each column
-* Display fireworks when player is in top three of Highscore
+
 
 
 
 
 
 ## Next
+* Add option to leave a quiz
 * New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * New game mode: Player has 10 mins to play the game and check how many points were achieved
 * New game mode: hardcore 
