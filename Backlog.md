@@ -8,11 +8,8 @@
 
 
 ## Now
-* Add option to leave a quiz
 * New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
-* New game mode: Player has 10 mins to play the game and check how many points were achieved
 * New game mode: hardcore
-* Display fireworks when player is in top three of Highscore
 * Add strider as mount. They can be mounted when their exercise is solved.
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Nether Festung hinzufügen
@@ -44,7 +41,7 @@
   * Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
   * Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
   * Create path from players starting position to different dungeon entrance fields
-  * Fix dungeon path of nether portal in nether back to proc_gen_world.
+
 
 
 ## Later
