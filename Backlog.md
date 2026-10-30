@@ -2,6 +2,7 @@
 
 
 ## New
+* Why is the divisor often 1 or 2, like 52 : 2 or 48 : 1?
 * Iron Golem needs to be easier on heavy level
 * Patrolling Vindicator should face in walking direction
 * Zombie Piglin attack player, when he kills an Zombie Piglin
