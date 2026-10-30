@@ -2,6 +2,9 @@
 
 
 ## New
+* Iron Golem needs to be easier on heavy level
+* Patrolling Vindicator should face in walking direction
+* Zombie Piglin attack player, when he kills an Zombie Piglin
 
 
 
