@@ -11,7 +11,7 @@
 
 
 ## Technical
-* [ ] Fix side effects of tests. `TestCharacter` files are added with each test run.
+* [x] Fix side effects of tests. `TestCharacter` files are added with each test run.
 
 
 
