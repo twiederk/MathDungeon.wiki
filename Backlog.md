@@ -8,6 +8,11 @@
 
 
 ## Now
+* Add option to leave a quiz
+* New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
+* New game mode: Player has 10 mins to play the game and check how many points were achieved
+* New game mode: hardcore
+* Display fireworks when player is in top three of Highscore
 * Add strider as mount. They can be mounted when their exercise is solved.
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Nether Festung hinzufügen
@@ -23,10 +28,6 @@
 
 
 ## Next
-* Add option to leave a quiz
-* New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
-* New game mode: Player has 10 mins to play the game and check how many points were achieved
-* New game mode: hardcore 
 * Ignite TNT with lighter to blow away wall to get to final opponent
 * Bug: Surprise attack from front can happen, when player attacks more from top
 * Create DiktatExerciseGenerator, which creates a Lückentext
