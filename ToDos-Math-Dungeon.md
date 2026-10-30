@@ -5,8 +5,7 @@
 * [x] Add exit to narrow passage in "Tierhöhle"
 * [x] Don't play sound when potion can't be picked up
 * [x] Add death sounds to `enemy_stats` and play them when enemie dies.
-* [ ] Add red Halsband to wolf's (Tobias)
-* [ ] Display fireworks when player is in top three of Highscore
+* [x] Add red Halsband to wolf's (Tobias)
 
 
 
