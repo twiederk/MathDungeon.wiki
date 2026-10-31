@@ -2,6 +2,7 @@
 
 
 ## New
+* Add static version of woodland mansion to proc_gen_world
 
 
 
