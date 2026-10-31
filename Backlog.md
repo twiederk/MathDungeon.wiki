@@ -9,9 +9,8 @@
 
 
 
-
-
 ## Now
+* Add option to leave a quiz
 * New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * New game mode: hardcore
 * Add strider as mount. They can be mounted when their exercise is solved.
