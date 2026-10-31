@@ -2,17 +2,12 @@
 
 
 ## New
-* Why is the divisor often 1 or 2, like 52 : 2 or 48 : 1?
-* Iron Golem needs to be easier on heavy level
-* Patrolling Vindicator should face in walking direction
-* Zombie Piglin attack player, when he kills an Zombie Piglin
-* Display message when fireworks appears
 
 
 
 ## Now
+* Display message when fireworks appears
 * Add option to leave a quiz
-* New game mode: Player has 10 mins to play the game and check how many points were achieved
 * New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * New game mode: hardcore
 * Add strider as mount. They can be mounted when their exercise is solved.
@@ -26,10 +21,10 @@
 
 
 
-
-
-
 ## Next
+* Why is the divisor often 1 or 2, like 52 : 2 or 48 : 1?
+* Patrolling Vindicator should face in walking direction
+* Zombie Piglin attack player, when he kills an Zombie Piglin
 * Ignite TNT with lighter to blow away wall to get to final opponent
 * Bug: Surprise attack from front can happen, when player attacks more from top
 * Create DiktatExerciseGenerator, which creates a Lückentext
