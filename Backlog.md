@@ -2,6 +2,8 @@
 
 
 ## New
+* More firework
+* Show character image on character sheet
 * Add static version of woodland mansion to proc_gen_world
 
 
