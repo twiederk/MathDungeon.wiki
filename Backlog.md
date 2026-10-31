@@ -6,11 +6,13 @@
 * Iron Golem needs to be easier on heavy level
 * Patrolling Vindicator should face in walking direction
 * Zombie Piglin attack player, when he kills an Zombie Piglin
+* Display message when fireworks appears
 
 
 
 ## Now
 * Add option to leave a quiz
+* New game mode: Player has 10 mins to play the game and check how many points were achieved
 * New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * New game mode: hardcore
 * Add strider as mount. They can be mounted when their exercise is solved.
