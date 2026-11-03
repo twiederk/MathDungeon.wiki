@@ -2,6 +2,7 @@
 
 
 ## New
+* Pufferfish: 1 LP, zahlen bis 50, Addition und Subtraktion
 * Research about game assets created by AI
 * More firework
 * Show character image on character sheet
