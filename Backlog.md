@@ -6,6 +6,7 @@
 * More firework
 * Show character image on character sheet
 * Add static version of woodland mansion to proc_gen_world
+* Redesign start_menu. Think about order of buttons. Think about player configuring his run.
 
 
 
