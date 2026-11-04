@@ -1,0 +1,12 @@
+* New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
+* New game mode: hardcore
+# Publish game on stream
+* Support different languages (English and German)
+# Minecraft
+* Add strider as mount. They can be mounted when their exercise is solved.
+* Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
+* Nether Festung hinzufügen
+  * Wiether Skeletten (6 Leben, Division Aufgaben, 2 Schaden)
+* Acient City (dunkle Stadt)
+  * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
+* Ignite TNT with lighter to blow away wall to get to final opponent
