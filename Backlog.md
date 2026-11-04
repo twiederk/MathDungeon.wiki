@@ -4,19 +4,13 @@
 
 
 
-
 ## Now
-* Support longer names for highscores
-* Kugelfisch: 1 LP, zahlen bis 50, Addition und Subtraktion
-* Research about game assets created by AI
-* More firework
-* Display message when fireworks appears
-* Show character image on character sheet
-* Add static version of woodland mansion to proc_gen_world
+
+
+
+## Next
 * Redesign start_menu. Think about order of buttons. Think about player configuring his run.
 * Add option to leave a quiz
-* New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
-* New game mode: hardcore
 * Add strider as mount. They can be mounted when their exercise is solved.
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Nether Festung hinzufügen
@@ -24,11 +18,9 @@
 * Acient City (dunkle Stadt)
   * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
 * Add settings/control screen, explaining key controls
+* Show character image on character sheet
+* Support longer names for highscores
 * Sort highscores by score or answers, put buttons on to of each column
-
-
-
-## Next
 * Why is the divisor often 1 or 2, like 52 : 2 or 48 : 1?
 * Patrolling Vindicator should face in walking direction
 * Zombie Piglin attack player, when he kills an Zombie Piglin
