@@ -2,7 +2,7 @@
 * New game mode: hardcore
 # Publish game on stream
 * Support different languages (English and German)
-# Minecraft
+# Minecraft World
 * Add strider as mount. They can be mounted when their exercise is solved.
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
 * Nether Festung hinzufügen
@@ -18,3 +18,5 @@
 * Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
 * Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
 * Create path from players starting position to different dungeon entrance fields
+# RPG World
+* Add world in RPG setting (tileset, player, enemies)
