@@ -20,3 +20,7 @@
 * Create path from players starting position to different dungeon entrance fields
 # RPG World
 * Add world in RPG setting (tileset, player, enemies)
+* Math Spell System: Cast spells by solving equations (healing spell needs addition, attack spells need multiplication)
+# Multiplayer
+* Character can meet other characters in game, which the became selectable in character list
+* Add server to store high scores, that player can compare their stores with other players around the world.
