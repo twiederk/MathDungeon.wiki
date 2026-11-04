@@ -10,3 +10,11 @@
 * Acient City (dunkle Stadt)
   * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
 * Ignite TNT with lighter to blow away wall to get to final opponent
+# Procedural content generation
+* Place lighter randomly in ProGenWorld
+* Spawn enemies outside of dungeon.
+* Add animals to DungeonGenerator
+* Add water tile to DungeonGenerator
+* Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
+* Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
+* Create path from players starting position to different dungeon entrance fields
