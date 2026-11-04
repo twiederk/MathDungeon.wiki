@@ -1,5 +1,4 @@
 # Ideas
-  * Create path from players starting position to different dungeon entrance fields
 
 ## New
 
@@ -48,6 +47,7 @@
   * Add water tile to `DungeonGenerator`
   * Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
   * Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
+  * Create path from players starting position to different dungeon entrance fields
 
 
 
