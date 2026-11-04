@@ -1,19 +1,20 @@
 # Ideas
-
+  * Create path from players starting position to different dungeon entrance fields
 
 ## New
-* Support longer names for highscores
-* Kugelfisch: 1 LP, zahlen bis 50, Addition und Subtraktion
-* Research about game assets created by AI
-* More firework
-* Show character image on character sheet
-* Add static version of woodland mansion to proc_gen_world
-* Redesign start_menu. Think about order of buttons. Think about player configuring his run.
+
 
 
 
 ## Now
+* Support longer names for highscores
+* Kugelfisch: 1 LP, zahlen bis 50, Addition und Subtraktion
+* Research about game assets created by AI
+* More firework
 * Display message when fireworks appears
+* Show character image on character sheet
+* Add static version of woodland mansion to proc_gen_world
+* Redesign start_menu. Think about order of buttons. Think about player configuring his run.
 * Add option to leave a quiz
 * New game mode: "Escape out of the Dungeon". The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * New game mode: hardcore
@@ -47,7 +48,7 @@
   * Add water tile to `DungeonGenerator`
   * Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
   * Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
-  * Create path from players starting position to different dungeon entrance fields
+
 
 
 
@@ -55,7 +56,7 @@
 * Add world in RPG setting (tileset, player, enemies)
 * Badge of conquered dungeon looks cool, other badge look bad. Maybe just change background.
 * Badge of eye of ender are all the same
-* "Wall" in Nether fortress is irritating, also you can walk to the ghasts now
+* "Wall" in Nether fortress is irritating, also you can walk to the ghasts now => 2 block passages, instead of 1 block passages
 * Research the learning content of the 4th elemetary class
 * Allay should leave player, when passing a specific stone (see main scene)
 * Play sound when nether portal gets activated
