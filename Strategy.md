@@ -3,7 +3,7 @@
   * The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * Hardcore
   * The player starts without equipment and only one hit point.
-# Publish game on stream
+# Publish game on steam
 * Support different languages (English and German)
 # Minecraft World
 * Add strider as mount. They can be mounted when their exercise is solved.
