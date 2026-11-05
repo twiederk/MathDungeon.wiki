@@ -20,6 +20,7 @@
 
 ## To-Do
 * Add entrance and exit for ancient city. Take cave entry of Fuchspiel as inspiration
+* Checkout youtube video about asset resource for pixel art games
 * Feature plan for generic RPG world
 * Now
   * Create dungeon using binary space partion
