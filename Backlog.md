@@ -2,6 +2,11 @@
 
 ## New
 * Add quest kill all enemies of a world level
+* Store items as stack in inventory
+* Display items with count in character sheet
+* Remove maximum from healing potions
+* Display current position in highscore list in world scene
+* Show fireworks for every advancement in highscore list
 
 
 
