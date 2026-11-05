@@ -1,9 +1,6 @@
 # Ideas
 
 ## New
-* Flip Zombie villager
-* Check eyes of pigs and wolf
-* Pigs and Zombie villager don't drop healing potion
 * Add quest kill all enemies of a world level
 
 
