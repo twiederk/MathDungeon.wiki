@@ -9,7 +9,7 @@
 * [ ] Display message when fireworks appears
 * [ ] Create feature plan for generic RPG world
 * [ ] Research about game assets created by AI
-* [ ] Flip Zombie villager
+* [x] Flip Zombie villager
 * [x] Improves eyes of pigs and wolf
 * [x] Pigs and Zombie villager don't drop healing potion
 
