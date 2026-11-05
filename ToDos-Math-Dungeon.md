@@ -19,6 +19,7 @@
 
 
 ## To-Do
+* Add entrance and exit for ancient city. Take cave entry of Fuchspiel as inspiration
 * Feature plan for generic RPG world
 * Now
   * Create dungeon using binary space partion
