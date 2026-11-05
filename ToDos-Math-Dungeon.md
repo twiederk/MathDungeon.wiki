@@ -3,12 +3,12 @@
 ## Business
 * [ ] Add Ancient City (dunkle Stadt)
 * [ ] Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
-* [ ] Add Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
-* [ ] Add Wiether Skelett (8 hit points, time limit)
 * [ ] More rockets/particles in firework
 * [ ] Display message when fireworks appears
 * [ ] Create feature plan for generic RPG world
 * [ ] Research about game assets created by AI
+* [x] Add Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
+* [x] Add Wiether Skelett (8 hit points, time limit)
 * [x] Flip Zombie villager
 * [x] Improves eyes of pigs and wolf
 * [x] Pigs and Zombie villager don't drop healing potion
