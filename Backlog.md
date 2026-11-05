@@ -1,6 +1,8 @@
 # Ideas
 
 ## New
+* Download [Mystic Woods](https://game-endeavor.itch.io/?hl=de-DE)
+* color-match item icon set to the Mystic Woods palette using `Sprite > Color Mode > Indexed` in Aseprite
 * Add quest kill all enemies of a world level
 * Store items as stack in inventory
 * Display items with count in character sheet
