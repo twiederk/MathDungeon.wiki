@@ -11,7 +11,7 @@
 * [ ] Research about game assets created by AI
 * [ ] Flip Zombie villager
 * [x] Improves eyes of pigs and wolf
-* [ ] Pigs and Zombie villager don't drop healing potion
+* [x] Pigs and Zombie villager don't drop healing potion
 
 
 ## Technical
