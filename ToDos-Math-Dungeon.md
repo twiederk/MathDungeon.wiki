@@ -9,6 +9,9 @@
 * [ ] Display message when fireworks appears
 * [ ] Create feature plan for generic RPG world
 * [ ] Research about game assets created by AI
+* [ ] Flip Zombie villager
+* [ ] Check eyes of pigs and wolf
+* [ ] Pigs and Zombie villager don't drop healing potion
 
 
 ## Technical
