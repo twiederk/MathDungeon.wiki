@@ -27,7 +27,7 @@
   * Save game as in pirate game 
   * Start with minimum animated enemies
 * Next
-  * Create animated player (idle, walk, attack)
+  * Create animated player (idle, walk)
 * Later
   * Create a world based on noise with water, land and mountains
   * Spawn enemies outside of dungeon
