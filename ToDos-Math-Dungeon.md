@@ -2,9 +2,6 @@
 
 ## Business
 * [ ] Add Ancient City (dunkle Stadt)
-* [ ] Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
-* [ ] More rockets/particles in firework
-* [ ] Display message when fireworks appears
 * [ ] Create feature plan for generic RPG world
 * [ ] Research about game assets created by AI
 * [x] Add Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
