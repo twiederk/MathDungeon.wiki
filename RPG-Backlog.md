@@ -1,3 +1,7 @@
+# New
+
+
+
 # Now
   * Create dungeon using binary space partion
   * The player starts without equipment.
@@ -6,8 +10,10 @@
   * Start with minimum animated enemies
 
 
+
 # Next
   * Create animated player (idle, walk)
+
 
 
 # Later
