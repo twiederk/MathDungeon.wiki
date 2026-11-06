@@ -1,8 +1,8 @@
 # Requirements
 
 ## Business
-* [ ] Display current position in highscore list in world scene
-* [ ] Show fireworks for every advancement in highscore list
+* [x] Display current position in highscore list in world scene
+* [x] Show fireworks for every advancement in highscore list
 
 
 ## Technical
