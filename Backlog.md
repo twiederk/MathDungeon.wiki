@@ -1,6 +1,4 @@
-# Ideas
-
-## New
+# New
 * Update screenshot of main menu
 * Add screenshot of nether, ancient city and end
 * color-match item icon set to the Mystic Woods palette using `Sprite > Color Mode > Indexed` in Aseprite
@@ -13,14 +11,14 @@
 
 
 
-## Now
+# Now
 * Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
 * More rockets/particles in firework
 * Display message when fireworks appears
 
 
 
-## Next
+# Next
 * Redesign start_menu. Think about order of buttons. Think about player configuring his run.
 * Add option to leave a quiz
 * Add strider as mount. They can be mounted when their exercise is solved.
@@ -47,7 +45,7 @@
 
 
 
-## Later
+# Later
 * Add world in RPG setting (tileset, player, enemies)
 * Badge of conquered dungeon looks cool, other badge look bad. Maybe just change background.
 * Badge of eye of ender are all the same
