@@ -1,6 +1,7 @@
 # Ideas
 
 ## New
+* Update screenshot of main menu
 * Download [Mystic Woods](https://game-endeavor.itch.io/?hl=de-DE)
 * color-match item icon set to the Mystic Woods palette using `Sprite > Color Mode > Indexed` in Aseprite
 * Add quest kill all enemies of a world level
