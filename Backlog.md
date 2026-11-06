@@ -2,6 +2,7 @@
 
 ## New
 * Update screenshot of main menu
+* Add screenshot of nether, ancient city and end
 * Download [Mystic Woods](https://game-endeavor.itch.io/?hl=de-DE)
 * color-match item icon set to the Mystic Woods palette using `Sprite > Color Mode > Indexed` in Aseprite
 * Add quest kill all enemies of a world level
