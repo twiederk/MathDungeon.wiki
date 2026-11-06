@@ -1,8 +1,9 @@
 # New
-* Update screenshot of main menu
-* Add screenshot of nether, ancient city and end
-* color-match item icon set to the Mystic Woods palette using `Sprite > Color Mode > Indexed` in Aseprite
-* Add quest kill all enemies of a world level
+
+
+
+# Now
+* Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
 * Store items as stack in inventory
 * Display items with count in character sheet
 * Remove maximum from healing potions
@@ -11,22 +12,14 @@
 
 
 
-# Now
-* Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
-* More rockets/particles in firework
-* Display message when fireworks appears
-
-
-
 # Next
+* Update screenshot of main menu
+* Add screenshot of nether, ancient city and end
+* Add quest kill all enemies of a world level
 * Redesign start_menu. Think about order of buttons. Think about player configuring his run.
 * Add option to leave a quiz
 * Add strider as mount. They can be mounted when their exercise is solved.
 * Add minecart. The player can hop on the minecart, which then starts moving along it's track. At the end of the track the player hops off the minecart.
-* Nether Festung hinzufügen
-  * Wiether Skeletten (6 Leben, Division Aufgaben, 2 Schaden)
-* Acient City (dunkle Stadt)
-  * Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
 * Add settings/control screen, explaining key controls
 * Show character image on character sheet
 * Support longer names for highscores
