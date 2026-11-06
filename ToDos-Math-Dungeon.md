@@ -3,12 +3,7 @@
 ## Business
 * [ ] Create feature plan for generic RPG world
 * [ ] Research about game assets created by AI
-* [x] Add Ancient City (dunkle Stadt)
-* [x] Add Warden (Wächter) (25 hit points, zeitlimit 9 sec, Multi, Plus, Minus, Geteilt Aufgaben, 4 Schaden)
-* [x] Add Wiether Skelett (8 hit points, time limit)
-* [x] Flip Zombie villager
-* [x] Improves eyes of pigs and wolf
-* [x] Pigs and Zombie villager don't drop healing potion
+
 
 
 ## Technical
