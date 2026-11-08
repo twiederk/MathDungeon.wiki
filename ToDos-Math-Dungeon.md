@@ -10,5 +10,6 @@
 
 
 ## To-Do
-
+* Add character image
+* Add enemy
 
