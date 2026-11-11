@@ -10,5 +10,5 @@
 
 
 ## To-Do
-* Add player
+* Add item
 
