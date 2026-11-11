@@ -1,5 +1,5 @@
 # New
-
+* All items should use AtlasTexture
 
 
 # Now
