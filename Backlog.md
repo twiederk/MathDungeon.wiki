@@ -1,5 +1,6 @@
 # New
 * Migrate from sprite-sheet frame selection to AtlasTexture for companions (wolf, allay)
+* Create AtlasTexture resources/files for classic items
 
 
 
