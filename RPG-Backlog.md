@@ -1,4 +1,6 @@
 # New
+* Dungeon walls look bad. Use autotile, like in Pirate Game.
+* Player is moving to fast in dungeon
 * Add skeleton without sword as enemy
 * Add slime as enemy
 
