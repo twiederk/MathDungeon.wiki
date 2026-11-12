@@ -1,4 +1,5 @@
 # New
+* Migrate from sprite-sheet frame selection to AtlasTexture for companions (wolf, allay)
 
 
 
