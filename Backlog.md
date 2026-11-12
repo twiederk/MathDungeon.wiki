@@ -37,7 +37,6 @@
 
 
 # Later
-* Add world in RPG setting (tileset, player, enemies)
 * Badge of conquered dungeon looks cool, other badge look bad. Maybe just change background.
 * Badge of eye of ender are all the same
 * "Wall" in Nether fortress is irritating, also you can walk to the ghasts now => 2 block passages, instead of 1 block passages
