@@ -15,5 +15,6 @@
 
 
 ## To-Do
+* Add item stats (*.tres) files for rpg items with proper AtlasTexture!!!
 
 
