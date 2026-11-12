@@ -15,6 +15,8 @@
 
 
 ## To-Do
-* Add item stats (*.tres) files for rpg items with proper AtlasTexture!!!
+* Fix character sheet to display proper healing potion
+
+
 
 
