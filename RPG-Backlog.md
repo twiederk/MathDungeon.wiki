@@ -5,7 +5,6 @@
 # Now
 * Create dungeon using binary space partion
 * The player starts without equipment.
-* The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
 * Save game as in pirate game 
 * Start with minimum animated enemies
 
