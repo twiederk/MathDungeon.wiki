@@ -1,5 +1,5 @@
 # New
-* All items should use AtlasTexture
+* All items should use AtlasTexture. Create concept to migrate to AtlasTexture in ItemResource and CharacterSheet.
 
 
 # Now
