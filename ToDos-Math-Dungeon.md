@@ -10,12 +10,11 @@
 
 
 ## Technical
-* [ ] All items should use AtlasTexture. Create concept to migrate to AtlasTexture in ItemResource and CharacterSheet.
+* [x] All items should use AtlasTexture. Create concept to migrate to AtlasTexture in ItemResource and CharacterSheet.
 
 
 
 ## To-Do
-* Fix character sheet to display proper healing potion
 
 
 
