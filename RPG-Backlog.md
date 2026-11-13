@@ -1,5 +1,7 @@
 # New
 * Create on stats fiels for rpg items
+* Add boss fight with treasure to last room.
+* In the last room the player can go downstairs to enter the next dungeon
 
 
 # Now
