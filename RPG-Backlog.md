@@ -6,7 +6,6 @@
 
 # Now
 * Create dungeon using binary space partion
-* The player starts without equipment
 * Save game as in pirate game 
 * Start with minimum animated enemies
 
