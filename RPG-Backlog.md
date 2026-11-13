@@ -1,4 +1,5 @@
 # New
+* Add sand floor to dungeon
 * Add AtlasTextures resource files to use in item scene and stats file
 * Add boss fight with treasure to last room.
 * In the last room the player can go downstairs to enter the next dungeon
