@@ -7,8 +7,6 @@
 # Now
 * Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
 * Store items as stack in inventory
-* Display items with count in character sheet
-* Remove maximum from healing potions
 
 
 
