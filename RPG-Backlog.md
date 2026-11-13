@@ -1,22 +1,23 @@
 # New
-* Add sand floor to dungeon
-* Add AtlasTextures resource files to use in item scene and stats file
-* Add boss fight with treasure to last room.
-* In the last room the player can go downstairs to enter the next dungeon
 
 
 # Now
-* Save game as in pirate game 
+* Create animated player (idle, walk)
+* Add sand floor to dungeon
+* In the last room the player can go downstairs to enter the next dungeon
 
 
 
 # Next
-* Create animated player (idle, walk)
+* Save game as in pirate game 
+* Add boss fight with treasure to last room.
 
 
 
 # Later
+* Add AtlasTextures resource files to use in item scene and stats file
 * Create a world based on noise with water, land and mountains
+* Allow to leave dungeon via entrance
 * Spawn enemies outside of dungeon
 * Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
 * Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
