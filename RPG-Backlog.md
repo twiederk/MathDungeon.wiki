@@ -15,6 +15,8 @@
 
 
 # Later
+* Add preconfigured rooms
+* Add traps
 * Add AtlasTextures resource files to use in item scene and stats file
 * Create a world based on noise with water, land and mountains
 * Allow to leave dungeon via entrance
