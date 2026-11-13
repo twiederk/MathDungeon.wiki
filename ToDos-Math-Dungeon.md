@@ -8,6 +8,9 @@
 * [x] Player is moving to fast in dungeon
 * [x] The player starts without equipment
 * [x] Add animated enemies
+* [x] Display items with count in character sheet
+* [x] Remove maximum from healing potions
+
 
 
 ## Technical
