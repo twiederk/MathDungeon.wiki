@@ -6,7 +6,7 @@
 * [x] Add slime as enemy
 * [x] The player starts in the first room of the dungeon.
 * [x] Player is moving to fast in dungeon
-* [ ] The player starts without equipment
+* [x] The player starts without equipment
 
 
 
