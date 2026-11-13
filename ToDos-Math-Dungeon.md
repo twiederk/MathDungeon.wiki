@@ -5,7 +5,7 @@
 * [ ] Player is moving to fast in dungeon
 * [x] Add skeleton without sword as enemy
 * [x] Add slime as enemy
-* [ ] The player starts in the last room of an generated dungeon and must fight to the first room to escape the dungeon.
+* [x] The player starts in the first room of the dungeon.
 
 
 
