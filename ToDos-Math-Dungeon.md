@@ -5,7 +5,7 @@
 * [x] Add skeleton without sword as enemy
 * [x] Add slime as enemy
 * [x] The player starts in the first room of the dungeon.
-* [ ] Player is moving to fast in dungeon
+* [x] Player is moving to fast in dungeon
 
 
 
