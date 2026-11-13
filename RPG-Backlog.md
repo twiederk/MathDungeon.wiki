@@ -6,8 +6,6 @@
 
 # Now
 * Save game as in pirate game 
-* Start with minimum animated enemies
-
 
 
 
