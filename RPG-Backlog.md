@@ -1,11 +1,10 @@
 # New
-* Create on stats fiels for rpg items
+* Add AtlasTextures resource files to use in item scene and stats file
 * Add boss fight with treasure to last room.
 * In the last room the player can go downstairs to enter the next dungeon
 
 
 # Now
-* Create dungeon using binary space partion
 * Save game as in pirate game 
 * Start with minimum animated enemies
 
