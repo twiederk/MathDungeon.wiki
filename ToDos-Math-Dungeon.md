@@ -7,7 +7,7 @@
 * [x] The player starts in the first room of the dungeon.
 * [x] Player is moving to fast in dungeon
 * [x] The player starts without equipment
-
+* [ ] Start with minimum animated enemies
 
 
 ## Technical
