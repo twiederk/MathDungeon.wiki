@@ -1,9 +1,9 @@
 # Requirements
 
 ## Business
-* [ ] Add more swords
-* [ ] Create animated player (idle, walk)
 * [x] Add sand floor to dungeon
+* [x] Add more weapons
+* [ ] Create animated player (idle, walk)
 * [ ] In the last room the player can go downstairs to enter the next dungeon
 
 
