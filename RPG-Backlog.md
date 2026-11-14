@@ -1,5 +1,6 @@
 # New
 * Enemies can move inside the room
+* Add more armor
 
 
 
