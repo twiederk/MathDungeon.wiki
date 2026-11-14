@@ -1,6 +1,7 @@
 # New
 * Enemies can move inside the room
 * Add more armor
+* Player should spawn next to dungeon to reduce complexity of guarding stairs"
 
 
 
