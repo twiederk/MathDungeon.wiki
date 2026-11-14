@@ -1,4 +1,6 @@
 # New
+* Enemies can move inside the room
+
 
 
 # Now
