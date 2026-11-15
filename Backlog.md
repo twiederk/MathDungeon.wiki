@@ -1,19 +1,18 @@
 # New
-* Migrate from sprite-sheet frame selection to AtlasTexture for companions (wolf, allay)
-* Create AtlasTexture resources/files for classic items
+
 
 
 
 # Now
 * Add animation companions
 * Add animation to player
-* Add animation enemies
 * Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
 * Store items as stack in inventory
 
 
 
 # Next
+* Migrate from sprite-sheet frame selection to AtlasTexture for companions (wolf, allay)
 * Update screenshot of main menu
 * Add screenshot of nether, ancient city and end
 * Add quest kill all enemies of a world level
