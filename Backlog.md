@@ -5,6 +5,9 @@
 
 
 # Now
+* Add animation companions
+* Add animation to player
+* Add animation enemies
 * Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
 * Store items as stack in inventory
 
@@ -48,9 +51,6 @@
 * Play animation when nether portal gets activated
 * Sequential Challenges Exercises Generator
 * Provide other companions like bear, cat, etc
-* Add animation companions
-* Add animation to player
-* Add animation enemies
 * Add skeleton with helmet
 * Door Math Puzzles: Doors require solving specific math types to unlock (addition doors, multiplication doors)
 * Add credits screen.
