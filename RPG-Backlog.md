@@ -1,22 +1,12 @@
 # New
-* Sword scene has wrong icon
-* Holzhelm => Lederkappe
 * Leveltiefe, Levelgröße, Anzahl Räume und Seed anzeigen
 * Enemies can move inside the room
-* Add more armor
 * Add more enemies
 * Add own sounds
-* Player should spawn next to dungeon to reduce complexity of guarding stairs"
-* Add additional autotile for dungeon
-* Tweak sizing of level (slower growing dungeons)
-* Modify proerbility of monster per dungeon (few monsters to many monsters)
-* Review latest code changes
-* Clean up tileset from unused tiles, rename to dungeon_tiles
-* Create separate AtlasTexture resources for item_stats and item scenes
+* Player should spawn next to dungeon to reduce complexity of guarding stairs
+* Modify properbility of monster per dungeon (few monsters to many monsters)
 * Separate minecraft and rpg quests
-* Add clear dungeon quest to DungeonGenerator
 * Add find treature quest
-* Create LevelConfig class
 
 
 
