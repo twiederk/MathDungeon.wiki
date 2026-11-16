@@ -15,7 +15,7 @@
 * [x] Create separate `AtlasTexture` resources for item_stats and item scenes
 * [x] Add additional autotile for dungeon
 * [x] Clean up tileset from unused tiles, rename to dungeon_tiles
-* [ ] Create LevelConfig class
+* [x] Create LevelConfig class
 * [ ] Review latest code changes
 
 
