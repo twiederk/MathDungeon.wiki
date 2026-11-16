@@ -2,8 +2,8 @@
 
 ## Business
 * [x] Knife scene has wrong weapon resource
+* [x] Holzhelm => Lederkappe
 * [ ] Add animation to classic enemies
-* [ ] Holzhelm => Lederkappe
 * [ ] Add more armor
 * [ ] Add additional autotile for dungeon
 * [ ] Tweak sizing of level (slower growing dungeons)
