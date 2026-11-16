@@ -1,8 +1,8 @@
 # Requirements
 
 ## Business
+* [x] Knife scene has wrong weapon resource
 * [ ] Add animation to classic enemies
-* [ ] Sword scene has wrong icon
 * [ ] Holzhelm => Lederkappe
 * [ ] Add more armor
 * [ ] Add additional autotile for dungeon
