@@ -13,7 +13,7 @@
 
 
 ## Technical
-* [ ] Create separate `AtlasTexture` resources for item_stats and item scenes
+* [x] Create separate `AtlasTexture` resources for item_stats and item scenes
 * [ ] Create LevelConfig class
 * [ ] Review latest code changes
 * [ ] Clean up tileset from unused tiles, rename to dungeon_tiles
