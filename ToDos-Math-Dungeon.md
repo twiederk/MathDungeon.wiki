@@ -23,8 +23,7 @@
 * Review latest code changes
   * Check proc_gen_world.gd
     * Does Stair handling belong there?
-  * Check game_session.gd
-    * Does get_or_create_procedural_level_config belong there?
+
 
 
 
