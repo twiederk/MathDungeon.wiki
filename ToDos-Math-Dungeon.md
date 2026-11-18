@@ -5,8 +5,7 @@
 * [x] Holzhelm => Lederkappe
 * [ ] Tweak sizing of level (slower growing dungeons)
 * [ ] Add clear dungeon quest to DungeonGenerator
-* [ ] Add more armor
-* [ ] Add animation to classic enemies
+
 
 
 
