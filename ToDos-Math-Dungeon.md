@@ -1,21 +1,11 @@
 # Requirements
 
 ## Business
-* [x] Knife scene has wrong weapon resource
-* [x] Holzhelm => Lederkappe
-* [x] Tweak sizing of level (slower growing dungeons)
-* [x] Add clear dungeon quest to DungeonGenerator
-
-
 
 
 
 ## Technical
-* [x] Create separate `AtlasTexture` resources for item_stats and item scenes
-* [x] Add additional autotile for dungeon
-* [x] Clean up tileset from unused tiles, rename to dungeon_tiles
-* [x] Create LevelConfig class
-* [x] Review latest code changes
+
 
 
 ## To-Do
