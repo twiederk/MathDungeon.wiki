@@ -4,7 +4,7 @@
 * [x] Knife scene has wrong weapon resource
 * [x] Holzhelm => Lederkappe
 * [x] Tweak sizing of level (slower growing dungeons)
-* [ ] Add clear dungeon quest to DungeonGenerator
+* [x] Add clear dungeon quest to DungeonGenerator
 
 
 
