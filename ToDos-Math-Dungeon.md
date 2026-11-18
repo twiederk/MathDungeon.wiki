@@ -20,9 +20,7 @@
 
 
 ## To-Do
-* Review latest code changes
-  * Check proc_gen_world.gd
-    * Does Stair handling belong there?
+
 
 
 
