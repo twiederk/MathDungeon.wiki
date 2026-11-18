@@ -16,7 +16,7 @@
 * [x] Add additional autotile for dungeon
 * [x] Clean up tileset from unused tiles, rename to dungeon_tiles
 * [x] Create LevelConfig class
-* [ ] Review latest code changes
+* [x] Review latest code changes
 
 
 ## To-Do
