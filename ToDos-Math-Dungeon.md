@@ -5,7 +5,7 @@
 * [x] Use 2nd dungeon floor in levels
 * [x] Remove entrance from dungeon
 * [ ] Add animation to classic enemies
-* [ ] Add more armor
+* [x] Add more armor
 
 
 
@@ -14,6 +14,7 @@
 
 
 ## To-Do
+* Check testures of armor
 
 
 
