@@ -14,7 +14,7 @@
 
 
 ## To-Do
-* Check testures of armor
+
 
 
 
