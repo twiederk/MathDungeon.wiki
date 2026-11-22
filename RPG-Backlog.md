@@ -1,4 +1,5 @@
 # New
+* RPG enemies can move inside the room
 * Add green and red slime
 * Spawning of monsters and items should also depend on dungeon level
 * Improve grahics of stairs
@@ -30,5 +31,4 @@
 * Create a world based on noise with water, land and mountains
 * Allow to leave dungeon via entrance
 * Spawn enemies outside of dungeon
-* Place enemies near doors of room that the player can't neak by. Create Branch.get_doors() method.
 * Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
