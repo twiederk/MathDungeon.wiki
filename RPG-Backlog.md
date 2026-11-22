@@ -1,6 +1,7 @@
 # New
 * Add green and red slime
-* Spawning of monsters should also depend dungeon level
+* Spawning of monsters and items should also depend on dungeon level
+* Improve grahics of stairs
 * Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
 * Leveltiefe, Levelgröße, Anzahl Räume und Seed anzeigen
 * Add more enemies
