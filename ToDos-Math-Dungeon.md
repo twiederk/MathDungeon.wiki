@@ -8,6 +8,8 @@
 
 
 ## Technical
+* [ ] Check textures of rpg armor
+
 
 
 
