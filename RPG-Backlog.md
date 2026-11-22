@@ -1,4 +1,6 @@
 # New
+* Add green and red slime
+* Spawning of monsters should also depend dungeon level
 * Check testures of rpg armor
 * Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
 * Leveltiefe, Levelgröße, Anzahl Räume und Seed anzeigen
