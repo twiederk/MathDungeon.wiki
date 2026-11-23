@@ -1,32 +1,31 @@
 # New
-* RPG enemies can move inside the room
-* Improve grahics of stairs
-* Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
-* Leveltiefe, Levelgröße, Anzahl Räume und Seed anzeigen
+
+
+# Now
+* Check monster and dungeon level table of D&D
+* Improve graphics of stairs
 * Add more enemies
-* Add own sounds
-* Modify properbility of monster per dungeon (few monsters to many monsters)
 * Separate minecraft and rpg quests
 * Add find treature quest
 
 
 
-# Now
-
-
-
 
 # Next
+* Loot system can be based on dungeon level
+* Modify properbility of monster per dungeon (few monsters to many monsters)
+* Leveltiefe, Levelgröße, Anzahl Räume und Seed anzeigen
+* Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
 * Save game as in pirate game 
 * Add boss fight with treasure to last room.
+* Add own sounds
 
 
 
 # Later
+* RPG enemies can move inside the room
 * Add preconfigured rooms
 * Add traps
-* Add AtlasTextures resource files to use in item scene and stats file
 * Create a world based on noise with water, land and mountains
-* Allow to leave dungeon via entrance
 * Spawn enemies outside of dungeon
 * Create Branch.is_in_room() method to validate if position is a valid coordinte in room.
