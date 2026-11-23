@@ -13,6 +13,7 @@
 
 
 ## To-Do
+* Set version to 8.0.0
 * Each enemie gets an level
 * For weapons the damage value is the level
 * For armor the armor value is the level
