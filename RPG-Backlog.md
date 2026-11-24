@@ -1,4 +1,5 @@
 # New
+* Add prepared rooms
 * Create skill/agent for feature plan
 * Play the game (generic part)
 
