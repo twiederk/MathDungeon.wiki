@@ -4,6 +4,7 @@
 
 
 # Now
+* Increase spawning of healing potions
 * Check monster and dungeon level table of D&D
 * Improve graphics of stairs
 * Add more enemies
