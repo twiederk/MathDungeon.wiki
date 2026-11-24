@@ -3,8 +3,8 @@
 ## Business
 * [x] Display title of nether in red
 * [x] Add green and red slime
+* [x] Increase spawning of healing potions
 * [ ] Spawning of monsters and items should also depend on dungeon level
-* [ ] Increase spawning of healing potions
 
 
 ## Technical
@@ -13,7 +13,6 @@
 
 
 ## To-Do
-* Set version to 8.0.0
 * Each enemie gets an level
   * Slime from 1 to 6
   * Skeleton without sword 3
