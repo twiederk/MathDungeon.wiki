@@ -1,15 +1,8 @@
 # New
-* Increase spawning of items
-* Add prepared rooms
-* Create skill/agent for feature plan
-* Play the game (generic part)
 
 
 
 # Now
-* Increase spawning of healing potions
-* Check monster and dungeon level table of D&D
-* Improve graphics of stairs
 * Add more enemies
 * Separate minecraft and rpg quests
 * Add find treature quest
