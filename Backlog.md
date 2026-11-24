@@ -4,8 +4,6 @@
 
 
 # Now
-* Add animation companions
-* Add animation to player
 * Add Kugelfisch as enemie: 1 hit point, Numbers until 50, Addition und Subtraktion
 * Store items as stack in inventory
 
