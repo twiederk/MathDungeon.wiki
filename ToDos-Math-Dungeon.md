@@ -22,5 +22,10 @@
 
 
 ## To-Do
+* Delete helmet_cap scene, etc
+* Rename helmet.gd to armor.gd
+* Add to Item class 
+  * Add get_level -> int
+  * Add get item_resource -> ItemResource
+* Create ItemResource extends Resource with var id, name and icon_atlas and get_level(). Which is inherited by WeaponResource, ArmorResource and GoodResource
 * Replace dictionary in Item- and EnemyGenerator with array
-* Find simple handling for get_level of items
