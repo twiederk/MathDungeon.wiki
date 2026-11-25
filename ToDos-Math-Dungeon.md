@@ -4,8 +4,8 @@
 * [x] Display title of End in purplue
 * [x] The level of armor should be armor * 2
 * [x] The level of weapon should be damage * 2
+* [x] Increase spawning of items
 * [ ] Play the game (generic part)
-* [ ] Increase spawning of items
 * [ ] Increase spawning of healing potions
 * [ ] Add prepared rooms
 * [ ] Create skill/agent for feature plan
