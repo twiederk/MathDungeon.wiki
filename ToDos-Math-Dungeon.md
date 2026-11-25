@@ -22,8 +22,6 @@
 
 
 ## To-Do
-* Delete helmet_cap scene, etc
-* Rename helmet.gd to armor.gd
 * Add to Item class 
   * Add get_level -> int
   * Add get item_resource -> ItemResource
