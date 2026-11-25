@@ -22,4 +22,5 @@
 
 
 ## To-Do
-* Extract get_level to Weapon-, Armor and GoodResource
+* Replace dictionary in Item- and EnemyGenerator with array
+* Find simple handling for get_level of items
