@@ -8,7 +8,7 @@
 * [ ] Create skill/agent for feature plan
 * [ ] Check monster and dungeon level table of D&D
 * [ ] Improve graphics of stairs
-* [ ] Display title of End in purplue
+* [x] Display title of End in purplue
 * [ ] Add animation companions
 * [ ] Add animation to classic player
 
