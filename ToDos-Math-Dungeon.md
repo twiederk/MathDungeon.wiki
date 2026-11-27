@@ -8,7 +8,7 @@
 * [x] Increase spawning of items
 * [x] Create skill/agent for feature plan
 * [x] Add two more weapons
-* [ ] Check monster and dungeon level table of D&D
+* [x] Check monster and dungeon level table of D&D
 * [ ] Improve graphics of stairs
 * [ ] The dungeon floor should change when you get deeper into the dungeon
 * [ ] The add and substraction exercises of slimes are to easy
