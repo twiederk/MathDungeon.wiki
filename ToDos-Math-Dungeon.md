@@ -7,12 +7,12 @@
 * [x] The level of weapon should be damage * 2 - 2
 * [x] Increase spawning of items
 * [x] Create skill/agent for feature plan
+* [x] Add two more weapons
 * [ ] Check monster and dungeon level table of D&D
 * [ ] Improve graphics of stairs
 * [ ] The dungeon floor should change when you get deeper into the dungeon
 * [ ] The add and substraction exercises of slimes are to easy
-* [ ] Add two more weapons
-* [ ] The rooms are getting a little bit to large
+* [ ] The rooms are getting a little bit to large. Starting from level 5
 
 
 
