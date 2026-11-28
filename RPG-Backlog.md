@@ -1,4 +1,5 @@
 # New
+* Generate ideas to make rooms more interesting
 * Check names of armour (Polsterrüstung, etc)
 * Add shield to skeleton 
 * Add more dungeon floor tilesets
