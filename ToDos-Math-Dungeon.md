@@ -11,7 +11,7 @@
 * [x] Check monster and dungeon level table of D&D
 * [x] The dungeon floor should change when you get deeper into the dungeon
 * [x] The rooms are getting a little bit to large. Starting from level 5
-* [ ] The add and substraction exercises of slimes are to easy
+* [x] The add and substraction exercises of slimes are to easy
 
 
 
