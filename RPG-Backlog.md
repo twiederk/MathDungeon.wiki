@@ -5,10 +5,11 @@
 
 
 # Now
+* Add more enemies
+* Improve graphics of stairs
 * Increase spawning of healing potions
 * Add prepared rooms
 * Check loot of rpg enemies
-* Add more enemies
 * Separate minecraft and rpg quests
 * Add find treature quest
 
