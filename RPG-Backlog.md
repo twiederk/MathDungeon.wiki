@@ -1,5 +1,6 @@
 # New
 * Add more dungeon floor tilesets
+* The slimes should start earlier with more arithmetic types
 
 
 
