@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Play the game (generic part)
+* [x] Play the game (generic part)
 * [x] Display title of End in purplue
 * [x] The level of armor should be armor * 2
 * [x] The level of weapon should be damage * 2 - 2
