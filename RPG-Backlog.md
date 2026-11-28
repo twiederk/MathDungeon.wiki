@@ -1,4 +1,5 @@
 # New
+* Knife appears on every level fix this!
 * Generate ideas to make rooms more interesting
 * Check names of armour (Polsterrüstung, etc)
 * Add shield to skeleton 
