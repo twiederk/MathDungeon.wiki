@@ -1,4 +1,6 @@
 # New
+* Check names of armour (Polsterrüstung, etc)
+* Add shield to skeleton 
 * Add more dungeon floor tilesets
 * The slimes should start earlier with more arithmetic types
 * Yellow slime should be yellow
