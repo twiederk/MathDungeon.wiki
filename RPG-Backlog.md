@@ -2,6 +2,7 @@
 * Add more dungeon floor tilesets
 * The slimes should start earlier with more arithmetic types
 * Yellow slime should be yellow
+* Player sprite should show armour and weapon
 
 
 
