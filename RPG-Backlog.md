@@ -1,4 +1,5 @@
 # New
+* Limit the number of levels to 5–10 (1d6+4).
 * Analyse of SDD is useful (open spec, gherkin, software factory)
 * Knife appears on every level fix this!
 * Generate ideas to make rooms more interesting
@@ -29,7 +30,6 @@
 * Modify properbility of monster per dungeon (few monsters to many monsters)
 * Leveltiefe, Levelgröße, Anzahl Räume und Seed anzeigen
 * Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
-* Save game as in pirate game 
 * Add boss fight with treasure to last room.
 * Add own sounds
 
