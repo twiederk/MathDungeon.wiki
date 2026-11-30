@@ -1,7 +1,5 @@
 # New
 * Limit the number of levels to 5–10 (1d6+4).
-* Analyse of SDD is useful (open spec, gherkin, software factory)
-* Knife appears on every level fix this!
 * Generate ideas to make rooms more interesting
 * Check names of armour (Polsterrüstung, etc)
 * Add shield to skeleton 
