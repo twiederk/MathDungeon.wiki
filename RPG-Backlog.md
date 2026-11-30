@@ -4,6 +4,8 @@
 
 
 # Now
+* Check names of armour (Polsterrüstung, etc)
+* The slimes should start earlier with more arithmetic types
 * Add more dungeon floor tilesets
 * Limit the number of levels to 5–10 (1d6+4).
 * Generate ideas to make rooms more interesting
