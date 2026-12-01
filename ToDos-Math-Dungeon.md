@@ -1,6 +1,10 @@
 # Requirements
 
 ## Business
+* [ ] Add more enemies
+* [ ] Check names of armour (Polsterrüstung, etc)
+* [ ] The slimes should start earlier with more arithmetic types
+* [ ] Check loot of rpg enemies
 
 
 
