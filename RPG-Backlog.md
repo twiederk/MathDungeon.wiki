@@ -6,7 +6,7 @@
 * Improve graphics of stairs
 * Generate ideas to make rooms more interesting
 * Add prepared rooms
-* Yellow slime should be yellow
+* Yellow slime should be yellow. Check shadow of slimes of different color
 
 
 
