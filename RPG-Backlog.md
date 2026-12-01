@@ -2,26 +2,20 @@
 
 
 
-
 # Now
-* Check names of armour (Polsterrüstung, etc)
-* The slimes should start earlier with more arithmetic types
-* Add more dungeon floor tilesets
-* Limit the number of levels to 5–10 (1d6+4).
-* Generate ideas to make rooms more interesting
-* Add more enemies
-* Add shield to skeleton 
-* Yellow slime should be yellow
 * Improve graphics of stairs
+* Generate ideas to make rooms more interesting
 * Add prepared rooms
-* Check loot of rpg enemies
-* Separate minecraft and rpg quests
-* Add find treature quest
-
+* Yellow slime should be yellow
 
 
 
 # Next
+* Add more dungeon floor tilesets
+* Limit the number of levels to 5–10 (1d6+4).
+* Add shield to skeleton 
+* Separate minecraft and rpg quests
+* Add find treature quest
 * Player sprite should show armour and weapon
 * Loot system can be based on dungeon level
 * Modify properbility of monster per dungeon (few monsters to many monsters)
