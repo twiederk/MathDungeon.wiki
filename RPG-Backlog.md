@@ -1,4 +1,7 @@
 # New
+* Play death animation when enemy is defeated
+* Play attack animation when player or enemies strikes (hurts the other)
+* Review specs created by OpenSpec
 
 
 
