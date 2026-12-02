@@ -14,4 +14,6 @@
 
 
 ## To-Do
+* Create Goblin sprite sheet by copying player sprite sheet
+* Create asprite files for all rpg enemies
 
