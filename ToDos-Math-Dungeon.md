@@ -4,7 +4,7 @@
 * [ ] Add more enemies
 * [x] Check names of armour (Polsterrüstung, etc)
 * [x] The slimes should start earlier with more arithmetic types
-* [ ] Check loot of rpg enemies
+* [x] Check loot of rpg enemies
 
 
 
