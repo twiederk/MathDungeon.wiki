@@ -14,9 +14,5 @@
 
 
 ## To-Do
-* Learn PixelLab
-  * Watch videos
-  * Learn Aseprite plugin
-  * Decide size of character, enemies and tilesets
-  * Create plan of required graphics 
+
 
