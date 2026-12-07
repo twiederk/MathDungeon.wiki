@@ -1,13 +1,4 @@
 # New
-* Goblin boss should drop sword
-* Clean up Goblin and Goblin Boss animation
-* Create slime, skeleton based on goblin
-* Learn naked puppet for different equipment
-* Learn PixelLab
-  * Watch videos
-  * Learn Aseprite plugin
-  * Decide size of character, enemies and tilesets
-  * Create plan of required graphics 
 * Play death animation when enemy is defeated
 * Play attack animation when player or enemies strikes (hurts the other)
 * Review specs created by OpenSpec
@@ -15,7 +6,6 @@
 
 
 # Now
-* Improve graphics of stairs
 * Generate ideas to make rooms more interesting
 * Add prepared rooms
 * Yellow slime should be yellow. Check shadow of slimes of different color
