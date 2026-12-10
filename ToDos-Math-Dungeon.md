@@ -4,7 +4,7 @@
 * [ ] Goblin boss should drop sword
 * [ ] Create similar sprites for
   * [x] slime
-  * [ ] goblin
+  * [x] goblin
   * [ ] goblin boss
   * [ ] skeleton
   * [ ] skeleton with sword
