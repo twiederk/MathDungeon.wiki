@@ -2,8 +2,12 @@
 
 ## Business
 * [ ] Goblin boss should drop sword
-* [ ] Clean up Goblin and Goblin Boss animation
-* [ ] Create slime, skeleton based on goblin
+* [ ] Create similar sprites for
+  * [x] slime
+  * [ ] goblin
+  * [ ] goblin boss
+  * [ ] skeleton
+  * [ ] skeleton with sword
 * [ ] Improve graphics of stairs
 
 
