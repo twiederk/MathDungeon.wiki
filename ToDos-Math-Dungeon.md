@@ -5,7 +5,7 @@
 * [ ] Create similar sprites for
   * [x] slime
   * [x] goblin
-  * [ ] goblin boss
+  * [x] goblin boss
   * [ ] skeleton
   * [ ] skeleton with sword
 * [ ] Improve graphics of stairs
