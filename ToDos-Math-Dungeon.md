@@ -13,6 +13,8 @@
 
 
 ## Technical
+* Improve stairs up sprite
+* Slime is to large
 * [Make infinite characters in the SAME style!](https://www.youtube.com/watch?v=LcJQQwltQ2Q)
 * [How I Made a Pixel Art Tower Defense in Godot 4 with PixelLab](https://www.youtube.com/watch?v=VXmFWp8kOOU)
 * Add only the needed colors to the color palette
