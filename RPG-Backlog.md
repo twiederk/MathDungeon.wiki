@@ -1,4 +1,12 @@
 # New
+* Create own sprites for skeletons
+* Create more sprites for goblins, maby replace skeletons with them
+* Slime is to large
+* Learn Paperdoll for different equipment
+* Learn PixelLab
+  * Watch videos
+  * Learn Aseprite plugin
+* Create plan of required graphics
 * Play death animation when enemy is defeated
 * Play attack animation when player or enemies strikes (hurts the other)
 * Review specs created by OpenSpec
