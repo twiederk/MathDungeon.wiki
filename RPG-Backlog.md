@@ -1,27 +1,28 @@
 # New
-* Update to Godot 4.8
-* Create own sprites for skeletons
-* Create more sprites for goblins, maby replace skeletons with them
-* Slime is to large
-* Learn Paperdoll for different equipment
-* Learn PixelLab
-  * Watch videos
-  * Learn Aseprite plugin
-* Create plan of required graphics
-* Play death animation when enemy is defeated
-* Play attack animation when player or enemies strikes (hurts the other)
-* Review specs created by OpenSpec
 
 
 
 # Now
 * Generate ideas to make rooms more interesting
+* Create more sprites for goblins, maby replace skeletons with them
+* Slime is to large
+* Update to Godot 4.8
+* Review specs created by OpenSpec
 * Add prepared rooms
-* Yellow slime should be yellow. Check shadow of slimes of different color
 
 
 
 # Next
+* Create own player sprite
+* Create own dungeon tilesets
+* Create own sprites for skeletons
+* Learn PixelLab
+  * Watch videos
+  * Learn Aseprite plugin
+* Create plan of required graphics
+* Learn Paperdoll for different equipment
+* Play death animation when enemy is defeated
+* Play attack animation when player or enemies strikes (hurts the other)
 * Add more dungeon floor tilesets
 * Limit the number of levels to 5–10 (1d6+4).
 * Add shield to skeleton 
