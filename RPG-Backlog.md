@@ -1,4 +1,5 @@
 # New
+* Update to Godot 4.8
 * Create own sprites for skeletons
 * Create more sprites for goblins, maby replace skeletons with them
 * Slime is to large
