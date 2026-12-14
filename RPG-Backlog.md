@@ -3,6 +3,8 @@
 
 
 # Now
+* Generate ideas to make rooms more interesting
+* Create more sprites for goblins, maby replace skeletons with them
 * Slime is to large
 * Update to Godot 4.8
 * Review specs created by OpenSpec
