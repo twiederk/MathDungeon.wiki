@@ -7,6 +7,7 @@
 
 
 # Now
+* Generate ideas to make rooms more interesting
 
 
 
