@@ -1,4 +1,7 @@
 # New
+* Dungeon has as many levels as its hightest boss. So you meet the boss on the last level of the dungeon
+* Add treasure to the boss room
+* Add more enemies to the boss room
 * Display name of enemy in QuizDialog
 * Publish on Steam only RPG setting
   * Publish game only in German
