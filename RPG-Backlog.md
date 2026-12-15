@@ -1,4 +1,5 @@
 # New
+* Display name of enemy in QuizDialog
 * Publish on Steam only RPG setting
   * Publish game only in German
 * Give game to Vincent
