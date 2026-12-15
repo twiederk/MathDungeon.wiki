@@ -3,7 +3,6 @@
   * Publish game only in German
 * Give game to Vincent
 * Generate dungeons of different style (tileset, monsters)
-* Generate dungeon inhabited by golbins only
 * Add a boss room every 3 levels. The boss is selected out of a list of bosses, like the enemies
 
 
@@ -13,6 +12,7 @@
 
 
 # Next
+* Slime is to large
 * Create own player sprite
 * Create own dungeon tilesets
 * Create own sprites for skeletons
