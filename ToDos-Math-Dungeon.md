@@ -6,7 +6,6 @@
 
 
 ## Technical
-* [ ] Generate ideas to make rooms more interesting
 * [ ] Review specs created by OpenSpec
 
 
