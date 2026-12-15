@@ -1,9 +1,7 @@
 # Requirements
 
 ## Business
-* Create more sprites for goblins, maby replace skeletons with them
-* Slime is to large
-
+* [ ] Generate dungeon inhabited by golbins only
 
 
 
