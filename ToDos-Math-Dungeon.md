@@ -11,8 +11,46 @@
 
 
 ## To-Do
-* We have normal enemies and bosses.
-* Bosses appear only in boss rooms.
-* Order the normal enemies
-* Order the boss enemies. We have three levels of bosses: boss (lvl:3), big_boss (lvl: 5), war_boss (lvl: 7)
+
+```
+1: mace and shield
+2: blue wizard
+3: bowman
+4: two axes
+5: king
+6: mace
+7: helberd
+8: purple wizard
+9: bowman
+10: two axes
+11: king
+12: mace and shield
+13: red wizard
+14: two axes
+15: club
+16: helberd
+17: blue wizard
+18: bowman
+19: king
+20: helberd
+21: red wizard
+22: two axes
+23: king
+24: club
+25: mace
+26: bowman
+27: king
+28: short sword
+29: helberd & leather
+30: king
+31: ice sword & chain mail
+32: knife
+33: sword & chain mail
+34: ice sword & chain mail
+35: sword & chain mail & shield
+36: sword & chain mail
+37: ice sword & chain mail
+38: sword & chain mail & shield
+39: two knives
+```
 
