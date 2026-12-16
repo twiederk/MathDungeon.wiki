@@ -1,5 +1,5 @@
 # New
-* Document workflow in Aesprite with PixelLab to create spritesheets
+* Document workflow in Aesprite with PixelLab to create spritesheets. Ask AI for help.
 * We have normal enemies and bosses.
 * Bosses appear only in boss rooms.
 * Order the normal enemies
