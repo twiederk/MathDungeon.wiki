@@ -13,7 +13,49 @@
 
 
 ## To-Do
-* Find the proper base images for goblins by pasting them in one file
+* Find the proper base images for goblins by pasting them in proper files
+```
+blue wizard
+blue wizard
+bowman
+bowman
+bowman
+bowman
+club
+club
+helberd
+helberd
+helberd
+helberd & leather
+ice sword & chain mail
+ice sword & chain mail
+ice sword & chain mail
+king
+king
+king
+king
+king
+king
+knife
+mace
+mace
+mace and shield
+mace and shield
+purple wizard
+red wizard
+red wizard
+short sword
+sword & chain mail
+sword & chain mail
+sword & chain mail & shield
+sword & chain mail & shield
+two axes
+two axes
+two axes
+two axes
+two knives
+```
+
 * Cleanup base images
 * Create idle animation
 * Create sprite sheets in `res://procedural/enemies` and update specification of change
