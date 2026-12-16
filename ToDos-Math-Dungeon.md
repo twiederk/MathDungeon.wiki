@@ -2,6 +2,8 @@
 
 ## Business
 * [ ] Generate dungeon inhabited by golbins only
+* [ ] Display name of enemy in QuizDialog
+
 
 
 
