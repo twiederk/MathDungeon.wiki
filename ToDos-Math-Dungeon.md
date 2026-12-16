@@ -13,6 +13,27 @@
 
 
 ## To-Do
+* Filenames
+```
+goblin_wizard_blue
+goblin_bowman
+goblin_club
+goblin_helberd
+goblin_helberd_leather
+goblin_ice_sword_chain_mail
+goblin_king
+goblin_knife
+goblin_mace
+goblin_mace_shield
+goblin_wizard_purple
+goblin_wizard_red
+goblin_short_sword
+goblin_sword_chain_mail
+goblin_sword_chain_mail_shield
+goblin_two_axes
+goblin_two_knives
+```
+
 * Find the proper base images for goblins by pasting them in proper files
 ```
 blue wizard
