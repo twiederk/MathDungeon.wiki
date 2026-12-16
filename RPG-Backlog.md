@@ -1,4 +1,8 @@
 # New
+* We have normal enemies and bosses.
+* Bosses appear only in boss rooms.
+* Order the normal enemies
+* Order the boss enemies. We have three levels of bosses: boss (lvl:3), big_boss (lvl: 5), war_boss (lvl: 7)
 * Dungeon has as many levels as its hightest boss. So you meet the boss on the last level of the dungeon
 * Add treasure to the boss room
 * Add more enemies to the boss room
