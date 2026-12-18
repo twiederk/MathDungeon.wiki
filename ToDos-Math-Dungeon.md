@@ -20,7 +20,7 @@
    | Level | Variant | Display name | Weapon | Armor | File |
    |---:|---|---|---|---|---|
    | 1 | Scout | Goblin-Späher | Messer | None | goblin_knife |
-   | 3 | Guard | Goblin-Wache | Dolch | Polsterrüstung | goblin_dagger |
+   | 3 | Guard | Goblin-Wache | Speer | Polsterrüstung | goblin_spear |
    | 5 | Raider | Goblin-Räuber | Schwert | Kettenrüstung | goblin_sword_chain_mail |
    | 6 | Warlord | Goblin-Kriegsherr | Eisschwert | Kettenrüstung | goblin_ice_sword_chain_mail |
 
