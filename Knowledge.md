@@ -25,6 +25,7 @@
   * fill with base coloer
   * set highlights
   * set shadows
+* Check outline
 
 ### Idle Animation
 * `Animate`
