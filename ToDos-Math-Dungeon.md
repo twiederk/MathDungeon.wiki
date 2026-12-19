@@ -13,6 +13,15 @@
 
 
 ## To-Do
+* Docu
+  * Reduce colors: current palette
+  * Clean up:
+    * fill with base color
+    * set highlights
+    * set shadow
+  * How to animat idle
+    * with ref image
+    * which model/button
 * Cleanup base images
 * Create idle animation
 * Create sprite sheets in `res://procedural/enemies` and update specification of change
