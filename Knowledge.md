@@ -20,6 +20,11 @@
 ### Clean up image
 * `Reduce color`
 * Quantization Method:  `Use Palette`
+* => Quantize
+* Simpify image
+  * fill with base coloer
+  * set highlights
+  * set shadows
 
 ### Idle Animation
 * `Animate`
