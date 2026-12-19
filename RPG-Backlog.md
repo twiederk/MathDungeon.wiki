@@ -24,6 +24,8 @@
 
 # Now
 * Generate ideas to make rooms more interesting
+* Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
+* Add boss fight with treasure to last room.
 
 
 
@@ -49,8 +51,6 @@
 * Loot system can be based on dungeon level
 * Modify properbility of monster per dungeon (few monsters to many monsters)
 * Leveltiefe, Levelgröße, Anzahl Räume und Seed anzeigen
-* Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
-* Add boss fight with treasure to last room.
 * Add own sounds
 
 
