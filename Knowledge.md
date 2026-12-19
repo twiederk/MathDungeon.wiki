@@ -16,9 +16,28 @@
 # Pixel Art
 
 ## PixelLab
+
+### Clean up image
+* `Reduce color`
+* Quantization Method:  `Use Palette`
+
+### Idle Animation
+* `Animate`
+* `Animate with text (pro)`
+* `Set reference image`
+* Animation Action: `idle loop`
+* Target palette: `Current image`
+* => `Generate`
+* Delete unnecessary frames (`Alt+j`)
+* Clear pixels between frames
+
+
+
+
+
+### YouTube
 * [Make infinite characters in the SAME style!](https://www.youtube.com/watch?v=LcJQQwltQ2Q)
 * [How I Made a Pixel Art Tower Defense in Godot 4 with PixelLab](https://www.youtube.com/watch?v=VXmFWp8kOOU)
-* Add only the needed colors to the color palette
 
 ## Graphic Sets
 
