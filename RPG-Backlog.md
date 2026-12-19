@@ -1,4 +1,5 @@
 # New
+* Add weapon spear. Add spear to goblin with spear.
 * Rename existing goblin graphics
 * Create own subfolder for goblins
 * Add type enum to EnemyResource with types: NORMAL and BOSS
