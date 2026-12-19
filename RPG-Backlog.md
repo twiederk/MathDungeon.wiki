@@ -1,4 +1,6 @@
 # New
+* Rename existing goblin graphics
+* Create own subfolder for goblins
 * Add type enum to EnemyResource with types: NORMAL and BOSS
 * Place highest BOSS in last room of deepest level instead of stairs, so the dungeon ends with this boss fight. Deepest level is equal to the level of the boss
 * Create quest for each boss in the dungeon
