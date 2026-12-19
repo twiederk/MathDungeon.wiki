@@ -13,7 +13,6 @@
 
 
 ## To-Do
-* Complite goblin_knife
 * Review goblin_dagger
 * Review goblin_king
 * Add gobling_dagger and goblin_king to table
