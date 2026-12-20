@@ -1,3 +1,4 @@
+* all applied changes are archived
 * all code committed and pushed to VCS
 * run all test: `test*.bat`. Tests: 299
 * create [pull request](https://github.com/twiederk/MathDungeon/pulls)
