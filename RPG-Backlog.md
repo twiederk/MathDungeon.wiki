@@ -1,4 +1,5 @@
 # New
+* The boss must be placed in EnemyGenerator not in DungeonGenerator
 * Add weapon spear. Add spear to goblin with spear.
 * Rename existing goblin graphics
 * Create own subfolder for goblins
