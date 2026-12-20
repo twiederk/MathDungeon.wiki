@@ -1,5 +1,16 @@
 # PixelLab
 
+## Create new image
+* Open reference images
+* `Create image`
+* `Create image from style reference pro`
+* `Add style image`
+* Describe the different kinds of images to be created, sparated by comma
+* Output method: `new layer`
+* `Generate` => 64 Generated images
+* Save it as ideas file
+
+
 ## Clean up image
 * `Reduce color`
 * Quantization Method:  `Use Palette`
