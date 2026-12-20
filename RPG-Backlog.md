@@ -1,4 +1,5 @@
 # New
+* Improve image of stairs up by moving the stairs more in the center of the gap leading to above
 * The boss must be placed in EnemyGenerator not in DungeonGenerator
 * Add weapon spear. Add spear to goblin with spear.
 * Add type enum to EnemyResource with types: NORMAL and BOSS
