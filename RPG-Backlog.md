@@ -23,6 +23,7 @@
 
 
 # Now
+* Review specs created by OpenSpec
 * Generate ideas to make rooms more interesting
 * Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
 * Add boss fight with treasure to last room.
