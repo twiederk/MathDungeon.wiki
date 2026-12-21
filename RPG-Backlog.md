@@ -2,6 +2,7 @@
 
 
 # Now
+* Animation of enemies must start in different frames
 * Add loot to new bosses
 * Add anmiation to new bosses
 * Publish on Steam only RPG setting
