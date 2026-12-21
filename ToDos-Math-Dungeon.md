@@ -15,3 +15,4 @@
 
 
 ## To-Do
+- Don't show quests of classic game in procedural game, but keep the clear dungeon quest
