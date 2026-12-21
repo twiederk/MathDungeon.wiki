@@ -1,15 +1,11 @@
 # New
-* Display message when items in picked up
-* Animation of enemies must start in different frames
-* Add loot to new bosses
-* Add anmiation to new bosses
+
 
 
 # Now
+* Display message when items in picked up
 * Publish on Steam only RPG setting
   * Publish game only in German
-* Create quest for each boss in the dungeon
-* Add weapon spear. Add spear to goblin with spear.
 * Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
 * Add boss fight with treasure to last room.
 * Improve collision shapes of new goblin enemies
