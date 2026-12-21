@@ -1,10 +1,11 @@
 # New
-
-
-# Now
+* Display message when items in picked up
 * Animation of enemies must start in different frames
 * Add loot to new bosses
 * Add anmiation to new bosses
+
+
+# Now
 * Publish on Steam only RPG setting
   * Publish game only in German
 * Create quest for each boss in the dungeon
