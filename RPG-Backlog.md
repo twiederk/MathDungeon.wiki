@@ -2,6 +2,8 @@
 
 
 # Now
+* Add loot to new bosses
+* Add anmiation to new bosses
 * Publish on Steam only RPG setting
   * Publish game only in German
 * Create quest for each boss in the dungeon
