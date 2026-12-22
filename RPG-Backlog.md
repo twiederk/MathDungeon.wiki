@@ -1,9 +1,11 @@
 # New
+* Change sprite sheet and name of boss_3
 * Create slime dungeon
 * The `Dungeon` class should represent a whole dungeon with all floors (LevelConfig). The `DungeonFloor` class should represent one level of the dungeon.
 
 
 # Now
+* Add animation to new bosses
 * Display message when items in picked up
 * Publish on Steam only RPG setting
   * Publish game only in German
