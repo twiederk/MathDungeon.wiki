@@ -1,5 +1,6 @@
 # New
 * Create slime dungeon
+* The `Dungeon` class should represent a whole dungeon with all floors (LevelConfig). The `DungeonFloor` class should represent one level of the dungeon.
 
 
 # Now
