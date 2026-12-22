@@ -1,16 +1,9 @@
 # New
-* Change name of boss 3
-* Goblin bosses
-  * Boss 3 carries the club: use goblin_boss_5
-  * Boss 5 carries the morning star: use goblin_morning_star_plate
-  * Boss 7 carries the battle axe: OK
-  * Add replacement for goblin_morning_star_plate
 * Create slime dungeon
 * The `Dungeon` class should represent a whole dungeon with all floors (LevelConfig). The `DungeonFloor` class should represent one level of the dungeon.
 
 
 # Now
-* Add animation to new bosses
 * Display message when items in picked up
 * Publish on Steam only RPG setting
   * Publish game only in German
