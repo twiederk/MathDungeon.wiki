@@ -25,7 +25,7 @@
 * `Animate`
 * `Animate with text (pro)`
 * `Set reference image`
-* Animation Action: `idle loop`
+* Animation Action: `Gently inhale and exhale, causing the body to rise and fall slightly. Blink your eyes naturally.`
 * Target palette: `Current image`
 * => `Generate`
 * Delete unnecessary frames (`Alt+j`)
