@@ -15,7 +15,7 @@
 
 
 ## To-Do
-- Don't show quests of classic game in procedural game, but keep the clear dungeon quest
+- Bug: Missing achivement message when quest is completed
 - Change sprite sheet and name of boss_3
 
 
