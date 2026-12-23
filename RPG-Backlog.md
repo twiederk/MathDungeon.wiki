@@ -1,4 +1,6 @@
 # New
+* Create magic system 
+  * Heal spell, Light spell, town spell, shield spell, strength, spell
 * Remove debugger warning in tests
 * The larger goblins look like orks
 
