@@ -1,6 +1,9 @@
 # New
 * Create magic system 
   * Heal spell, Light spell, town spell, shield spell, strength, spell
+* Add shield as equipment
+* Support equipment for enemies
+* Separate RPG from Minecraft game
 * Remove debugger warning in tests
 * The larger goblins look like orks
 
