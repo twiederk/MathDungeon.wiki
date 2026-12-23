@@ -1,4 +1,6 @@
 # New
+* Goblin with mace and shield is missing animation
+* All goblins with leather armour should have armour of 1
 * Create magic system 
   * Heal spell, Light spell, town spell, shield spell, strength, spell
 * Add shield as equipment
