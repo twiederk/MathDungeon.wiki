@@ -1,4 +1,5 @@
 # New
+* Ice and fire sword can only received from bosses
 * Goblin with mace and shield is missing animation
 * Goblin with mace make to much damage
 * All goblins with leather armour should have armour of 1
