@@ -1,4 +1,5 @@
 # New
+* Remove debugger warning in tests
 
 
 # Now
