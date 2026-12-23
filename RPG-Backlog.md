@@ -1,13 +1,18 @@
 # New
-* Rework animation of `goblin_sword_plate_shield`
-* Create slime dungeon
-* The `Dungeon` class should represent a whole dungeon with all floors (LevelConfig). The `DungeonFloor` class should represent one level of the dungeon.
 
 
 # Now
+* The `Dungeon` class should represent a whole dungeon with all floors (LevelConfig). The `DungeonFloor` class should represent one level of the dungeon.
+* The quests of the whole dungeon must be generated at entering the dungeon. One clear quest for each floor and the quests for the bosses.
+* Create slime dungeon
 * Display message when items in picked up
 * Publish on Steam only RPG setting
   * Publish game only in German
+
+
+
+
+# Next
 * Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
 * Add boss fight with treasure to last room.
 * Improve collision shapes of new goblin enemies
@@ -17,11 +22,7 @@
   * which result
   * which model
   * read docu, check videos
-
-
-
-
-# Next
+* Rework animation of `goblin_sword_plate_shield`
 * Give game to Vincent
 * Review specs created by OpenSpec
 * Add treasure to the boss room
