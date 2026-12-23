@@ -3,7 +3,7 @@
   * Heal spell, Light spell, town spell, shield spell, strength, spell
 * Add shield as equipment
 * Support equipment for enemies
-* Separate RPG from Minecraft game
+* Separate RPG from Minecraft game, call it Math Dungeon Crawler
 * Remove debugger warning in tests
 * The larger goblins look like orks
 
