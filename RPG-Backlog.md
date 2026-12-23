@@ -1,5 +1,6 @@
 # New
 * Remove debugger warning in tests
+* The larger goblins look like orks
 
 
 # Now
