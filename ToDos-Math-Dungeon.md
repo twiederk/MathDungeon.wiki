@@ -8,6 +8,7 @@
   * [x] Boss 7 carries the battle axe: OK
   * [x] Add replacement for goblin_morning_star_plate
 * [x] Add animation to new bosses
+* [x] Game balance
 
 
 ## Technical
@@ -16,5 +17,5 @@
 
 
 ## To-Do
-* The Goblin-Kämpfer need to be on a lower floor
+
 
