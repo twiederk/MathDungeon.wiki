@@ -1,18 +1,12 @@
 # New
-* Ice and fire sword can only received from bosses
-* Goblin with mace and shield is missing animation
-* Goblin with mace make to much damage
-* All goblins with leather armour should have armour of 1
-* Create magic system 
-  * Heal spell, Light spell, town spell, shield spell, strength, spell
-* Add shield as equipment
-* Support equipment for enemies
-* Separate RPG from Minecraft game, call it Math Dungeon Crawler
-* Remove debugger warning in tests
-* The larger goblins look like orks
+
+
+
 
 
 # Now
+* Ice and fire sword can only received from bosses
+* Remove debugger warning in tests
 * The `Dungeon` class should represent a whole dungeon with all floors (LevelConfig). The `DungeonFloor` class should represent one level of the dungeon.
 * The quests of the whole dungeon must be generated at entering the dungeon. One clear quest for each floor and the quests for the bosses.
 * Create slime dungeon
@@ -24,6 +18,9 @@
 
 
 # Next
+* The larger goblins should be orks
+* Support equipment for enemies
+* Add shield as equipment
 * Restructure classic to minecraft (mc) and procedural to rpg. Move items and enemies from root folder to minecraft folder
 * Add boss fight with treasure to last room.
 * Improve collision shapes of new goblin enemies
@@ -64,6 +61,9 @@
 
 
 # Later
+* Separate RPG from Minecraft game, call it Math Dungeon Crawler
+* Create magic system 
+  * Heal spell, Light spell, town spell, shield spell, strength, spell
 * RPG enemies can move inside the room
 * Add preconfigured rooms
 * Add traps
