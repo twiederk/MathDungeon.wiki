@@ -1,5 +1,6 @@
 # New
-
+* Remove knife from ItemGenerator
+* Add treasure chests which contain items. Chest can be locked, unlocked and secured with a trap
 
 
 
