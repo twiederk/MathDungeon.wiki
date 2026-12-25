@@ -1,5 +1,5 @@
 # New
-
+* Display dungeon name in overworld. Dungeon name consists of name of inhabitants with number of floors in brakets, like: Schleim (3) or Goblins (7)
 
 
 
