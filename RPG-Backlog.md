@@ -4,6 +4,7 @@
 
 
 # Now
+* Separate RPG from Minecraft game, call them Math Dungeon (procedural) and Math Minecraft (classic)
 * Display message when item is picked up
 * Ice and fire sword can only received from bosses
 * Display message when items in picked up
@@ -58,7 +59,6 @@
 
 
 # Later
-* Separate RPG from Minecraft game, call it Math Dungeon Crawler
 * Create magic system 
   * Heal spell, Light spell, town spell, shield spell, strength, spell
 * RPG enemies can move inside the room
