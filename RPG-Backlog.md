@@ -4,15 +4,8 @@
 
 
 # Now
-* Add a hardcoded overworld with two dungeons: goblins and slimes
-* Remove knife from ItemGenerator
-* Analyse how to release a game on Steam
 * Display message when item is picked up
 * Ice and fire sword can only received from bosses
-* Remove debugger warning in tests
-* The `Dungeon` class should represent a whole dungeon with all floors (LevelConfig). The `DungeonFloor` class should represent one level of the dungeon.
-* The quests of the whole dungeon must be generated at entering the dungeon. One clear quest for each floor and the quests for the bosses.
-* Create slime dungeon
 * Display message when items in picked up
 * Publish on Steam only RPG setting
   * Publish game only in German
