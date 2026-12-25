@@ -4,7 +4,7 @@
 * [x] Goblin with mace and shield is missing animation
 * [x] Goblin with mace make to much damage
 * [x] Check display name of Minecraft enemies
-* [ ] Create slime dungeon
+* [x] Create slime dungeon
 
 
 ## Technical
