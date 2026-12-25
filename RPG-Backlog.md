@@ -4,6 +4,7 @@
 
 
 # Now
+* Add a hardcoded overworld with two dungeons: goblins and slimes
 * Remove knife from ItemGenerator
 * Analyse how to release a game on Steam
 * Display message when item is picked up
