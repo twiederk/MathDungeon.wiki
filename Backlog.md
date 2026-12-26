@@ -10,6 +10,7 @@
 * Display message when item is picked up
 * Ice and fire sword can only received from bosses
 * Display message when items in picked up
+* Analyse how to release a game on Steam
 * Publish on Steam only RPG setting
   * Publish game only in German
 
