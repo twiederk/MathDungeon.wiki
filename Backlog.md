@@ -1,4 +1,5 @@
 # New
+* Join GameSession and ProcGameSession classes
 * Review directories if they need refactoring after dropping the Minecraft game part
 * Create new title and victory image
 * Create new icon
