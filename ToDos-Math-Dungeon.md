@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Separate RPG from Minecraft game, call them Math Dungeon (procedural) and Math Minecraft (classic)
+* [x] Separate RPG from Minecraft game, call them Math Dungeon (procedural) and Math Minecraft (classic)
 * [ ] Add a hardcoded overworld with two dungeons: goblins and slimes
 * [ ] Remove knife from ItemGenerator
 
