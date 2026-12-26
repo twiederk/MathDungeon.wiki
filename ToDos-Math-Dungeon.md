@@ -14,11 +14,5 @@
 
 
 ## To-Do
-* Delete code classic code
-  * folders classic, enemies, items
-  * saving of character => SaveManager
-  * classic quests and achievements
-
-
-The classic part of the game needs to be deletet only the procedural part with the dungeon generation remains. In the start menu the buttons Klassisches Spiel starten, Schwierkeitsgra: normal, Spielmodus: normal, Neuen Character erstellen Character wechseln are deleted. Also the display of the charater to the right (CharacterWidget). Also the folders:
-animals, characters, companions, enemies, items and locations can be deleted. The scenes: overworld, nether, anciesnt_city and end can also be deleted from the classic folder. In the items and enemies can be scripts which are referenced from res://procedural/items or res://procedural/enemies move them to the proper folder.
+After the remove-classic-start-menu-controls change we continue with deleting the classic part of the game. The folders: animals, characters, companions, enemies, items and locations can be deleted. The scenes: overworld, nether, anciesnt_city and end can also be deleted from the classic folder. In the items and enemies can be scripts which are referenced from res://procedural/items or res://procedural/enemies move them to the proper folder.
+The functionality to save a character is not needed anymore. The SaveManager can get rid of this funtionality. Also the player doesn't need theses signals anymore. Also the classic quests and achievments can be deleted. Delete all the according tests.
