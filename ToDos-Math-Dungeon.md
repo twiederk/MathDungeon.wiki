@@ -8,7 +8,7 @@
 
 
 ## Technical
-* [ ] Analyse how to release a game on Steam
+
 
 
 
