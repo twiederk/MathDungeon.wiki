@@ -49,5 +49,3 @@
 ## YouTube
 * [Procedural Dungeon Generation Explained - How to Create Random Dungeons in Your Godot Game](https://www.youtube.com/watch?v=yl4YrFRXNpk)
 
-# Minecraft
-[German Minecraft wiki](https://de.minecraft.wiki/)
