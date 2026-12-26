@@ -16,4 +16,6 @@
 ## To-Do
 * Delete code classic code
   * folders classic, enemies, items
+  * saving of character => SaveManager
+  * classic quests and achievements
   * Buttons in start_menu
