@@ -17,4 +17,3 @@
 * Delete code classic code
   * folders classic, enemies, items
   * Buttons in start_menu
-* Delete Minecraft resources
