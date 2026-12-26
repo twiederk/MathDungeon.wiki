@@ -1,4 +1,5 @@
 # New
+* Review directories if they need refactoring after dropping the Minecraft game part
 * Create new title and victory image
 * Create new icon
 * Display dungeon name in overworld. Dungeon name consists of name of inhabitants with number of floors in brakets, like: Schleim (3) or Goblins (7)
