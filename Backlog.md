@@ -4,7 +4,6 @@
 
 
 # Now
-* Separate RPG from Minecraft game, call them Math Dungeon (procedural) and Math Minecraft (classic)
 * Display message when item is picked up
 * Ice and fire sword can only received from bosses
 * Display message when items in picked up
